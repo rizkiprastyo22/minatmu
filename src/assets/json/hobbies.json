@@ -1,0 +1,134 @@
+[
+  {
+    "id": "web-dev",
+    "titleKey": "hobbies.webDev.title",
+    "category": "tech",
+    "difficultyLevel": "BEGINNER_FRIENDLY",
+    "iconName": "ic-code",
+    "marketCostEstimate": 3500000,
+    "marketCostFormatted": "Rp 3.500.000+",
+    "marketCostDescriptionKey": "hobbies.webDev.marketDesc",
+    "zeroCostAlternative": {
+      "tools": ["VS Code / StackBlitz", "Browser DevTools", "MDN Docs"],
+      "guideSummaryKey": "hobbies.webDev.zeroSummary",
+      "freeResources": [
+        { "name": "StackBlitz (Online Web IDE)", "url": "https://stackblitz.com", "isCompletelyFree": true }
+      ]
+    },
+    "quickSteps": [
+      { "stepNumber": 1, "titleKey": "hobbies.webDev.step1Title", "estimatedMinutes": 10, "actionDescriptionKey": "hobbies.webDev.step1Desc" },
+      { "stepNumber": 2, "titleKey": "hobbies.webDev.step2Title", "estimatedMinutes": 10, "actionDescriptionKey": "hobbies.webDev.step2Desc" },
+      { "stepNumber": 3, "titleKey": "hobbies.webDev.step3Title", "estimatedMinutes": 10, "actionDescriptionKey": "hobbies.webDev.step3Desc" }
+    ]
+  },
+  {
+    "id": "design-3d",
+    "titleKey": "hobbies.design3d.title",
+    "category": "visual",
+    "difficultyLevel": "MODERATE",
+    "iconName": "ic-palette",
+    "marketCostEstimate": 2800000,
+    "marketCostFormatted": "Rp 2.800.000+",
+    "marketCostDescriptionKey": "hobbies.design3d.marketDesc",
+    "zeroCostAlternative": {
+      "tools": ["Blender (Gratis & Open Source)", "Mouse Standar", "Tablet Grafis (Opsional)"],
+      "guideSummaryKey": "hobbies.design3d.zeroSummary",
+      "freeResources": [
+        { "name": "Blender.org Download Gratis", "url": "https://www.blender.org", "isCompletelyFree": true }
+      ]
+    },
+    "quickSteps": [
+      { "stepNumber": 1, "titleKey": "hobbies.design3d.step1Title", "estimatedMinutes": 10, "actionDescriptionKey": "hobbies.design3d.step1Desc" },
+      { "stepNumber": 2, "titleKey": "hobbies.design3d.step2Title", "estimatedMinutes": 10, "actionDescriptionKey": "hobbies.design3d.step2Desc" },
+      { "stepNumber": 3, "titleKey": "hobbies.design3d.step3Title", "estimatedMinutes": 10, "actionDescriptionKey": "hobbies.design3d.step3Desc" }
+    ]
+  },
+  {
+    "id": "manual-brew",
+    "titleKey": "hobbies.manualBrew.title",
+    "category": "culinary",
+    "difficultyLevel": "BEGINNER_FRIENDLY",
+    "iconName": "ic-coffee",
+    "marketCostEstimate": 1800000,
+    "marketCostFormatted": "Rp 1.800.000+",
+    "marketCostDescriptionKey": "hobbies.manualBrew.marketDesc",
+    "zeroCostAlternative": {
+      "tools": ["Saringan Kain Dapur", "Cangkir Kaca", "Kopi Bubuk Lokal"],
+      "guideSummaryKey": "hobbies.manualBrew.zeroSummary",
+      "freeResources": [
+        { "name": "Panduan Rasio Seduh Rumahan", "url": "https://youtube.com", "isCompletelyFree": true }
+      ]
+    },
+    "quickSteps": [
+      { "stepNumber": 1, "titleKey": "hobbies.manualBrew.step1Title", "estimatedMinutes": 5, "actionDescriptionKey": "hobbies.manualBrew.step1Desc" },
+      { "stepNumber": 2, "titleKey": "hobbies.manualBrew.step2Title", "estimatedMinutes": 15, "actionDescriptionKey": "hobbies.manualBrew.step2Desc" },
+      { "stepNumber": 3, "titleKey": "hobbies.manualBrew.step3Title", "estimatedMinutes": 10, "actionDescriptionKey": "hobbies.manualBrew.step3Desc" }
+    ]
+  },
+  {
+    "id": "audio-podcast",
+    "titleKey": "hobbies.audioPodcast.title",
+    "category": "audio",
+    "difficultyLevel": "BEGINNER_FRIENDLY",
+    "iconName": "ic-headphones",
+    "marketCostEstimate": 2200000,
+    "marketCostFormatted": "Rp 2.200.000+",
+    "marketCostDescriptionKey": "hobbies.audioPodcast.marketDesc",
+    "zeroCostAlternative": {
+      "tools": ["Audacity (Gratis & Open Source)", "Headset Bawaan HP", "Ruangan Kedap Suara Seadanya"],
+      "guideSummaryKey": "hobbies.audioPodcast.zeroSummary",
+      "freeResources": [
+        { "name": "Audacity Download Gratis", "url": "https://www.audacityteam.org", "isCompletelyFree": true }
+      ]
+    },
+    "quickSteps": [
+      { "stepNumber": 1, "titleKey": "hobbies.audioPodcast.step1Title", "estimatedMinutes": 5, "actionDescriptionKey": "hobbies.audioPodcast.step1Desc" },
+      { "stepNumber": 2, "titleKey": "hobbies.audioPodcast.step2Title", "estimatedMinutes": 15, "actionDescriptionKey": "hobbies.audioPodcast.step2Desc" },
+      { "stepNumber": 3, "titleKey": "hobbies.audioPodcast.step3Title", "estimatedMinutes": 10, "actionDescriptionKey": "hobbies.audioPodcast.step3Desc" }
+    ]
+  },
+  {
+    "id": "creative-writing",
+    "titleKey": "hobbies.creativeWriting.title",
+    "category": "writing",
+    "difficultyLevel": "BEGINNER_FRIENDLY",
+    "iconName": "ic-pen",
+    "marketCostEstimate": 1500000,
+    "marketCostFormatted": "Rp 1.500.000+",
+    "marketCostDescriptionKey": "hobbies.creativeWriting.marketDesc",
+    "zeroCostAlternative": {
+      "tools": ["Google Docs (Gratis)", "Notepad Bawaan", "Buku Catatan Lama"],
+      "guideSummaryKey": "hobbies.creativeWriting.zeroSummary",
+      "freeResources": [
+        { "name": "Google Docs", "url": "https://docs.google.com", "isCompletelyFree": true }
+      ]
+    },
+    "quickSteps": [
+      { "stepNumber": 1, "titleKey": "hobbies.creativeWriting.step1Title", "estimatedMinutes": 10, "actionDescriptionKey": "hobbies.creativeWriting.step1Desc" },
+      { "stepNumber": 2, "titleKey": "hobbies.creativeWriting.step2Title", "estimatedMinutes": 10, "actionDescriptionKey": "hobbies.creativeWriting.step2Desc" },
+      { "stepNumber": 3, "titleKey": "hobbies.creativeWriting.step3Title", "estimatedMinutes": 10, "actionDescriptionKey": "hobbies.creativeWriting.step3Desc" }
+    ]
+  },
+  {
+    "id": "diy-craft",
+    "titleKey": "hobbies.diyCraft.title",
+    "category": "craft",
+    "difficultyLevel": "BEGINNER_FRIENDLY",
+    "iconName": "ic-scissors",
+    "marketCostEstimate": 1200000,
+    "marketCostFormatted": "Rp 1.200.000+",
+    "marketCostDescriptionKey": "hobbies.diyCraft.marketDesc",
+    "zeroCostAlternative": {
+      "tools": ["Kardus Bekas", "Gunting Rumahan", "Lem Kertas"],
+      "guideSummaryKey": "hobbies.diyCraft.zeroSummary",
+      "freeResources": [
+        { "name": "Inspirasi Kerajinan Daur Ulang", "url": "https://pinterest.com", "isCompletelyFree": true }
+      ]
+    },
+    "quickSteps": [
+      { "stepNumber": 1, "titleKey": "hobbies.diyCraft.step1Title", "estimatedMinutes": 10, "actionDescriptionKey": "hobbies.diyCraft.step1Desc" },
+      { "stepNumber": 2, "titleKey": "hobbies.diyCraft.step2Title", "estimatedMinutes": 10, "actionDescriptionKey": "hobbies.diyCraft.step2Desc" },
+      { "stepNumber": 3, "titleKey": "hobbies.diyCraft.step3Title", "estimatedMinutes": 10, "actionDescriptionKey": "hobbies.diyCraft.step3Desc" }
+    ]
+  }
+]

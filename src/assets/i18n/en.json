@@ -1,0 +1,157 @@
+{
+  "LandingBrandName": "minatmu.id",
+  "LandingBrandPrefix": "minatmu",
+  "LandingBrandSuffix": ".id",
+  "LandingBrandLogoAlt": "minatmu.id Logo",
+  "LandingHeroTitleHeader": "Find your passion here.",
+  "LandingHeroSubtitleDescription": "Know yourself, explore what you love, and discover the best potential within you.",
+  "LandingHeroStartButtonLabel": "Start Finding Interests",
+
+  "HobbyCatalogSectionTitleHeader": "Explore Interests With Zero Risk",
+  "HobbyCatalogSectionSubtitleDescription": "Try it first for Rp0, then decide. No need for a million-rupiah commitment just to know if you like it.",
+  "HobbyCatalogCategoryAllLabel": "All",
+  "HobbyCatalogCategoryTechLabel": "Technology",
+  "HobbyCatalogCategoryVisualLabel": "Visual Design",
+  "HobbyCatalogCategoryCulinaryLabel": "Coffee & Culinary",
+  "HobbyCatalogCategoryAudioLabel": "Music & Audio",
+  "HobbyCatalogCategoryWritingLabel": "Writing",
+  "HobbyCatalogCategoryCraftLabel": "DIY Craft",
+  "HobbyCatalogDifficultyBeginnerLabel": "Beginner Friendly",
+  "HobbyCatalogDifficultyModerateLabel": "Moderate Level",
+
+  "HobbyCardMarketCostLabel": "Commercial Course Cost",
+  "HobbyCardZeroCostLabel": "Try It Yourself Today",
+  "HobbyCardZeroCostValueLabel": "IDR 0 (100% Free)",
+  "HobbyCardViewGuideButtonLabel": "View 30-Minute Guide",
+  "HobbyCardHideGuideButtonLabel": "Hide Guide",
+  "HobbyCardZeroCostToolsLabel": "Free Tools/Software You Need",
+  "HobbyCardQuickStepsLabel": "30-Minute Experiment Steps",
+  "HobbyCardFreeResourceLinkLabel": "Open Free Resource",
+  "HobbyCardStepMinutesSuffixLabel": "min",
+  "HobbyCardIllustrationAltPrefix": "Interest icon",
+
+  "HobbyGuideModalTitlePrefix": "30-Minute Experiment Guide",
+  "HobbyGuideModalCloseButtonAriaLabel": "Close 30-minute experiment guide modal",
+  "HobbyGuideModalCloseActionLabel": "Close Guide",
+
+  "WorkShowcaseSectionTitleHeader": "Validated Work Showcase",
+  "WorkShowcaseSectionSubtitleDescription": "Display your first mini creation and receive a warm appreciation directly from the Website Owner.",
+  "WorkShowcaseZeroPublicCommentNoticeLabel": "Zero Public Comments — Only Warm Validation From the Website Owner",
+  "WorkShowcaseFounderBadgeLabel": "Website Owner Validation",
+  "WorkShowcaseExternalLinkLabel": "View Work Showcase",
+  "WorkShowcaseAuthorPrefixLabel": "By",
+  "WorkShowcasePostButtonLabel": "Post Your Work (Rp10,000)",
+  "WorkShowcasePriceBadgeLabel": "Rp 10,000 / Post",
+  "WorkShowcaseIllustrationAltPrefix": "Work photo",
+
+  "WorkPostingModalTitleHeader": "Post Your Work",
+  "WorkPostingModalSubtitleDescription": "Interactive preview — this submission is a simulation (view-only prototype).",
+  "WorkPostingModalCloseButtonAriaLabel": "Close work posting modal",
+  "WorkPostingModalAuthorNameLabel": "Nickname",
+  "WorkPostingModalAuthorNamePlaceholder": "Example: Dimas",
+  "WorkPostingModalHobbySelectLabel": "Interest Category",
+  "WorkPostingModalHobbySelectPlaceholder": "Choose the interest you explored",
+  "WorkPostingModalPhotoUrlLabel": "1 Work Photo",
+  "WorkPostingModalPhotoUrlPlaceholder": "Paste the link to your work photo",
+  "WorkPostingModalStoryLabel": "Process Story",
+  "WorkPostingModalStoryPlaceholder": "Tell us about the process and your satisfaction when this work was finished",
+  "WorkPostingModalExternalLinkLabel": "1 External Showcase Link (Optional)",
+  "WorkPostingModalExternalLinkPlaceholder": "Link to portfolio, social media, or repo",
+  "WorkPostingModalPriceSummaryLabel": "Validation & Publishing Fee: {{price}}",
+  "WorkPostingModalSubmitButtonLabel": "Continue to Payment Rp10,000",
+  "WorkPostingModalFieldRequiredErrorLabel": "This field is required",
+  "WorkPostingModalStoryTooShortErrorLabel": "Describe your process in at least 20 characters",
+  "WorkPostingModalExternalLinkInvalidErrorLabel": "Enter a valid link (must start with http:// or https://)",
+  "WorkPostingModalPaymentStepTitleLabel": "QRIS Payment Simulation",
+  "WorkPostingModalPaymentStepDescriptionLabel": "Scan this simulated QRIS to complete your work validation. No real transaction occurs in this prototype.",
+  "WorkPostingModalConfirmPaymentButtonLabel": "Confirm Payment Rp10,000",
+  "WorkPostingModalBackButtonLabel": "Back",
+  "WorkPostingModalSuccessTitleLabel": "Your Work Is Live!",
+  "WorkPostingModalSuccessDescriptionLabel": "Your work is now showcased and has received a warm validation from the Website Owner.",
+  "WorkPostingModalSuccessCtaLabel": "View in Showcase",
+  "WorkPostingModalSimulatedFounderComment": "Your courage to take this first step is already amazing! The detail you put into this shows real effort and intention. Try one more small experiment this week — I'm looking forward to your next progress.",
+
+  "hobbies": {
+    "webDev": {
+      "title": "Web Development / Coding",
+      "marketDesc": "Fast-track coding bootcamps are typically priced at IDR 3,500,000 and up for months-long curricula.",
+      "zeroSummary": "With just a browser and a free code editor, you can already build your first interactive web page today.",
+      "step1Title": "Open a Free Online Editor",
+      "step1Desc": "Open StackBlitz or CodePen in your browser, no installation needed.",
+      "step2Title": "Write One Interactive Button",
+      "step2Desc": "Create one HTML button that changes color on click using simple CSS.",
+      "step3Title": "Save & Screenshot the Result",
+      "step3Desc": "Screenshot your work as proof of your first successful experiment."
+    },
+    "design3d": {
+      "title": "3D Design & Sketching",
+      "marketDesc": "Professional 3D design classes at creative studios are typically priced at IDR 2,800,000 and up per module.",
+      "zeroSummary": "Blender, free and open source, lets you create a simple 3D object without spending a single rupiah.",
+      "step1Title": "Download Blender for Free",
+      "step1Desc": "Install Blender from its official site, completely free for anyone.",
+      "step2Title": "Shape One Basic Object",
+      "step2Desc": "Modify one default cube into a simple shape like a mug or a mini chair.",
+      "step3Title": "Render One Preview Image",
+      "step3Desc": "Do a quick render to see the result of your first 3D work."
+    },
+    "manualBrew": {
+      "title": "Manual Brew Coffee",
+      "marketDesc": "Barista classes and manual brew starter kits at coffee shops typically reach IDR 1,800,000 and up.",
+      "zeroSummary": "A kitchen cloth filter and local ground coffee are enough to brew your first manual coffee.",
+      "step1Title": "Prepare What You Have",
+      "step1Desc": "Use a clean kitchen cloth filter and a glass cup you already have at home.",
+      "step2Title": "Brew With a Simple Ratio",
+      "step2Desc": "Slowly pour hot water over the ground coffee at a 1:15 ratio while observing the aroma.",
+      "step3Title": "Taste & Note the Flavor",
+      "step3Desc": "Write down your first impression of the taste as proof of your own brewing experiment."
+    },
+    "audioPodcast": {
+      "title": "Audio & Podcast Production",
+      "marketDesc": "Audio production classes and recording studio rentals typically reach IDR 2,200,000 and up.",
+      "zeroSummary": "Free Audacity software and your phone's built-in headset are enough to record your first audio.",
+      "step1Title": "Download Audacity for Free",
+      "step1Desc": "Install Audacity, an open source recording and editing software, at no cost.",
+      "step2Title": "Record One Short Clip",
+      "step2Desc": "Record a short 30-second narration or story using your phone's built-in headset.",
+      "step3Title": "Trim & Export the Result",
+      "step3Desc": "Trim the unnecessary parts and export it as your first audio file."
+    },
+    "creativeWriting": {
+      "title": "Creative Writing",
+      "marketDesc": "Online creative writing classes with a mentor are typically priced at IDR 1,500,000 and up.",
+      "zeroSummary": "Free Google Docs is enough to write your first short story anytime.",
+      "step1Title": "Open a Free Blank Document",
+      "step1Desc": "Open Google Docs and prepare one new blank page.",
+      "step2Title": "Write One Opening Paragraph",
+      "step2Desc": "Write one opening paragraph about the most memorable moment of your day.",
+      "step3Title": "Re-read & Polish It",
+      "step3Desc": "Re-read your writing once more and polish any awkward sentences."
+    },
+    "diyCraft": {
+      "title": "DIY Craft",
+      "marketDesc": "Handicraft kits and DIY workshop classes at creative stores typically reach IDR 1,200,000 and up.",
+      "zeroSummary": "Used cardboard and paper glue at home are enough to make your first mini craft.",
+      "step1Title": "Gather Used Materials",
+      "step1Desc": "Gather used cardboard, old paper, and glue you already have at home.",
+      "step2Title": "Shape One Simple Pattern",
+      "step2Desc": "Cut and shape a simple pattern like a small box or a mini figure.",
+      "step3Title": "Assemble & Decorate the Result",
+      "step3Desc": "Assemble the pieces and decorate them with your favorite colors."
+    }
+  },
+
+  "works": {
+    "work001": {
+      "story": "I was hesitant at first since I had never coded before. After following the 30-minute guide, I finally made my first interactive button. It felt so satisfying seeing my own code actually work.",
+      "founderComment": "Your first interactive button is very neatly structured, Dimas! The color transition already feels smooth. Try adding one small hover animation in your next experiment."
+    },
+    "work002": {
+      "story": "I used to only drink instant coffee sachets. I tried brewing manually with a kitchen cloth filter, and the taste turned out so much richer. The process was really calming after a long day at work.",
+      "founderComment": "Your brew ratio is already spot on, Siti — the color looks clear and the aroma must be strong. Try experimenting with slightly lower water temperature in your next attempt."
+    },
+    "work003": {
+      "story": "It was my first time opening Blender and I was really confused at the start. After following the basic steps, I managed to make a simple 3D mug object. I'm really proud I finished it on my own.",
+      "founderComment": "The proportions of your 3D mug are already very pleasant to look at, Raka! The handle detail is neat. Try adding a simple texture in your next render for a more lifelike feel."
+    }
+  }
+}

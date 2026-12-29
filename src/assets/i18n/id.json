@@ -1,0 +1,157 @@
+{
+  "LandingBrandName": "minatmu.id",
+  "LandingBrandPrefix": "minatmu",
+  "LandingBrandSuffix": ".id",
+  "LandingBrandLogoAlt": "Logo minatmu.id",
+  "LandingHeroTitleHeader": "Temukan minatmu di sini.",
+  "LandingHeroSubtitleDescription": "Kenali dirimu, eksplorasi hal yang kamu sukai, dan temukan potensi terbaik dalam dirimu.",
+  "LandingHeroStartButtonLabel": "Mulai Cari Minat",
+
+  "HobbyCatalogSectionTitleHeader": "Jelajahi Minat Tanpa Risiko",
+  "HobbyCatalogSectionSubtitleDescription": "Coba dulu dengan Rp0, baru putuskan. Tidak perlu modal jutaan rupiah untuk tahu apakah kamu suka.",
+  "HobbyCatalogCategoryAllLabel": "Semua",
+  "HobbyCatalogCategoryTechLabel": "Teknologi",
+  "HobbyCatalogCategoryVisualLabel": "Desain Visual",
+  "HobbyCatalogCategoryCulinaryLabel": "Kopi & Kuliner",
+  "HobbyCatalogCategoryAudioLabel": "Musik & Audio",
+  "HobbyCatalogCategoryWritingLabel": "Menulis",
+  "HobbyCatalogCategoryCraftLabel": "Kerajinan DIY",
+  "HobbyCatalogDifficultyBeginnerLabel": "Ramah Pemula",
+  "HobbyCatalogDifficultyModerateLabel": "Level Menengah",
+
+  "HobbyCardMarketCostLabel": "Biaya Kursus Komersial",
+  "HobbyCardZeroCostLabel": "Coba Mandiri Hari Ini",
+  "HobbyCardZeroCostValueLabel": "Rp 0 (100% Gratis)",
+  "HobbyCardViewGuideButtonLabel": "Lihat Panduan 30 Menit",
+  "HobbyCardHideGuideButtonLabel": "Tutup Panduan",
+  "HobbyCardZeroCostToolsLabel": "Alat/Software Gratis yang Kamu Butuhkan",
+  "HobbyCardQuickStepsLabel": "Langkah Eksperimen 30 Menit",
+  "HobbyCardFreeResourceLinkLabel": "Buka Sumber Gratis",
+  "HobbyCardStepMinutesSuffixLabel": "menit",
+  "HobbyCardIllustrationAltPrefix": "Ikon minat",
+
+  "HobbyGuideModalTitlePrefix": "Panduan Eksperimen 30 Menit",
+  "HobbyGuideModalCloseButtonAriaLabel": "Tutup modal panduan 30 menit",
+  "HobbyGuideModalCloseActionLabel": "Tutup Panduan",
+
+  "WorkShowcaseSectionTitleHeader": "Etalase Karya Tervalidasi",
+  "WorkShowcaseSectionSubtitleDescription": "Pajang karya mini pertamamu dan terima apresiasi hangat langsung dari Pemilik Website.",
+  "WorkShowcaseZeroPublicCommentNoticeLabel": "Zero Komentar Publik — Hanya Validasi Hangat dari Pemilik Website",
+  "WorkShowcaseFounderBadgeLabel": "Validasi Pemilik Website",
+  "WorkShowcaseExternalLinkLabel": "Lihat Pameran Karya",
+  "WorkShowcaseAuthorPrefixLabel": "Oleh",
+  "WorkShowcasePostButtonLabel": "Posting Karyamu (Rp10.000)",
+  "WorkShowcasePriceBadgeLabel": "Rp 10.000 / Posting",
+  "WorkShowcaseIllustrationAltPrefix": "Foto karya",
+
+  "WorkPostingModalTitleHeader": "Posting Karyamu",
+  "WorkPostingModalSubtitleDescription": "Pratinjau interaktif — pengajuan ini adalah simulasi (view-only prototype).",
+  "WorkPostingModalCloseButtonAriaLabel": "Tutup modal posting karya",
+  "WorkPostingModalAuthorNameLabel": "Nama Panggilan",
+  "WorkPostingModalAuthorNamePlaceholder": "Contoh: Dimas",
+  "WorkPostingModalHobbySelectLabel": "Pilihan Bidang Minat",
+  "WorkPostingModalHobbySelectPlaceholder": "Pilih bidang minat yang kamu ulik",
+  "WorkPostingModalPhotoUrlLabel": "1 Foto Karya",
+  "WorkPostingModalPhotoUrlPlaceholder": "Tempel tautan foto karyamu",
+  "WorkPostingModalStoryLabel": "Cerita Proses Mengulik",
+  "WorkPostingModalStoryPlaceholder": "Ceritakan proses dan kepuasanmu saat karya ini selesai",
+  "WorkPostingModalExternalLinkLabel": "1 Link Eksternal Pameran (Opsional)",
+  "WorkPostingModalExternalLinkPlaceholder": "Tautan portofolio, media sosial, atau repo",
+  "WorkPostingModalPriceSummaryLabel": "Biaya Validasi & Tayang: {{price}}",
+  "WorkPostingModalSubmitButtonLabel": "Lanjut Pembayaran Rp10.000",
+  "WorkPostingModalFieldRequiredErrorLabel": "Bidang ini wajib diisi",
+  "WorkPostingModalStoryTooShortErrorLabel": "Ceritakan proses ulikanmu minimal 20 karakter",
+  "WorkPostingModalExternalLinkInvalidErrorLabel": "Masukkan tautan yang valid (harus diawali http:// atau https://)",
+  "WorkPostingModalPaymentStepTitleLabel": "Simulasi Pembayaran QRIS",
+  "WorkPostingModalPaymentStepDescriptionLabel": "Pindai QRIS simulasi ini untuk menuntaskan validasi karyamu. Tidak ada transaksi nyata pada prototipe ini.",
+  "WorkPostingModalConfirmPaymentButtonLabel": "Konfirmasi Pembayaran Rp10.000",
+  "WorkPostingModalBackButtonLabel": "Kembali",
+  "WorkPostingModalSuccessTitleLabel": "Karyamu Berhasil Tayang!",
+  "WorkPostingModalSuccessDescriptionLabel": "Karyamu sudah tampil di etalase dan menerima validasi hangat dari Pemilik Website.",
+  "WorkPostingModalSuccessCtaLabel": "Lihat di Etalase",
+  "WorkPostingModalSimulatedFounderComment": "Keberanianmu memulai langkah pertama ini sudah luar biasa! Detail yang kamu kerjakan terlihat penuh usaha dan niat. Coba satu ulikan kecil lagi minggu ini, ya — aku tunggu progresmu berikutnya.",
+
+  "hobbies": {
+    "webDev": {
+      "title": "Web Development / Coding",
+      "marketDesc": "Kursus bootcamp coding kilat umumnya dibanderol Rp 3.500.000 ke atas untuk kurikulum berbulan-bulan.",
+      "zeroSummary": "Cukup browser dan editor kode gratis, kamu sudah bisa membuat halaman web interaktif pertamamu hari ini.",
+      "step1Title": "Buka Editor Online Gratis",
+      "step1Desc": "Buka StackBlitz atau CodePen di browser, tanpa perlu instalasi apa pun.",
+      "step2Title": "Tulis Satu Tombol Interaktif",
+      "step2Desc": "Buat satu tombol HTML yang mengubah warna saat diklik menggunakan CSS sederhana.",
+      "step3Title": "Simpan & Tangkap Layar Hasilnya",
+      "step3Desc": "Screenshot hasil karyamu sebagai bukti eksperimen pertama yang berhasil."
+    },
+    "design3d": {
+      "title": "Desain & Sketsa 3D",
+      "marketDesc": "Kelas desain 3D profesional di studio kreatif biasanya dipatok Rp 2.800.000 ke atas per modul.",
+      "zeroSummary": "Blender gratis dan open source memungkinkanmu membuat objek 3D sederhana tanpa biaya sepeser pun.",
+      "step1Title": "Unduh Blender Gratis",
+      "step1Desc": "Instal Blender dari situs resminya, sepenuhnya gratis untuk siapa saja.",
+      "step2Title": "Bentuk Satu Objek Dasar",
+      "step2Desc": "Modifikasi satu kubus default menjadi bentuk sederhana seperti mug atau kursi mini.",
+      "step3Title": "Render Satu Gambar Pratinjau",
+      "step3Desc": "Lakukan render cepat untuk melihat hasil karya 3D pertamamu."
+    },
+    "manualBrew": {
+      "title": "Kopi Manual Brew",
+      "marketDesc": "Kelas barista dan starter kit manual brew di kedai kopi umumnya mencapai Rp 1.800.000 ke atas.",
+      "zeroSummary": "Saringan kain dapur dan kopi bubuk lokal sudah cukup untuk menyeduh kopi manual pertamamu.",
+      "step1Title": "Siapkan Alat Seadanya",
+      "step1Desc": "Gunakan saringan kain dapur bersih dan cangkir kaca yang sudah ada di rumah.",
+      "step2Title": "Seduh dengan Rasio Sederhana",
+      "step2Desc": "Tuang air panas perlahan ke kopi bubuk dengan rasio 1:15 sambil mengamati aromanya.",
+      "step3Title": "Cicipi & Catat Rasanya",
+      "step3Desc": "Catat kesan rasa pertamamu sebagai bukti eksperimen seduhan mandiri."
+    },
+    "audioPodcast": {
+      "title": "Produksi Audio & Podcast",
+      "marketDesc": "Kelas produksi audio dan sewa studio rekaman umumnya mencapai Rp 2.200.000 ke atas.",
+      "zeroSummary": "Audacity gratis dan headset bawaan HP sudah cukup untuk merekam audio pertamamu.",
+      "step1Title": "Unduh Audacity Gratis",
+      "step1Desc": "Instal Audacity, software rekam dan edit audio open source tanpa biaya.",
+      "step2Title": "Rekam Satu Klip Pendek",
+      "step2Desc": "Rekam narasi atau cerita singkat selama 30 detik menggunakan headset bawaan HP.",
+      "step3Title": "Potong & Ekspor Hasilnya",
+      "step3Desc": "Potong bagian yang tidak perlu dan ekspor sebagai file audio pertamamu."
+    },
+    "creativeWriting": {
+      "title": "Menulis Kreatif",
+      "marketDesc": "Kelas menulis kreatif daring dengan mentor umumnya dibanderol Rp 1.500.000 ke atas.",
+      "zeroSummary": "Google Docs gratis sudah cukup untuk menulis cerita pendek pertamamu kapan saja.",
+      "step1Title": "Buka Dokumen Kosong Gratis",
+      "step1Desc": "Buka Google Docs dan siapkan satu halaman kosong baru.",
+      "step2Title": "Tulis Satu Paragraf Pembuka",
+      "step2Desc": "Tulis satu paragraf pembuka cerita tentang momen yang paling berkesan hari ini.",
+      "step3Title": "Baca Ulang & Rapikan",
+      "step3Desc": "Baca ulang tulisanmu sekali lagi dan rapikan kalimat yang terasa janggal."
+    },
+    "diyCraft": {
+      "title": "Kerajinan DIY",
+      "marketDesc": "Kit kerajinan tangan dan kelas workshop DIY di toko kreatif umumnya mencapai Rp 1.200.000 ke atas.",
+      "zeroSummary": "Kardus bekas dan lem kertas di rumah sudah cukup untuk membuat kerajinan mini pertamamu.",
+      "step1Title": "Kumpulkan Bahan Bekas",
+      "step1Desc": "Kumpulkan kardus bekas, kertas lama, dan lem yang sudah ada di rumah.",
+      "step2Title": "Bentuk Satu Pola Sederhana",
+      "step2Desc": "Gunting dan bentuk pola sederhana seperti kotak kecil atau figur mini.",
+      "step3Title": "Rakit & Hias Hasilnya",
+      "step3Desc": "Rakit potongan tersebut dan hias dengan warna favoritmu."
+    }
+  },
+
+  "works": {
+    "work001": {
+      "story": "Awalnya ragu karena belum pernah ngoding sama sekali. Setelah ikuti panduan 30 menit, akhirnya berhasil bikin tombol interaktif pertama. Rasanya puas banget lihat kodeku benar-benar jalan.",
+      "founderComment": "Tombol interaktif pertamamu ini rapi banget strukturnya, Dimas! Transisi warnanya juga sudah terasa halus. Coba tambahkan satu animasi hover kecil di eksperimen berikutnya, ya."
+    },
+    "work002": {
+      "story": "Selama ini cuma minum kopi sachet. Coba seduh manual pakai saringan kain dapur, ternyata rasanya jauh lebih kaya. Prosesnya menenangkan banget setelah seharian kerja.",
+      "founderComment": "Rasio seduhanmu sudah pas, Siti — warnanya terlihat jernih dan aromanya pasti kuat. Coba eksperimen dengan suhu air yang sedikit lebih rendah di percobaan selanjutnya."
+    },
+    "work003": {
+      "story": "Baru pertama kali buka Blender dan bingung banget di awal. Setelah ikuti langkah dasar, berhasil bikin objek mug 3D sederhana. Bangga banget bisa menyelesaikannya sendiri.",
+      "founderComment": "Proporsi mug 3D buatanmu sudah sangat nyaman dilihat, Raka! Detail pegangannya rapi. Coba tambahkan tekstur sederhana di render berikutnya untuk kesan yang lebih hidup."
+    }
+  }
+}
