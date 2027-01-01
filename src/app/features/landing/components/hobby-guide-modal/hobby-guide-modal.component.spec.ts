@@ -1,6 +1,6 @@
 import { ComponentFixture, TestBed } from '@angular/core/testing';
 import { provideTranslateService } from '@ngx-translate/core';
-import { describe, beforeEach, it, expect } from 'vitest';
+import { describe, beforeEach, afterEach, it, expect, vi } from 'vitest';
 import { HobbyGuideModalComponent } from './hobby-guide-modal.component';
 import { HobbyTrack } from '@core/models/hobby-track.model';
 
@@ -9,30 +9,67 @@ describe('HobbyGuideModalComponent', () => {
   let component: HobbyGuideModalComponent;
 
   const mockHobby: HobbyTrack = {
-    id: 'web-dev',
-    titleKey: 'hobbies.webDev.title',
-    category: 'tech',
+    id: 'micro_saas',
+    titleKey: 'Micro-SaaS Developer',
+    name: 'Micro-SaaS Developer',
+    category: 'ai-data',
+    categoryLabel: 'AI & Data',
     difficultyLevel: 'BEGINNER_FRIENDLY',
-    iconName: 'ic-code',
-    marketCostEstimate: 3500000,
-    marketCostFormatted: 'Rp 3.500.000+',
-    marketCostDescriptionKey: 'hobbies.webDev.marketDesc',
+    badge: 'Ramah Pemula',
+    iconName: 'window',
+    descriptionHtml: 'Bikin <b>aplikasi sederhana</b> pakai AI.',
+    reasonHtml: '<b>Lovable</b> yang menulis kodenya.',
+    detailHtml: 'Latihannya <b>kalkulator harga jual</b>.',
+    firstWorkHtml: '<b>Aplikasi sederhana buatanmu</b>, sudah publish.',
+    needsHtml: ['<b>HP</b>', '<b>Akun Lovable</b>'],
+    showcaseMomentHtml:
+      'Screenshot <b>aplikasi buatanmu</b>. <b>Berikutnya websitemu belajar menulis</b> jadi kamu dapat caption <b>tanpa nulis dari nol</b>.',
+    marketCostEstimate: 0,
+    marketCostFormatted: 'Rp0',
+    marketCostDescriptionKey: 'Bikin aplikasi sederhana pakai AI.',
     zeroCostAlternative: {
-      tools: ['VS Code', 'Chrome'],
-      guideSummaryKey: 'hobbies.webDev.zeroSummary',
-      freeResources: [{ name: 'StackBlitz', url: 'https://stackblitz.com', isCompletelyFree: true }]
+      tools: ['HP', 'Akun Lovable'],
+      guideSummaryKey: 'Lovable yang menulis kodenya.',
+      freeResources: []
     },
-    quickSteps: [
+    quickSteps: [],
+    guideSteps: [
+      { title: 'Kenali contohnya', minutes: 3, linesHtml: ['Contoh kita <b>kalkulator</b>.'] },
+      { title: 'Buka Lovable', minutes: 3, linesHtml: ['Buka <b>Lovable</b>.'] },
       {
-        stepNumber: 1,
-        titleKey: 'hobbies.webDev.step1Title',
-        estimatedMinutes: 10,
-        actionDescriptionKey: 'hobbies.webDev.step1Desc'
-      }
+        title: 'Copy paste prompt ini',
+        minutes: 5,
+        linesHtml: ['<b>Copy</b> prompt di bawah.'],
+        prompt: 'Buatkan kalkulator harga jual.',
+        noteHtml: '<b>Boleh diubah:</b> warna.'
+      },
+      { title: 'Cek hitungannya', minutes: 5, linesHtml: ['Harga jual harus <b>Rp12.000</b>.'] },
+      {
+        title: 'Publish',
+        minutes: 4,
+        linesHtml: ['Tekan <b>Publish</b>.'],
+        refs: [{ title: 'Dokumentasi Lovable', url: 'https://docs.lovable.dev', what: 'baca bagian publish' }]
+      },
+      { title: 'Bikin versimu sendiri', minutes: 10, linesHtml: ['Pilih <b>satu alat hitung</b>.'] }
     ]
   };
 
+  function buttonByText(text: string): HTMLButtonElement {
+    const buttons: HTMLButtonElement[] = Array.from((fixture.nativeElement as HTMLElement).querySelectorAll<HTMLButtonElement>('button'));
+    const found = buttons.find((button) => button.textContent?.includes(text));
+    if (!found) {
+      throw new Error(`Button not found: ${text}`);
+    }
+    return found;
+  }
+
+  function openGuide(): void {
+    buttonByText('HobbyGuideModalStartButtonLabel').click();
+    fixture.detectChanges();
+  }
+
   beforeEach(async () => {
+    localStorage.clear();
     await TestBed.configureTestingModule({
       imports: [HobbyGuideModalComponent],
       providers: [provideTranslateService()]
@@ -44,49 +81,115 @@ describe('HobbyGuideModalComponent', () => {
     fixture.detectChanges();
   });
 
+  afterEach(() => {
+    vi.unstubAllGlobals();
+    vi.restoreAllMocks();
+  });
+
   it('should create the hobby guide modal component', () => {
     expect(component).toBeTruthy();
   });
 
-  it('should render modal header with hobby title and close button', () => {
+  it('should render title, Ramah Pemula badge, first work and needs before the guide opens', () => {
     const element = fixture.nativeElement as HTMLElement;
-    const title = element.querySelector('#hobby-guide-modal-title');
-    expect(title).toBeTruthy();
-    expect(title?.textContent).toContain('hobbies.webDev.title');
-
-    const closeBtn = element.querySelector('button[aria-label="HobbyGuideModalCloseButtonAriaLabel"]');
-    expect(closeBtn).toBeTruthy();
+    expect(element.querySelector('#hobby-guide-modal-title')?.textContent).toContain('Micro-SaaS Developer');
+    expect(element.textContent).toContain('Ramah Pemula');
+    expect(element.textContent).toContain('HobbyGuideModalFirstWorkHeader');
+    expect(element.textContent).toContain('Aplikasi sederhana buatanmu');
+    expect(element.textContent).toContain('HobbyGuideModalNeedsHeader');
+    expect(element.textContent).toContain('Akun Lovable');
+    expect(element.querySelectorAll('ol li').length).toBe(0);
   });
 
-  it('should render structured 30-minute quick steps, free tools, and resources in modal body', () => {
+  it('should show 6 steps totalling 30 minutes and the showcase moment after starting', () => {
+    openGuide();
     const element = fixture.nativeElement as HTMLElement;
-    expect(element.textContent).toContain('hobbies.webDev.zeroSummary');
-    expect(element.textContent).toContain('VS Code');
-    expect(element.textContent).toContain('Chrome');
-    expect(element.textContent).toContain('hobbies.webDev.step1Title');
-    expect(element.textContent).toContain('hobbies.webDev.step1Desc');
-    expect(element.textContent).toContain('StackBlitz');
+    const steps = element.querySelectorAll('ol > li');
+    expect(steps.length).toBe(6);
+    expect(element.textContent).toContain('Kenali contohnya');
+    expect(element.textContent).toContain('Bikin versimu sendiri');
+    expect(element.textContent).toContain('HobbyGuideModalShowcaseMomentLabel');
+    const pamerBox = Array.from(element.querySelectorAll('div')).find((div) =>
+      div.textContent?.includes('HobbyGuideModalShowcaseMomentLabel')
+    );
+    expect(pamerBox?.querySelectorAll('b').length).toBeGreaterThanOrEqual(3);
   });
 
-  it('should emit closeModal instantly when header close button is clicked', () => {
+  it('should NOT render a posting button or phrase pointing to it', () => {
+    openGuide();
+    const element = fixture.nativeElement as HTMLElement;
+    expect(element.textContent).not.toContain('Posting Hasil Karyamu');
+    const buttons = Array.from(element.querySelectorAll('button'));
+    expect(buttons.some((button) => button.textContent?.includes('Posting'))).toBe(false);
+  });
+
+  it('should mark steps done in cascade and undo from the cancelled step, saved to localStorage', () => {
+    openGuide();
+    const markButtons = () =>
+      Array.from((fixture.nativeElement as HTMLElement).querySelectorAll<HTMLButtonElement>('button')).filter((button) =>
+        button.textContent?.includes('HobbyGuideModalStepMarkDoneButtonLabel')
+      ) as HTMLButtonElement[];
+
+    markButtons()[2].click();
+    fixture.detectChanges();
+    expect(localStorage.getItem('minatmu-progress-micro_saas')).toBe('3');
+    let doneLabels = Array.from((fixture.nativeElement as HTMLElement).querySelectorAll<HTMLSpanElement>('span')).filter((span) =>
+      span.textContent?.includes('HobbyGuideModalStepDoneLabel')
+    );
+    expect(doneLabels.length).toBe(3);
+
+    const undoButtons = Array.from((fixture.nativeElement as HTMLElement).querySelectorAll<HTMLButtonElement>('button')).filter((button) =>
+      button.textContent?.includes('HobbyGuideModalStepUndoButtonLabel')
+    ) as HTMLButtonElement[];
+    undoButtons[1].click();
+    fixture.detectChanges();
+    expect(localStorage.getItem('minatmu-progress-micro_saas')).toBe('1');
+    doneLabels = Array.from((fixture.nativeElement as HTMLElement).querySelectorAll<HTMLSpanElement>('span')).filter((span) =>
+      span.textContent?.includes('HobbyGuideModalStepDoneLabel')
+    );
+    expect(doneLabels.length).toBe(1);
+  });
+
+  it('should copy the prompt with the clipboard API', async () => {
+    const writeText = vi.fn().mockResolvedValue(undefined);
+    vi.stubGlobal('navigator', { clipboard: { writeText } });
+    openGuide();
+
+    buttonByText('HobbyGuideModalCopyPromptButtonLabel').click();
+    await Promise.resolve();
+    await Promise.resolve();
+    fixture.detectChanges();
+
+    expect(writeText).toHaveBeenCalledWith('Buatkan kalkulator harga jual.');
+    expect(fixture.nativeElement.textContent).toContain('HobbyGuideModalPromptCopiedButtonLabel');
+  });
+
+  it('should fall back to execCommand when the clipboard API fails', async () => {
+    const writeText = vi.fn().mockRejectedValue(new Error('denied'));
+    vi.stubGlobal('navigator', { clipboard: { writeText } });
+    const execCommand = vi.fn().mockReturnValue(true);
+    document.execCommand = execCommand;
+    openGuide();
+
+    buttonByText('HobbyGuideModalCopyPromptButtonLabel').click();
+    await Promise.resolve();
+    await Promise.resolve();
+    fixture.detectChanges();
+
+    expect(execCommand).toHaveBeenCalledWith('copy');
+    expect(fixture.nativeElement.textContent).toContain('HobbyGuideModalPromptCopiedButtonLabel');
+  });
+
+  it('should emit closeModal when header close button is clicked', () => {
     let closed = false;
     component.closeModal.subscribe(() => {
       closed = true;
     });
 
-    const closeBtn = fixture.nativeElement.querySelector('button[aria-label="HobbyGuideModalCloseButtonAriaLabel"]') as HTMLButtonElement;
+    const closeBtn = fixture.nativeElement.querySelector(
+      'button[aria-label="HobbyGuideModalCloseButtonAriaLabel"]'
+    ) as HTMLButtonElement;
     closeBtn.click();
-    expect(closed).toBe(true);
-  });
-
-  it('should emit closeModal instantly when footer close button is clicked', () => {
-    let closed = false;
-    component.closeModal.subscribe(() => {
-      closed = true;
-    });
-
-    const footerBtn = fixture.nativeElement.querySelector('.bg-slate-50 button') as HTMLButtonElement;
-    footerBtn.click();
     expect(closed).toBe(true);
   });
 

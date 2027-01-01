@@ -9,22 +9,24 @@ describe('HobbyCardComponent', () => {
   let component: HobbyCardComponent;
 
   const mockHobby: HobbyTrack = {
-    id: 'web-dev',
-    titleKey: 'hobbies.webDev.title',
-    category: 'tech',
+    id: 'micro_saas',
+    titleKey: 'Micro-SaaS Developer',
+    name: 'Micro-SaaS Developer',
+    category: 'ai-data',
+    categoryLabel: 'AI & Data',
     difficultyLevel: 'BEGINNER_FRIENDLY',
-    iconName: 'ic-code',
-    marketCostEstimate: 3500000,
-    marketCostFormatted: 'Rp 3.500.000+',
-    marketCostDescriptionKey: 'hobbies.webDev.marketDesc',
+    badge: 'Ramah Pemula',
+    iconName: 'window',
+    descriptionHtml: 'Bikin <b>aplikasi sederhana</b> pakai AI.',
+    marketCostEstimate: 0,
+    marketCostFormatted: 'Rp0',
+    marketCostDescriptionKey: 'Bikin aplikasi sederhana pakai AI.',
     zeroCostAlternative: {
-      tools: ['VS Code'],
-      guideSummaryKey: 'hobbies.webDev.zeroSummary',
-      freeResources: [{ name: 'StackBlitz', url: 'https://stackblitz.com', isCompletelyFree: true }]
+      tools: ['HP'],
+      guideSummaryKey: 'Ringkasan panduan',
+      freeResources: []
     },
-    quickSteps: [
-      { stepNumber: 1, titleKey: 'hobbies.webDev.step1Title', estimatedMinutes: 10, actionDescriptionKey: 'hobbies.webDev.step1Desc' }
-    ]
+    quickSteps: []
   };
 
   beforeEach(async () => {
@@ -36,43 +38,34 @@ describe('HobbyCardComponent', () => {
     fixture = TestBed.createComponent(HobbyCardComponent);
     component = fixture.componentInstance;
     fixture.componentRef.setInput('hobby', mockHobby);
+    fixture.detectChanges();
   });
 
   it('should create the hobby card component', () => {
-    fixture.detectChanges();
     expect(component).toBeTruthy();
   });
 
-  it('should display the market cost comparison against the zero cost value', () => {
-    fixture.detectChanges();
+  it('should display the interest name and description with bold emphasis', () => {
     const element = fixture.nativeElement as HTMLElement;
-    expect(element.textContent).toContain('Rp 3.500.000+');
-    expect(element.textContent).toContain('HobbyCardZeroCostValueLabel');
+    expect(element.textContent).toContain('Micro-SaaS Developer');
+    expect(element.querySelector('b')?.textContent).toBe('aplikasi sederhana');
+    expect(element.querySelector('svg')).toBeTruthy();
   });
 
   it('should not contain the guide body inside the card since it is moved to a modal', () => {
-    fixture.detectChanges();
     const element = fixture.nativeElement as HTMLElement;
-    expect(element.textContent).not.toContain('hobbies.webDev.zeroSummary');
-    expect(element.textContent).not.toContain('hobbies.webDev.step1Title');
+    expect(element.textContent).not.toContain('Ringkasan panduan');
   });
 
-  it('should emit openGuide and toggleExpand when the guide button is clicked', () => {
-    fixture.detectChanges();
+  it('should emit openGuide when the whole card is clicked', () => {
     let emittedHobby: HobbyTrack | undefined;
-    let emittedId: string | undefined;
-
     component.openGuide.subscribe((hobby) => {
       emittedHobby = hobby;
-    });
-    component.toggleExpand.subscribe((id) => {
-      emittedId = id;
     });
 
     const button = fixture.nativeElement.querySelector('button') as HTMLButtonElement;
     button.click();
 
     expect(emittedHobby).toEqual(mockHobby);
-    expect(emittedId).toBe('web-dev');
   });
 });

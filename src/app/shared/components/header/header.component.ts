@@ -9,23 +9,35 @@ import { TranslatePipe } from '@ngx-translate/core';
     class: 'sticky top-0 z-50 block w-full'
   },
   template: `
-    <header class="w-full bg-white border-b border-slate-200/80">
-      <div class="w-full px-4 sm:px-6 lg:px-8 h-16 flex items-center justify-between">
-        <div class="flex items-center gap-3">
-          <img
-            src="assets/icons/logo.svg"
-            [alt]="'LandingBrandLogoAlt' | translate"
-            class="w-8 h-8 rounded-lg shadow-sm"
-            width="32"
-            height="32"
-          />
-          <span class="text-lg font-semibold tracking-tight text-slate-900">
-            {{ 'LandingBrandPrefix' | translate }}<span class="text-indigo-600">{{ 'LandingBrandSuffix' | translate }}</span>
+    <header class="w-full bg-white border-b border-slate-200">
+      <div class="w-full px-5 sm:px-10 lg:px-14 h-[65px] flex items-center">
+        <button
+          type="button"
+          (click)="scrollTop()"
+          [attr.aria-label]="'LandingBrandHomeAriaLabel' | translate"
+          class="flex items-center gap-2 cursor-pointer focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-indigo-500 rounded-lg"
+        >
+          <svg
+            class="w-[27px] h-[27px] shrink-0"
+            viewBox="60 60 280 280"
+            role="img"
+            [attr.aria-label]="'LandingBrandLogoAlt' | translate"
+          >
+            <path d="M 109 252 A 105 105 0 0 1 249 107" fill="none" stroke="#4F46E5" stroke-width="50" stroke-linecap="round" />
+            <path d="M 293 151 A 105 105 0 0 1 151 293" fill="none" stroke="#0F766E" stroke-width="50" stroke-linecap="round" />
+            <circle cx="274" cy="126" r="27" fill="#FBBF24" />
+          </svg>
+          <span class="text-lg font-extrabold tracking-tight">
+            <span class="text-indigo-600">{{ 'LandingBrandPrefix' | translate }}</span><span class="text-teal-700">{{ 'LandingBrandSuffix' | translate }}</span>
           </span>
-        </div>
+        </button>
       </div>
     </header>
   `,
   changeDetection: ChangeDetectionStrategy.OnPush
 })
-export class HeaderComponent {}
+export class HeaderComponent {
+  scrollTop(): void {
+    window.scrollTo({ top: 0, behavior: 'smooth' });
+  }
+}

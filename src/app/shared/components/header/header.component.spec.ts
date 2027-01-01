@@ -22,16 +22,24 @@ describe('HeaderComponent', () => {
     expect(component).toBeTruthy();
   });
 
-  it('should render brand logo with correct attributes', () => {
-    const img = fixture.nativeElement.querySelector('img') as HTMLImageElement;
-    expect(img).toBeTruthy();
-    expect(img.getAttribute('src')).toBe('assets/icons/logo.svg');
-    expect(img.getAttribute('width')).toBe('32');
-    expect(img.getAttribute('height')).toBe('32');
+  it('should render the Loop Karya logo mark', () => {
+    const logo = fixture.nativeElement.querySelector('svg[role="img"]') as SVGElement;
+    expect(logo).toBeTruthy();
+    expect(logo.getAttribute('aria-label')).toBe('LandingBrandLogoAlt');
+    expect(logo.querySelectorAll('path').length).toBe(2);
+    expect(logo.querySelector('circle')).toBeTruthy();
   });
 
   it('should render brand text with translate keys', () => {
-    const textElement = fixture.nativeElement.querySelector('span');
-    expect(textElement).toBeTruthy();
+    const element = fixture.nativeElement as HTMLElement;
+    expect(element.textContent).toContain('LandingBrandPrefix');
+    expect(element.textContent).toContain('LandingBrandSuffix');
+  });
+
+  it('should NOT render a login button in Release 1.1 without login', () => {
+    const element = fixture.nativeElement as HTMLElement;
+    const buttons = Array.from(element.querySelectorAll('button'));
+    expect(buttons.length).toBe(1);
+    expect(element.textContent).not.toContain('Masuk');
   });
 });

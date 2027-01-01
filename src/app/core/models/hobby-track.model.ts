@@ -1,4 +1,15 @@
-export type HobbyCategory = 'all' | 'tech' | 'visual' | 'culinary' | 'audio' | 'writing' | 'craft';
+export type HobbyCategory =
+  | 'all'
+  | 'tech'
+  | 'visual'
+  | 'culinary'
+  | 'audio'
+  | 'writing'
+  | 'craft'
+  | 'ai-data'
+  | 'business-product'
+  | 'visual-design'
+  | 'education-language';
 
 export type DifficultyLevel = 'BEGINNER_FRIENDLY' | 'MODERATE';
 
@@ -21,6 +32,22 @@ export interface QuickStep {
   readonly actionDescriptionKey: string;
 }
 
+export interface GuideStepReference {
+  readonly title: string;
+  readonly url: string;
+  readonly what: string;
+}
+
+/** Satu langkah panduan 30 menit prototipe latest (6 langkah per minat). */
+export interface GuideStep {
+  readonly title: string;
+  readonly minutes: number;
+  readonly linesHtml: readonly string[];
+  readonly prompt?: string;
+  readonly noteHtml?: string;
+  readonly refs?: readonly GuideStepReference[];
+}
+
 export interface HobbyTrack {
   readonly id: string;
   readonly titleKey: string;
@@ -32,4 +59,15 @@ export interface HobbyTrack {
   readonly marketCostDescriptionKey: string;
   readonly zeroCostAlternative: ZeroCostAlternative;
   readonly quickSteps: readonly QuickStep[];
+  // Field konten prototipe latest (top 10). Opsional agar data/mock lama tetap valid.
+  readonly name?: string;
+  readonly categoryLabel?: string;
+  readonly badge?: string;
+  readonly descriptionHtml?: string;
+  readonly reasonHtml?: string;
+  readonly detailHtml?: string;
+  readonly firstWorkHtml?: string;
+  readonly needsHtml?: readonly string[];
+  readonly guideSteps?: readonly GuideStep[];
+  readonly showcaseMomentHtml?: string;
 }

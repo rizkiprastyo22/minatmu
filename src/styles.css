@@ -34,6 +34,15 @@
   animation: modalContentFadeIn 280ms cubic-bezier(0.16, 1, 0.3, 1) forwards;
 }
 
+/* Teks kaya dari data panduan (innerHTML): tautan layanan tetap terlihat. */
+.rich-text a {
+  color: #4f46e5;
+  font-weight: 700;
+  text-decoration: underline;
+  text-decoration-color: #c7d2fe;
+  text-underline-offset: 4px;
+}
+
 /* ==========================================================================
    ACCESSIBILITY: PREFERS-REDUCED-MOTION
    ========================================================================== */

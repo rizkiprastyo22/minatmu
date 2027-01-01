@@ -9,4 +9,10 @@ export interface ValidatedWork {
   readonly founderValidationCommentKey: string;
   readonly publishedAt: string;
   readonly priceFormatted: string;
+  // Field contoh etalase prototipe latest. Opsional agar data/mock lama tetap valid.
+  readonly roleLabel?: string;
+  readonly title?: string;
+  readonly description?: string;
+  readonly thumbnailSvg?: string;
+  readonly thumbnailAlt?: string;
 }

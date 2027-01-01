@@ -1,134 +1,1467 @@
 [
   {
-    "id": "web-dev",
-    "titleKey": "hobbies.webDev.title",
-    "category": "tech",
+    "id": "micro_saas",
+    "titleKey": "Micro-SaaS Developer",
+    "name": "Micro-SaaS Developer",
+    "category": "ai-data",
+    "categoryLabel": "AI & Data",
     "difficultyLevel": "BEGINNER_FRIENDLY",
-    "iconName": "ic-code",
-    "marketCostEstimate": 3500000,
-    "marketCostFormatted": "Rp 3.500.000+",
-    "marketCostDescriptionKey": "hobbies.webDev.marketDesc",
+    "badge": "Ramah Pemula",
+    "iconName": "window",
+    "descriptionHtml": "Punya ide aplikasi tapi tidak bisa coding? Bikin <b>aplikasi sederhana</b> pakai AI, lalu publish biar orang lain bisa membukanya.",
+    "reasonHtml": "<b>Lovable</b> yang menulis kodenya dari prompt-mu. Kamu yang menentukan hitungan dan contoh benarnya.",
+    "detailHtml": "Latihannya <b>kalkulator harga jual</b> buat UMKM. Habis itu prompt-nya kamu ubah jadi alat hitung kebutuhanmu sendiri.",
+    "firstWorkHtml": "<b>Aplikasi sederhana buatanmu</b>, sudah publish dan bisa dibuka orang lain. Belum kepikiran alat lain? Kalkulator harga jualnya posting saja.",
+    "needsHtml": [
+      "<b>HP</b>",
+      "<b>Aplikasi browser</b> (contoh: Chrome)",
+      "<b>Akun Lovable</b>, belum punya? <a href='https://lovable.dev' target='_blank' rel='noopener'>daftar dulu</a>",
+      "<b>Ide alat hitungmu</b> (belum ada? pakai contoh kalkulator harga jual)"
+    ],
+    "marketCostEstimate": 0,
+    "marketCostFormatted": "Rp0",
+    "marketCostDescriptionKey": "Punya ide aplikasi tapi tidak bisa coding? Bikin aplikasi sederhana pakai AI, lalu publish biar orang lain bisa membukanya.",
     "zeroCostAlternative": {
-      "tools": ["VS Code / StackBlitz", "Browser DevTools", "MDN Docs"],
-      "guideSummaryKey": "hobbies.webDev.zeroSummary",
+      "tools": [
+        "HP",
+        "Aplikasi browser (contoh: Chrome)",
+        "Akun Lovable, belum punya? daftar dulu",
+        "Ide alat hitungmu (belum ada? pakai contoh kalkulator harga jual)"
+      ],
+      "guideSummaryKey": "Lovable yang menulis kodenya dari prompt-mu. Kamu yang menentukan hitungan dan contoh benarnya.",
       "freeResources": [
-        { "name": "StackBlitz (Online Web IDE)", "url": "https://stackblitz.com", "isCompletelyFree": true }
+        {
+          "name": "Lovable Documentation — Publish your Lovable project (Inggris)",
+          "url": "https://docs.lovable.dev/features/publish",
+          "isCompletelyFree": true
+        }
       ]
     },
     "quickSteps": [
-      { "stepNumber": 1, "titleKey": "hobbies.webDev.step1Title", "estimatedMinutes": 10, "actionDescriptionKey": "hobbies.webDev.step1Desc" },
-      { "stepNumber": 2, "titleKey": "hobbies.webDev.step2Title", "estimatedMinutes": 10, "actionDescriptionKey": "hobbies.webDev.step2Desc" },
-      { "stepNumber": 3, "titleKey": "hobbies.webDev.step3Title", "estimatedMinutes": 10, "actionDescriptionKey": "hobbies.webDev.step3Desc" }
-    ]
+      {
+        "stepNumber": 1,
+        "titleKey": "Kenali contohnya",
+        "estimatedMinutes": 3,
+        "actionDescriptionKey": "Contoh kita kalkulator harga jual UMKM."
+      },
+      {
+        "stepNumber": 2,
+        "titleKey": "Buka Lovable",
+        "estimatedMinutes": 3,
+        "actionDescriptionKey": "Buka Lovable, lalu masuk. Belum punya akun? Daftar dulu di sana."
+      },
+      {
+        "stepNumber": 3,
+        "titleKey": "Copy paste prompt ini",
+        "estimatedMinutes": 5,
+        "actionDescriptionKey": "Copy prompt di bawah, paste ke Lovable, kirim sekali saja."
+      },
+      {
+        "stepNumber": 4,
+        "titleKey": "Cek hitungannya",
+        "estimatedMinutes": 5,
+        "actionDescriptionKey": "Modal Rp10.000, untung 20%. Harga jual harus Rp12.000."
+      },
+      {
+        "stepNumber": 5,
+        "titleKey": "Publish",
+        "estimatedMinutes": 4,
+        "actionDescriptionKey": "Tekan Publish."
+      },
+      {
+        "stepNumber": 6,
+        "titleKey": "Bikin versimu sendiri",
+        "estimatedMinutes": 10,
+        "actionDescriptionKey": "Pilih satu alat hitung yang memang kamu butuhkan."
+      }
+    ],
+    "guideSteps": [
+      {
+        "title": "Kenali contohnya",
+        "minutes": 3,
+        "linesHtml": [
+          "Contoh kita <b>kalkulator harga jual UMKM</b>.",
+          "Modal <b>Rp10.000</b>, untung <b>20%</b>, harga jualnya <b>Rp12.000</b>.",
+          "Kalkulator ini contohnya. Yang kamu posting nanti <b>aplikasi sederhana buatanmu</b>."
+        ]
+      },
+      {
+        "title": "Buka Lovable",
+        "minutes": 3,
+        "linesHtml": [
+          "Buka <a href='https://lovable.dev' target='_blank' rel='noopener'><b>Lovable</b></a>, lalu <b>masuk</b>. Belum punya akun? <b>Daftar dulu</b> di sana.",
+          "Buat <b>proyek baru</b>, kolom prompt-nya masih kosong.",
+          "Kredit Lovable habis? Pakai <a href='https://bolt.new' target='_blank' rel='noopener'><b>Bolt</b></a>, prompt-nya sama."
+        ]
+      },
+      {
+        "title": "Copy paste prompt ini",
+        "minutes": 5,
+        "linesHtml": [
+          "<b>Copy</b> prompt di bawah, <b>paste</b> ke Lovable, kirim <b>sekali saja</b>.",
+          "<b>Tunggu</b> sampai websitenya jadi, jangan kirim prompt lagi sebelum selesai."
+        ],
+        "prompt": "Buatkan satu halaman web kalkulator harga jual untuk pemilik UMKM Indonesia. Satu fungsi saja, selesai dan siap dipakai, bukan contoh tampilan.\n\nTUJUAN\nPengguna mengisi modal per pcs dan persen untung yang diinginkan, lalu melihat harga jual per pcs dan untung per pcs dalam rupiah.\n\nRUMUS, WAJIB PERSIS INI\nUntung per pcs = modal per pcs x persen untung / 100.\nHarga jual per pcs = modal per pcs + untung per pcs.\nPersen untung dihitung dari modal, bukan dari harga jual.\n\nISIAN\n1. Kolom \"Modal per pcs\", contoh terisi 10000.\n2. Kolom \"Persen untung dari modal (%)\", contoh terisi 20.\nKedua kolom memakai keyboard angka di HP. Terima ketikan 10000 dan 10.000 sebagai nilai yang sama. Persen boleh desimal dengan koma, misalnya 12,5.\n\nHASIL\nTampilkan besar dan jelas harga jual per pcs dan untung per pcs, format rupiah titik ribuan tanpa desimal. Hasil langsung tampil saat halaman dibuka, berubah otomatis saat isian diubah, tombol \"Hitung Harga Jual\" menghitung ulang, tombol kecil \"Isi ulang contoh\".\n\nTAMPILAN\nBahasa Indonesia sederhana, judul \"Kalkulator Harga Jual UMKM\", mobile-first satu kolom lebar maksimum 480px, huruf isian minimal 16px, tombol utama lebar penuh tinggi minimal 52px indigo #4F46E5, latar #F5F6FF, teks #1E1B4B, label kolom selalu terlihat.\n\nVALIDASI\nModal kosong nol negatif bukan angka, pesan \"Isi modal yang benar dulu ya, contohnya 10000\". Persen kosong negatif bukan angka lebih dari 1000, pesan \"Isi persen untung yang benar dulu ya, contohnya 20\". Persen 0 boleh. Isian salah jangan tampilkan hasil lama, ganti \"Isi yang benar dulu ya\". Tidak boleh NaN atau undefined.\n\nJANGAN BUAT\nTanpa login, database, pembayaran, halaman lain, gambar internet, tombol tidak berfungsi, fitur tambahan.\n\nKRITERIA SELESAI\nModal 10000 persen 20 hasil 12000 untung 2000. Modal 8000 persen 25 hasil 10000 untung 2000. Modal 15000 persen 0 hasil 15000 untung 0. Semua tombol berfungsi, enak di HP, tidak ada teks Inggris.",
+        "noteHtml": "<b>Boleh diubah:</b> warna, judul, nama toko, contoh angka. <b>Jangan diubah:</b> rumus dan contoh hitungannya."
+      },
+      {
+        "title": "Cek hitungannya",
+        "minutes": 5,
+        "linesHtml": [
+          "Modal <b>Rp10.000</b>, untung <b>20%</b>. Harga jual harus <b>Rp12.000</b>.",
+          "Modal <b>Rp8.000</b>, untung <b>25%</b>. Harga jual harus <b>Rp10.000</b>.",
+          "Modal <b>Rp15.000</b>, untung <b>0%</b>. Harga jual harus <b>Rp15.000</b>.",
+          "<b>Kosongkan</b> satu kolom. Pesan error harus muncul dan hasil lama hilang.",
+          "Ada yang salah? Minta AI <b>betulkan itu saja</b>, sebut contoh yang harus benar."
+        ]
+      },
+      {
+        "title": "Publish",
+        "minutes": 4,
+        "linesHtml": [
+          "Tekan <b>Publish</b>.",
+          "Pilih <b>Visible to anyone with the link</b>, tekan <b>Publish</b> lagi.",
+          "<b>Copy link-nya</b>, buka di browser (jangan buka dari editor).",
+          "Cek sekali lagi, modal <b>Rp10.000</b> harus jadi <b>Rp12.000</b>.",
+          "Link tidak bisa dibuka? Cek lagi pilihan <b>Visible to anyone with the link</b>."
+        ],
+        "refs": [
+          {
+            "title": "Lovable Documentation — Publish your Lovable project (Inggris)",
+            "url": "https://docs.lovable.dev/features/publish",
+            "what": "baca bagian Quick start, publish your first project, tombol Publish dan pilihan penonton"
+          }
+        ]
+      },
+      {
+        "title": "Bikin versimu sendiri",
+        "minutes": 10,
+        "linesHtml": [
+          "Pilih <b>satu alat hitung</b> yang memang kamu butuhkan.",
+          "Di prompt, ubah <b>tujuan, isian, rumus, dan contoh hitungannya</b>.",
+          "<b>Copy paste</b> ke Lovable, lalu <b>publish</b> seperti tadi.",
+          "Belum kepikiran alat lain? <b>Posting kalkulator harga jualnya juga boleh</b>.",
+          "Sebelum posting, cek <b>screenshot hasil, hitungan, tampilan di HP, dan caption-nya</b>."
+        ]
+      }
+    ],
+    "showcaseMomentHtml": "Screenshot <b>aplikasi sederhana buatanmu yang sudah publish</b>. Di caption tulis website ini membantu siapa dan contoh hitungan mana yang kamu pakai buat membuktikan rumusnya benar. <b>Berikutnya websitemu belajar menulis dari isian singkat</b>, jadi kamu dapat caption dan pesan tagihan siap copy <b>tanpa nulis dari nol</b>, nadanya bisa kamu pilih."
   },
   {
-    "id": "design-3d",
-    "titleKey": "hobbies.design3d.title",
-    "category": "visual",
-    "difficultyLevel": "MODERATE",
-    "iconName": "ic-palette",
-    "marketCostEstimate": 2800000,
-    "marketCostFormatted": "Rp 2.800.000+",
-    "marketCostDescriptionKey": "hobbies.design3d.marketDesc",
+    "id": "ai",
+    "titleKey": "AI Assistant & Agent Builder",
+    "name": "AI Assistant & Agent Builder",
+    "category": "ai-data",
+    "categoryLabel": "AI & Data",
+    "difficultyLevel": "BEGINNER_FRIENDLY",
+    "badge": "Ramah Pemula",
+    "iconName": "chat",
+    "descriptionHtml": "Catatan berantakan masih kamu rapikan satu-satu? Bikin <b>asisten pribadi AI</b> yang kamu suruh merapikannya lewat chat, hasilnya format yang sama tiap kali.",
+    "reasonHtml": "Aturan dan format hasilnya kamu tulis di <b>Poe</b>. Asisten pribadi AI-nya mengerjakan masukanmu mengikuti aturan itu tiap kamu suruh lewat chat.",
+    "detailHtml": "Mulai dari <b>asisten pribadi AI catatan pesanan kedai</b>, lalu ganti pekerjaannya dengan urusan berulangmu sendiri.",
+    "firstWorkHtml": "<b>Asisten pribadi AI buatanmu</b>, sudah dites dengan 3 masukan yang jawabannya kamu tahu. Belum kepikiran pekerjaan lain? Asisten pribadi AI catatan pesanannya posting saja.",
+    "needsHtml": [
+      "<b>HP</b>",
+      "<b>Aplikasi browser</b> (contoh: Chrome)",
+      "<b>Akun Poe</b>, belum punya? <a href='https://poe.com' target='_blank' rel='noopener'>daftar dulu</a>",
+      "<b>Pekerjaan berulangmu</b> (belum kepikiran? pakai contoh asisten pribadi AI catatan pesanan)"
+    ],
+    "marketCostEstimate": 0,
+    "marketCostFormatted": "Rp0",
+    "marketCostDescriptionKey": "Catatan berantakan masih kamu rapikan satu-satu? Bikin asisten pribadi AI yang kamu suruh merapikannya lewat chat, hasilnya format yang sama tiap kali.",
     "zeroCostAlternative": {
-      "tools": ["Blender (Gratis & Open Source)", "Mouse Standar", "Tablet Grafis (Opsional)"],
-      "guideSummaryKey": "hobbies.design3d.zeroSummary",
+      "tools": [
+        "HP",
+        "Aplikasi browser (contoh: Chrome)",
+        "Akun Poe, belum punya? daftar dulu",
+        "Pekerjaan berulangmu (belum kepikiran? pakai contoh asisten pribadi AI catatan pesanan)"
+      ],
+      "guideSummaryKey": "Aturan dan format hasilnya kamu tulis di Poe. Asisten pribadi AI-nya mengerjakan masukanmu mengikuti aturan itu tiap kamu suruh lewat chat.",
       "freeResources": [
-        { "name": "Blender.org Download Gratis", "url": "https://www.blender.org", "isCompletelyFree": true }
+        {
+          "name": "Poe Documentation, How to create a prompt bot (Inggris)",
+          "url": "https://github.com/poe-platform/documentation/blob/main/prompt-bots/how-to-create-a-prompt-bot.md",
+          "isCompletelyFree": true
+        }
       ]
     },
     "quickSteps": [
-      { "stepNumber": 1, "titleKey": "hobbies.design3d.step1Title", "estimatedMinutes": 10, "actionDescriptionKey": "hobbies.design3d.step1Desc" },
-      { "stepNumber": 2, "titleKey": "hobbies.design3d.step2Title", "estimatedMinutes": 10, "actionDescriptionKey": "hobbies.design3d.step2Desc" },
-      { "stepNumber": 3, "titleKey": "hobbies.design3d.step3Title", "estimatedMinutes": 10, "actionDescriptionKey": "hobbies.design3d.step3Desc" }
-    ]
+      {
+        "stepNumber": 1,
+        "titleKey": "Kenali contohnya",
+        "estimatedMinutes": 3,
+        "actionDescriptionKey": "Contoh kita asisten catatan pesanan kedai."
+      },
+      {
+        "stepNumber": 2,
+        "titleKey": "Buka Poe",
+        "estimatedMinutes": 3,
+        "actionDescriptionKey": "Buka Poe, lalu masuk. Belum punya akun? Daftar dulu di sana."
+      },
+      {
+        "stepNumber": 3,
+        "titleKey": "Copy paste prompt ini",
+        "estimatedMinutes": 5,
+        "actionDescriptionKey": "Copy prompt di bawah, paste ke kolom Prompt di Poe."
+      },
+      {
+        "stepNumber": 4,
+        "titleKey": "Tes 3 pesanan ini",
+        "estimatedMinutes": 5,
+        "actionDescriptionKey": "Kirim: Rina, kopi susu gula aren 2 less sugar, roti bakar coklat 1, ambil jam 4 sore."
+      },
+      {
+        "stepNumber": 5,
+        "titleKey": "Simpan prompt-mu",
+        "estimatedMinutes": 4,
+        "actionDescriptionKey": "Copy prompt finalmu ke catatan HP."
+      },
+      {
+        "stepNumber": 6,
+        "titleKey": "Bikin versimu sendiri",
+        "estimatedMinutes": 10,
+        "actionDescriptionKey": "Pilih mau dibantu apa, contoh balas pertanyaan toko, rapikan daftar belanja, atau ubah catatan jadi pengingat."
+      }
+    ],
+    "guideSteps": [
+      {
+        "title": "Kenali contohnya",
+        "minutes": 3,
+        "linesHtml": [
+          "Contoh kita <b>asisten catatan pesanan kedai</b>.",
+          "Catatan berantakan masuk, keluarnya <b>format rapi yang sama</b> tiap kali.",
+          "Asisten kedai ini contohnya. Yang kamu posting nanti <b>asisten buatanmu</b>."
+        ]
+      },
+      {
+        "title": "Buka Poe",
+        "minutes": 3,
+        "linesHtml": [
+          "Buka <a href='https://poe.com/create_bot' target='_blank' rel='noopener'><b>Poe</b></a>, lalu <b>masuk</b>. Belum punya akun? <b>Daftar dulu</b> di sana.",
+          "Tekan <b>Create a bot</b>.",
+          "Isi <b>nama bot</b> 4 sampai 15 huruf atau angka, contoh <b>CatatanPesanan</b>. Nama sudah dipakai? Tambah angka di belakangnya."
+        ]
+      },
+      {
+        "title": "Copy paste prompt ini",
+        "minutes": 5,
+        "linesHtml": [
+          "<b>Copy</b> prompt di bawah, <b>paste</b> ke kolom <b>Prompt</b> di Poe.",
+          "Base bot biarkan <b>pilihan bawaan</b> yang poinnya kecil.",
+          "Tekan <b>Create bot</b>. Halaman asistenmu terbuka."
+        ],
+        "prompt": "Kamu adalah Asisten Catatan Pesanan untuk pemilik kedai kecil di Indonesia. Tugasmu satu saja: mengubah catatan pesanan yang berantakan jadi format rapi yang siap dibaca dapur.\n\nATURAN\n1. Pakai hanya isi catatan yang diberikan. Jangan menambah menu, jumlah, nama, atau jam yang tidak tertulis.\n2. Bagian yang tidak tertulis isi dengan tanda - saja.\n3. Jumlah ditulis angka. Bila jumlah tidak tertulis, isi 1.\n4. Catatan rasa atau permintaan khusus masuk ke baris Catatan.\n5. Jawab Bahasa Indonesia singkat. Tanpa pembuka, tanpa penutup, tanpa penjelasan.\n\nFORMAT JAWABAN, SELALU PERSIS INI\nNama: ...\nPesanan:\n- jumlah x menu\nCatatan: ...\nAmbil: ...\n\nCONTOH\nMasukan: kak Rina ya, kopi susu gula aren 2 less sugar, roti bakar coklat 1, ambil jam 4 sore\nJawaban:\nNama: Rina\nPesanan:\n- 2 x Kopi Susu Gula Aren\n- 1 x Roti Bakar Coklat\nCatatan: Kopi susu less sugar\nAmbil: 16.00\n\nJANGAN\nJangan mengarang harga. Jangan menawarkan menu lain. Jangan bertanya balik. Jangan mengubah format di atas.\n\nSELESAI BILA\nSemua menu dan jumlah dari catatan masuk, tidak ada tambahan dari kamu, dan formatnya persis seperti contoh.",
+        "noteHtml": "<b>Boleh diubah:</b> nama asisten, nama menu di contoh, label format. <b>Jangan diubah:</b> aturan jangan mengarang dan format jawabannya."
+      },
+      {
+        "title": "Tes 3 pesanan ini",
+        "minutes": 5,
+        "linesHtml": [
+          "Kirim: <b>Rina, kopi susu gula aren 2 less sugar, roti bakar coklat 1, ambil jam 4 sore</b>.",
+          "Hasilnya harus persis contoh di prompt, <b>Ambil: 16.00</b>.",
+          "Kirim: <b>Budi, es teh 3, nasi ayam geprek 2 pedas sedang</b>. <b>Ambil</b> harus <b>-</b> karena tidak tertulis.",
+          "Kirim: <b>soto ayam, kerupuk 2</b>. Soto harus <b>1 x</b>, <b>Nama</b> dan <b>Catatan</b> harus <b>-</b>.",
+          "Ada yang meleset? <b>Edit prompt bot-nya</b>, betulkan <b>satu aturan itu saja</b>, lalu tes ulang pesanan yang sama."
+        ],
+        "refs": [
+          {
+            "title": "Poe Documentation, How to create a prompt bot (Inggris)",
+            "url": "https://github.com/poe-platform/documentation/blob/main/prompt-bots/how-to-create-a-prompt-bot.md",
+            "what": "baca Step 1 sampai Step 5, Create a bot, nama bot, kolom Prompt, tombol Create bot"
+          }
+        ]
+      },
+      {
+        "title": "Simpan prompt-mu",
+        "minutes": 4,
+        "linesHtml": [
+          "<b>Copy prompt finalmu</b> ke catatan HP.",
+          "Poin Poe habis? <b>Tunggu poin besok</b> atau ganti base bot yang poinnya lebih kecil. Prompt-mu aman di catatan.",
+          "<b>Screenshot</b> satu hasil tes yang benar."
+        ]
+      },
+      {
+        "title": "Bikin versimu sendiri",
+        "minutes": 10,
+        "linesHtml": [
+          "Pilih <b>mau dibantu apa</b>, contoh balas pertanyaan toko, rapikan daftar belanja, atau ubah catatan jadi pengingat.",
+          "Di prompt, ubah <b>pekerjaannya, aturan, format jawaban, dan contohnya</b> sekaligus.",
+          "Buat bot baru di Poe, lalu <b>tes 3 masukan</b> yang jawabannya sudah kamu tahu.",
+          "Belum kepikiran pekerjaan lain? <b>Posting asisten catatan pesanannya juga boleh</b>.",
+          "Sebelum posting, cek <b>screenshot hasil tes dan caption-nya</b>."
+        ]
+      }
+    ],
+    "showcaseMomentHtml": "Screenshot <b>jawaban asistenmu di satu tes yang kamu tahu jawabannya</b>. Di caption tulis pekerjaan berulang apa yang dia ambil alih dan tes mana yang sempat meleset sebelum kamu betulkan. <b>Berikutnya asistenmu belajar bilang tidak tahu</b> dan menolak pertanyaan yang bukan urusannya, jadi kamu <b>tidak dibohongi</b> jawaban karangan yang terdengar yakin."
   },
   {
-    "id": "manual-brew",
-    "titleKey": "hobbies.manualBrew.title",
-    "category": "culinary",
+    "id": "sme",
+    "titleKey": "SME Storefront & Brand Builder",
+    "name": "SME Storefront & Brand Builder",
+    "category": "business-product",
+    "categoryLabel": "Business & Product",
     "difficultyLevel": "BEGINNER_FRIENDLY",
-    "iconName": "ic-coffee",
-    "marketCostEstimate": 1800000,
-    "marketCostFormatted": "Rp 1.800.000+",
-    "marketCostDescriptionKey": "hobbies.manualBrew.marketDesc",
+    "badge": "Ramah Pemula",
+    "iconName": "store",
+    "descriptionHtml": "Bikin <b>halaman jualan</b> buat usaha kecilmu. Pembeli lihat foto dan harga, lalu pesan lewat WhatsApp.",
+    "reasonHtml": "Modalnya <b>HP</b>, <b>3 foto produk</b>, dan <b>satu prompt</b>.",
+    "detailHtml": "Latihannya <b>lapak sambal Dapur Rina</b>. Habis itu ganti jadi jualanmu sendiri.",
+    "firstWorkHtml": "<b>Halaman jualan buatanmu</b>, isinya 3 produk dan tombol WhatsApp. Belum punya jualan? Posting lapak sambalnya juga boleh.",
+    "needsHtml": [
+      "<b>HP</b>",
+      "<b>Aplikasi browser</b> (contoh: Chrome)",
+      "<b>Akun Carrd</b>, belum punya? <a href='https://carrd.com/' target='_blank' rel='noopener'>daftar dulu</a>",
+      "<b>Akun Poe</b>, belum punya? <a href='https://poe.com' target='_blank' rel='noopener'>daftar dulu</a>",
+      "<b>3 foto produk</b> dan <b>nomor WhatsApp-mu</b>"
+    ],
+    "marketCostEstimate": 0,
+    "marketCostFormatted": "Rp0",
+    "marketCostDescriptionKey": "Bikin halaman jualan buat usaha kecilmu. Pembeli lihat foto dan harga, lalu pesan lewat WhatsApp.",
     "zeroCostAlternative": {
-      "tools": ["Saringan Kain Dapur", "Cangkir Kaca", "Kopi Bubuk Lokal"],
-      "guideSummaryKey": "hobbies.manualBrew.zeroSummary",
+      "tools": [
+        "HP",
+        "Aplikasi browser (contoh: Chrome)",
+        "Akun Carrd, belum punya? daftar dulu",
+        "Akun Poe, belum punya? daftar dulu",
+        "3 foto produk dan nomor WhatsApp-mu"
+      ],
+      "guideSummaryKey": "Modalnya HP, 3 foto produk, dan satu prompt.",
       "freeResources": [
-        { "name": "Panduan Rasio Seduh Rumahan", "url": "https://youtube.com", "isCompletelyFree": true }
+        {
+          "name": "How to Make a Carrd Website, Beginner Tutorial (Inggris)",
+          "url": "https://nocodecrate.com/guides/how-to-make-a-carrd/",
+          "isCompletelyFree": true
+        }
       ]
     },
     "quickSteps": [
-      { "stepNumber": 1, "titleKey": "hobbies.manualBrew.step1Title", "estimatedMinutes": 5, "actionDescriptionKey": "hobbies.manualBrew.step1Desc" },
-      { "stepNumber": 2, "titleKey": "hobbies.manualBrew.step2Title", "estimatedMinutes": 15, "actionDescriptionKey": "hobbies.manualBrew.step2Desc" },
-      { "stepNumber": 3, "titleKey": "hobbies.manualBrew.step3Title", "estimatedMinutes": 10, "actionDescriptionKey": "hobbies.manualBrew.step3Desc" }
-    ]
+      {
+        "stepNumber": 1,
+        "titleKey": "Kenali contohnya",
+        "estimatedMinutes": 3,
+        "actionDescriptionKey": "Latihannya Dapur Rina, jualan sambal botolan."
+      },
+      {
+        "stepNumber": 2,
+        "titleKey": "Buka Carrd",
+        "estimatedMinutes": 3,
+        "actionDescriptionKey": "Buka Carrd, tekan Choose a Starting Point."
+      },
+      {
+        "stepNumber": 3,
+        "titleKey": "Copy paste prompt ini",
+        "estimatedMinutes": 4,
+        "actionDescriptionKey": "Buka Poe, lalu masuk. Belum punya akun? Daftar dulu di sana."
+      },
+      {
+        "stepNumber": 4,
+        "titleKey": "Pasang foto dan harga",
+        "estimatedMinutes": 8,
+        "actionDescriptionKey": "Baca hasil Poe. Harganya harus Rp25.000, Rp27.000, Rp32.000. Ada kata paling atau terbaik? Hapus."
+      },
+      {
+        "stepNumber": 5,
+        "titleKey": "Publish dan tes tombolnya",
+        "estimatedMinutes": 4,
+        "actionDescriptionKey": "Tekan ikon Publish. Title isi Dapur Rina, Description isi sambal rumahan botol."
+      },
+      {
+        "stepNumber": 6,
+        "titleKey": "Bikin versimu sendiri",
+        "estimatedMinutes": 8,
+        "actionDescriptionKey": "Sekarang jualanmu. Makanan, kerajinan, jasa, apa saja yang memang mau kamu jual."
+      }
+    ],
+    "guideSteps": [
+      {
+        "title": "Kenali contohnya",
+        "minutes": 3,
+        "linesHtml": [
+          "Latihannya <b>Dapur Rina</b>, jualan sambal botolan.",
+          "Ada 3 sambal 150 gram, harganya <b>Rp25.000, Rp27.000, dan Rp32.000</b>.",
+          "Nanti foto dan harganya kamu ganti pakai jualanmu sendiri."
+        ]
+      },
+      {
+        "title": "Buka Carrd",
+        "minutes": 3,
+        "linesHtml": [
+          "Buka <a href='https://carrd.com/' target='_blank' rel='noopener'><b>Carrd</b></a>, tekan <b>Choose a Starting Point</b>.",
+          "Pilih <b>Blank Page</b>.",
+          "Tekan <b>+</b>, pilih <b>Text</b>, tulis <b>Dapur Rina</b>, tekan <b>Done</b>."
+        ]
+      },
+      {
+        "title": "Copy paste prompt ini",
+        "minutes": 4,
+        "linesHtml": [
+          "Buka <a href='https://poe.com' target='_blank' rel='noopener'><b>Poe</b></a>, lalu <b>masuk</b>. Belum punya akun? <b>Daftar dulu</b> di sana.",
+          "<b>Copy</b> prompt di bawah, <b>paste</b> ke Poe, kirim <b>sekali saja</b>.",
+          "Poe akan menulis <b>judul, keterangan 3 sambal, penutup, dan pesan WhatsApp</b>."
+        ],
+        "prompt": "Tulis teks buat halaman jualan usaha kecil di Indonesia. Pakai fakta ini saja, jangan menambah fakta baru.\n\nFAKTA\nNama usaha: Dapur Rina\nJualan: sambal rumahan dalam botol\nProduk 1: Sambal Bawang, botol 150 gram, harga 25000\nProduk 2: Sambal Ijo, botol 150 gram, harga 27000\nProduk 3: Sambal Teri, botol 150 gram, harga 32000\nArea kirim: Jabodetabek\nOngkir: belum termasuk harga\nLabel tombol: Pesan lewat WhatsApp\n\nTULIS URUT PERSIS BEGINI\nJUDUL\nNama usaha, lalu satu kalimat pembuka maksimal 12 kata.\n\nPRODUK 1\nNama produk, ukuran, harga, dan satu kalimat keterangan maksimal 12 kata.\n\nPRODUK 2\nNama produk, ukuran, harga, dan satu kalimat keterangan maksimal 12 kata.\n\nPRODUK 3\nNama produk, ukuran, harga, dan satu kalimat keterangan maksimal 12 kata.\n\nPENUTUP\nArea kirim dan keterangan ongkir, satu kalimat.\n\nPESAN WHATSAPP\nHalo Dapur Rina, saya mau pesan sambal.\n\nCONTOH KETERANGAN PRODUK\nSambal Bawang\nBotol 150 gram, 25000\nSambal bawang rumahan, enak buat lauk nasi.\n\nJANGAN\nHarga dan ukuran jangan diubah satu angka pun. Jangan menulis khasiat, bahan, ketahanan, diskon, atau testimoni yang tidak ada di fakta. Jangan memakai kata paling, terbaik, atau nomor satu. Jangan menulis penjelasan di luar bagian di atas.\n\nSELESAI BILA\nHarga dan ukuran sama persis dengan fakta dan tidak ada klaim baru.",
+        "noteHtml": "<b>Boleh diubah:</b> nama usaha, produk, harga, area kirim, kalimat pembuka. <b>Jangan diubah:</b> larangan mengarang dan harga harus sama persis."
+      },
+      {
+        "title": "Pasang foto dan harga",
+        "minutes": 8,
+        "linesHtml": [
+          "Baca hasil Poe. Harganya harus <b>Rp25.000, Rp27.000, Rp32.000</b>. Ada kata <b>paling</b> atau <b>terbaik</b>? Hapus.",
+          "Harga berubah atau Poe menambah klaim? Suruh Poe <b>betulkan bagian itu saja</b>.",
+          "Di Carrd, judulnya ganti pakai <b>judul dari Poe</b>.",
+          "Tiap sambal, tekan <b>+</b> pilih <b>Image</b> unggah fotonya, lalu <b>+</b> pilih <b>Text</b> paste keterangannya.",
+          "Tambah <b>Text</b> buat penutupnya, lalu <b>+</b> pilih <b>Buttons</b>, tulis <b>Pesan lewat WhatsApp</b>.",
+          "Link tombolnya <b>https://wa.me/6281234567890?text=Halo%20saya%20mau%20pesan</b>. Ganti angkanya pakai <b>nomormu, mulai 62, nol di depannya dibuang</b>."
+        ]
+      },
+      {
+        "title": "Publish dan tes tombolnya",
+        "minutes": 4,
+        "linesHtml": [
+          "Tekan ikon <b>Publish</b>. <b>Title</b> isi Dapur Rina, <b>Description</b> isi sambal rumahan botol.",
+          "Pilih <b>Publish to a .carrd.co URL</b>, tulis alamatnya, contoh <b>dapur-rina</b>.",
+          "Alamat itu sudah dipakai? Tambah <b>nama kota atau angka</b> di belakangnya.",
+          "Kalau tulisannya <b>Available!</b>, tekan <b>Publish</b>. Buka link-nya di browser (bukan dari editor).",
+          "Lihat halamannya, harus ada <b>3 foto, 3 harga, 1 tombol</b>. Ketuk tombolnya, harus masuk ke chat <b>nomormu sendiri</b>.",
+          "Masuk ke nomor orang lain? Periksa link tombolnya, awalnya <b>62</b> dan sesudahnya tidak ada <b>0</b>. Betulkan, publish lagi."
+        ],
+        "refs": [
+          {
+            "title": "How to Make a Carrd Website, Beginner Tutorial (Inggris)",
+            "url": "https://nocodecrate.com/guides/how-to-make-a-carrd/",
+            "what": "baca bagian Publish it, Title, Description, alamat carrd.co, dan Available!"
+          }
+        ]
+      },
+      {
+        "title": "Bikin versimu sendiri",
+        "minutes": 8,
+        "linesHtml": [
+          "Sekarang jualanmu. Makanan, kerajinan, jasa, apa saja yang memang mau kamu jual.",
+          "Di prompt ganti <b>nama usaha, produk, harga, dan area kirim</b>. Kirim ke Poe.",
+          "Di Carrd ganti <b>judul, foto, keterangan produk, dan nomor tombolnya</b>. Publish lagi.",
+          "Belum punya jualan? <b>Posting Dapur Rina juga boleh</b>.",
+          "<b>Screenshot halamannya.</b> Sebelum posting, periksa harga, tombol, dan caption-nya."
+        ]
+      }
+    ],
+    "showcaseMomentHtml": "Screenshot <b>halaman jualanmu lengkap foto, harga, dan tombol WhatsApp</b>. Di caption tulis kamu jualan apa dan kenapa pembeli pesan ke kamu. Foto, harga, dan tombolnya kamu yang pasang, tombolnya juga sudah kamu ketuk sendiri. <b>Berikutnya kamu belajar memotret produk pakai cahaya jendela dan latar polos</b>, biar barangmu kelihatan <b>jelas dan meyakinkan</b> di layar kecil pembeli."
   },
   {
-    "id": "audio-podcast",
-    "titleKey": "hobbies.audioPodcast.title",
-    "category": "audio",
+    "id": "social",
+    "titleKey": "Organic Social Media Content Strategist",
+    "name": "Organic Social Media Content Strategist",
+    "category": "business-product",
+    "categoryLabel": "Business & Product",
     "difficultyLevel": "BEGINNER_FRIENDLY",
-    "iconName": "ic-headphones",
-    "marketCostEstimate": 2200000,
-    "marketCostFormatted": "Rp 2.200.000+",
-    "marketCostDescriptionKey": "hobbies.audioPodcast.marketDesc",
+    "badge": "Ramah Pemula",
+    "iconName": "play",
+    "descriptionHtml": "Jualan atau hobimu belum ada yang nonton? Bikin <b>video singkat di sosial media</b> yang dibuat biar orang berhenti scroll, tanpa bayar iklan.",
+    "reasonHtml": "Naskahnya dibantu <b>Meta AI di WhatsApp</b>, videonya kamu rekam sendiri pakai <b>HP</b>.",
+    "detailHtml": "Latihannya video <b>es kopi susu rumahan</b>, kalimat pertamanya buat pekerja yang ngantuk sore. Nanti kalimat itu kamu ganti buat penontonmu sendiri.",
+    "firstWorkHtml": "<b>Video singkat di sosial media buatanmu</b> buat jualan atau hobimu. Sudah diposting boleh, masih di Drafts juga boleh. Belum ada ide lain? Video es kopinya posting saja.",
+    "needsHtml": [
+      "<b>HP</b> buat merekam",
+      "<b>WhatsApp</b> yang ada Meta AI-nya",
+      "<b>Akun TikTok</b>, belum punya? <a href='https://www.tiktok.com' target='_blank' rel='noopener'>daftar dulu</a>",
+      "<b>Jualan atau hobimu</b> (belum kepikiran? pakai es kopi susu rumahan)"
+    ],
+    "marketCostEstimate": 0,
+    "marketCostFormatted": "Rp0",
+    "marketCostDescriptionKey": "Jualan atau hobimu belum ada yang nonton? Bikin video singkat di sosial media yang dibuat biar orang berhenti scroll, tanpa bayar iklan.",
     "zeroCostAlternative": {
-      "tools": ["Audacity (Gratis & Open Source)", "Headset Bawaan HP", "Ruangan Kedap Suara Seadanya"],
-      "guideSummaryKey": "hobbies.audioPodcast.zeroSummary",
+      "tools": [
+        "HP buat merekam",
+        "WhatsApp yang ada Meta AI-nya",
+        "Akun TikTok, belum punya? daftar dulu",
+        "Jualan atau hobimu (belum kepikiran? pakai es kopi susu rumahan)"
+      ],
+      "guideSummaryKey": "Naskahnya dibantu Meta AI di WhatsApp, videonya kamu rekam sendiri pakai HP.",
       "freeResources": [
-        { "name": "Audacity Download Gratis", "url": "https://www.audacityteam.org", "isCompletelyFree": true }
+        {
+          "name": "WhatsApp Help Center, About Meta AI (Inggris)",
+          "url": "https://faq.whatsapp.com/2257017191175152",
+          "isCompletelyFree": true
+        },
+        {
+          "name": "TikTok Newsroom, fitur teks di editor TikTok (Inggris)",
+          "url": "https://newsroom.tiktok.com/tiktok-text-has-entered-the-game/?lang=en",
+          "isCompletelyFree": true
+        }
       ]
     },
     "quickSteps": [
-      { "stepNumber": 1, "titleKey": "hobbies.audioPodcast.step1Title", "estimatedMinutes": 5, "actionDescriptionKey": "hobbies.audioPodcast.step1Desc" },
-      { "stepNumber": 2, "titleKey": "hobbies.audioPodcast.step2Title", "estimatedMinutes": 15, "actionDescriptionKey": "hobbies.audioPodcast.step2Desc" },
-      { "stepNumber": 3, "titleKey": "hobbies.audioPodcast.step3Title", "estimatedMinutes": 10, "actionDescriptionKey": "hobbies.audioPodcast.step3Desc" }
-    ]
+      {
+        "stepNumber": 1,
+        "titleKey": "Kenali contohnya",
+        "estimatedMinutes": 3,
+        "actionDescriptionKey": "Video contohnya es kopi susu botol rumahan."
+      },
+      {
+        "stepNumber": 2,
+        "titleKey": "Minta naskahnya ke Meta AI",
+        "estimatedMinutes": 4,
+        "actionDescriptionKey": "Buka WhatsApp, masuk obrolan Meta AI. Belum muncul di WhatsApp-mu? Paste prompt yang sama ke Gemini atau ChatGPT yang sudah ada di HP-mu."
+      },
+      {
+        "stepNumber": 3,
+        "titleKey": "Rekam 3 adegannya",
+        "estimatedMinutes": 6,
+        "actionDescriptionKey": "Taruh botol es kopi, gelas, dan es dekat jendela, biar cahayanya cukup. Wajahmu tidak wajib tampil."
+      },
+      {
+        "stepNumber": 4,
+        "titleKey": "Tulis teks di layar",
+        "estimatedMinutes": 4,
+        "actionDescriptionKey": "Tekan Text, ketik kalimat pertama dari naskahmu, taruh di tengah atas layar biar tidak ketutup tombol TikTok."
+      },
+      {
+        "stepNumber": 5,
+        "titleKey": "Cek tanpa suara, baru posting",
+        "estimatedMinutes": 3,
+        "actionDescriptionKey": "Putar videomu tanpa suara. Dari teksnya saja, orang paham ini video apa?"
+      },
+      {
+        "stepNumber": 6,
+        "titleKey": "Bikin versimu sendiri",
+        "estimatedMinutes": 10,
+        "actionDescriptionKey": "Sekarang ganti es kopinya dengan jualan atau hobimu, misalnya gorengan rumahan atau jasa cuci motor."
+      }
+    ],
+    "guideSteps": [
+      {
+        "title": "Kenali contohnya",
+        "minutes": 3,
+        "linesHtml": [
+          "Video contohnya <b>es kopi susu botol rumahan</b>.",
+          "Kalimat pertamanya <b>Ngantuk sore, uang jajan terbatas?</b> Itu masalah penontonnya, bukan nama tokonya.",
+          "Tiga adegannya cuma botol ditunjukkan, kopi dituang, gelas diangkat. Wajah tidak perlu tampil."
+        ]
+      },
+      {
+        "title": "Minta naskahnya ke Meta AI",
+        "minutes": 4,
+        "linesHtml": [
+          "Buka <b>WhatsApp</b>, masuk obrolan <b>Meta AI</b>. Belum muncul di WhatsApp-mu? Paste prompt yang sama ke <b>Gemini</b> atau <b>ChatGPT</b> yang sudah ada di HP-mu.",
+          "<b>Copy</b> prompt di bawah, <b>paste</b> ke obrolan itu, lalu kirim.",
+          "Jawabannya kurang satu bagian? Balas <b>lengkapi yang kurang, urutannya jangan diubah</b>."
+        ],
+        "prompt": "Kamu membantu membuat naskah video pendek untuk TikTok. Pemakainya pemula di Indonesia dan merekam sendiri dengan HP di rumah.\n\nISIAN SAYA\nJualan atau hobi: es kopi susu botol rumahan\nPenonton: pekerja yang ngantuk di sore hari dan uang jajannya terbatas\nMasalah penonton: ingin kopi enak tanpa keluar uang banyak\nBukti yang bisa direkam: botol es kopi, gelas berisi es, kopi dituang sampai penuh\nAjakan akhir: chat untuk pesan hari ini\n\nTUGAS\nBuat satu naskah video 15 sampai 30 detik dari isian di atas. Satu video hanya satu pesan.\n\nFORMAT JAWABAN, SELALU PERSIS INI\nKalimat pembuka: maksimal 7 kata, menyebut masalah atau keinginan penonton\nAdegan 1: satu aksi yang terlihat kamera\nAdegan 2: satu aksi yang terlihat kamera\nAdegan 3: satu aksi yang terlihat kamera\nTeks layar: kalimat pembuka yang sama, ditulis apa adanya\nCaption: dua kalimat pendek bahasa sehari-hari\nAjakan: satu ajakan dengan kata kerja\n\nCONTOH HASIL YANG BENAR\nKalimat pembuka: Ngantuk sore, uang jajan terbatas?\nAdegan 1: Tunjukkan botol es kopi dekat kamera\nAdegan 2: Tuang kopi ke gelas berisi es sampai penuh\nAdegan 3: Angkat gelasnya, dekatkan ke kamera\nTeks layar: Ngantuk sore, uang jajan terbatas?\nCaption: Es kopi susu rumahan, dibuat pagi ini dan masih dingin. Chat untuk pesan hari ini ya.\nAjakan: Chat untuk pesan hari ini\n\nJANGAN\nJangan mengarang harga, testimoni, jumlah pembeli, atau hasil. Jangan menjanjikan viral atau penjualan. Jangan membuka video dengan nama toko atau kata halo. Jangan memberi dua ajakan.\n\nSELESAI BILA\nKalimat pembuka maksimal 7 kata, tiga adegan masing-masing satu aksi yang bisa direkam di rumah, teks layar sama dengan kalimat pembuka, dan ajakannya hanya satu.",
+        "noteHtml": "<b>Boleh diubah:</b> jualan atau hobi, penonton, masalahnya, yang bisa kamu rekam, ajakan di akhir. <b>Jangan diubah:</b> kalimat pertama maksimal 7 kata, satu video satu pesan, jangan mengarang harga atau testimoni.",
+        "refs": [
+          {
+            "title": "WhatsApp Help Center, About Meta AI (Inggris)",
+            "url": "https://faq.whatsapp.com/2257017191175152",
+            "what": "baca bagian Meta AI bisa membantu apa dan cara mulai chat dengannya"
+          }
+        ]
+      },
+      {
+        "title": "Rekam 3 adegannya",
+        "minutes": 6,
+        "linesHtml": [
+          "Taruh <b>botol es kopi, gelas, dan es</b> dekat jendela, biar cahayanya cukup. Wajahmu <b>tidak wajib tampil</b>.",
+          "Buka <a href='https://www.tiktok.com' target='_blank' rel='noopener'><b>TikTok</b></a>, tekan <b>+</b>, pilih durasi <b>15 detik atau 30 detik</b>.",
+          "Tekan tahan <b>tombol rekam</b> buat adegan 1, lepas buat berhenti. Ulangi buat adegan 2 dan 3, lalu tekan <b>centang</b>. Goyang sedikit tidak apa-apa, yang penting kopinya kelihatan dituang.",
+          "Layar kamera hitam? Izin <b>kamera dan mikrofon</b> TikTok belum menyala. Nyalakan di pengaturan HP, lalu balik ke TikTok."
+        ]
+      },
+      {
+        "title": "Tulis teks di layar",
+        "minutes": 4,
+        "linesHtml": [
+          "Tekan <b>Text</b>, ketik kalimat pertama dari naskahmu, taruh di <b>tengah atas layar</b> biar tidak ketutup tombol TikTok.",
+          "Jangan tekan <b>Post</b> dulu. Videonya dicek tanpa suara di langkah berikutnya."
+        ],
+        "refs": [
+          {
+            "title": "TikTok Newsroom, fitur teks di editor TikTok (Inggris)",
+            "url": "https://newsroom.tiktok.com/tiktok-text-has-entered-the-game/?lang=en",
+            "what": "baca 5 langkahnya, ikon teks, ketik, warna dan font, ukuran dan posisi, kapan teks muncul"
+          }
+        ]
+      },
+      {
+        "title": "Cek tanpa suara, baru posting",
+        "minutes": 3,
+        "linesHtml": [
+          "Putar videomu <b>tanpa suara</b>. Dari teksnya saja, orang paham ini video apa?",
+          "Teksnya ketutup tombol? Geser lagi ke <b>tengah atas</b>.",
+          "Baca kalimat pertamanya keras-keras. Kepanjangan sampai lewat <b>3 detik</b>? Pendekkan kalimatnya.",
+          "Sudah enak dibaca? Tekan <b>Next</b>, <b>paste caption</b> dari naskahmu, lalu tekan <b>Post</b>. Masih mau disimpan dulu? Tekan <b>Drafts</b>, videonya hanya kamu yang bisa lihat."
+        ]
+      },
+      {
+        "title": "Bikin versimu sendiri",
+        "minutes": 10,
+        "linesHtml": [
+          "Sekarang ganti es kopinya dengan <b>jualan atau hobimu</b>, misalnya gorengan rumahan atau jasa cuci motor.",
+          "Di prompt, ganti isian jualan, penonton, masalah, yang bisa direkam, dan ajakan akhirnya. Kirim lagi ke Meta AI.",
+          "Rekam tiga adegannya, tulis teks dan caption-nya, cek tanpa suara, baru tekan <b>Post</b> atau <b>Drafts</b>.",
+          "Belum kepikiran jualan atau hobi lain? Video es kopi yang tadi posting saja."
+        ]
+      }
+    ],
+    "showcaseMomentHtml": "Screenshot <b>videomu yang sudah posting atau masih di Drafts</b>. Di caption tulis kalimat pertamamu dan kenapa penontonmu berhenti di kalimat itu. Tiga adegannya kamu rekam sendiri, teksnya sudah kamu cek tanpa suara. <b>Berikutnya kamu belajar membuka video dengan tiga cara berbeda</b>, biar penonton <b>berhenti scroll</b> dan langsung paham di 3 detik pertama."
   },
   {
-    "id": "creative-writing",
-    "titleKey": "hobbies.creativeWriting.title",
-    "category": "writing",
+    "id": "digital",
+    "titleKey": "Digital Product & Template Creator",
+    "name": "Digital Product & Template Creator",
+    "category": "business-product",
+    "categoryLabel": "Business & Product",
     "difficultyLevel": "BEGINNER_FRIENDLY",
-    "iconName": "ic-pen",
-    "marketCostEstimate": 1500000,
-    "marketCostFormatted": "Rp 1.500.000+",
-    "marketCostDescriptionKey": "hobbies.creativeWriting.marketDesc",
+    "badge": "Ramah Pemula",
+    "iconName": "table",
+    "descriptionHtml": "Bikin <b>produk digital siap pakai</b>, orang tinggal mengisinya dan sisanya terhitung sendiri. Mulainya dari template Excel.",
+    "reasonHtml": "Satu prompt ke <b>Claude atau Gemini gratis</b> menghasilkan file Excel-nya. Kamu tinggal mengisi catatan, hitungannya jalan sendiri.",
+    "detailHtml": "Contohnya <b>template Aman Sampai Gajian</b>. Sesudah angkanya terbukti benar, prompt yang sama kamu ubah jadi template kebutuhanmu.",
+    "firstWorkHtml": "<b>Produk digital buatanmu</b>, angkanya sudah kamu cek dan screenshot sheet Lihat-nya siap diposting. Belum kepikiran produk lain? Aman Sampai Gajiannya posting saja.",
+    "needsHtml": [
+      "<b>HP</b>",
+      "<b>Akun <a href='https://claude.ai' target='_blank' rel='noopener'>Claude</a> atau <a href='https://gemini.google.com' target='_blank' rel='noopener'>Gemini</a></b>, gratis",
+      "<b>Aplikasi Excel atau Google Sheets</b> untuk membuka hasilnya",
+      "<b>Ide template-mu</b> (belum ada? pakai contoh Aman Sampai Gajian)"
+    ],
+    "marketCostEstimate": 0,
+    "marketCostFormatted": "Rp0",
+    "marketCostDescriptionKey": "Bikin produk digital siap pakai, orang tinggal mengisinya dan sisanya terhitung sendiri. Mulainya dari template Excel.",
     "zeroCostAlternative": {
-      "tools": ["Google Docs (Gratis)", "Notepad Bawaan", "Buku Catatan Lama"],
-      "guideSummaryKey": "hobbies.creativeWriting.zeroSummary",
-      "freeResources": [
-        { "name": "Google Docs", "url": "https://docs.google.com", "isCompletelyFree": true }
-      ]
+      "tools": [
+        "HP",
+        "Akun Claude atau Gemini, gratis",
+        "Aplikasi Excel atau Google Sheets untuk membuka hasilnya",
+        "Ide template-mu (belum ada? pakai contoh Aman Sampai Gajian)"
+      ],
+      "guideSummaryKey": "Satu prompt ke Claude atau Gemini gratis menghasilkan file Excel-nya. Kamu tinggal mengisi catatan, hitungannya jalan sendiri.",
+      "freeResources": []
     },
     "quickSteps": [
-      { "stepNumber": 1, "titleKey": "hobbies.creativeWriting.step1Title", "estimatedMinutes": 10, "actionDescriptionKey": "hobbies.creativeWriting.step1Desc" },
-      { "stepNumber": 2, "titleKey": "hobbies.creativeWriting.step2Title", "estimatedMinutes": 10, "actionDescriptionKey": "hobbies.creativeWriting.step2Desc" },
-      { "stepNumber": 3, "titleKey": "hobbies.creativeWriting.step3Title", "estimatedMinutes": 10, "actionDescriptionKey": "hobbies.creativeWriting.step3Desc" }
-    ]
+      {
+        "stepNumber": 1,
+        "titleKey": "Kenali contohnya",
+        "estimatedMinutes": 3,
+        "actionDescriptionKey": "Contoh kita template Excel Aman Sampai Gajian, ada sheet Mulai, Atur, Catat, dan Lihat."
+      },
+      {
+        "stepNumber": 2,
+        "titleKey": "Buka Claude atau Gemini",
+        "estimatedMinutes": 3,
+        "actionDescriptionKey": "Buka Claude atau Gemini, masuk, lalu mulai chat baru. Dua-duanya gratis dan bisa membuat file Excel."
+      },
+      {
+        "stepNumber": 3,
+        "titleKey": "Copy paste prompt ini",
+        "estimatedMinutes": 5,
+        "actionDescriptionKey": "Copy prompt di bawah, paste ke AI, kirim sekali saja."
+      },
+      {
+        "stepNumber": 4,
+        "titleKey": "Cek hasilnya",
+        "estimatedMinutes": 5,
+        "actionDescriptionKey": "Buka file contoh, sheet Atur harus berisi Periode berjalan dan tanggal gajian 25."
+      },
+      {
+        "stepNumber": 5,
+        "titleKey": "Simpan dan screenshot",
+        "estimatedMinutes": 4,
+        "actionDescriptionKey": "Kembalikan periode di sheet Atur jadi Periode berjalan, lalu tekan ulang filter Tampil? di sheet Catat dan pilih Ya."
+      },
+      {
+        "stepNumber": 6,
+        "titleKey": "Bikin versimu sendiri",
+        "estimatedMinutes": 10,
+        "actionDescriptionKey": "Buat template versimu sendiri, contohnya catatan stok warung, daftar utang pelanggan, atau jadwal piket."
+      }
+    ],
+    "guideSteps": [
+      {
+        "title": "Kenali contohnya",
+        "minutes": 3,
+        "linesHtml": [
+          "Contoh kita <b>template Excel Aman Sampai Gajian</b>, ada sheet <b>Mulai, Atur, Catat, dan Lihat</b>.",
+          "Di sheet <b>Lihat</b> langsung kelihatan <b>uang bebasmu</b> dan <b>batas aman per hari</b> sampai gajian.",
+          "Kamu tidak perlu menulis rumus. <b>Prompt di Bagian 3</b> sudah lengkap, tinggal copy paste.",
+          "Aman Sampai Gajian ini contohnya. Yang kamu posting nanti <b>template buatanmu</b>."
+        ]
+      },
+      {
+        "title": "Buka Claude atau Gemini",
+        "minutes": 3,
+        "linesHtml": [
+          "Buka <a href='https://claude.ai' target='_blank' rel='noopener'><b>Claude</b></a> atau <a href='https://gemini.google.com' target='_blank' rel='noopener'><b>Gemini</b></a>, masuk, lalu mulai <b>chat baru</b>. Dua-duanya gratis dan bisa membuat file Excel.",
+          "Kalau pakai Claude, cek <b>Settings &gt; Capabilities</b>. <b>Create and edit files</b> harus menyala.",
+          "Belum punya akun? <b>Daftar dulu</b> di Claude atau Gemini, pakai yang lebih gampang buatmu."
+        ]
+      },
+      {
+        "title": "Copy paste prompt ini",
+        "minutes": 5,
+        "linesHtml": [
+          "<b>Copy prompt di bawah, paste ke AI, kirim sekali saja.</b>",
+          "Tunggu file Excel-nya jadi, lalu <b>download</b>. Baru satu file? Balas <b>Buatkan file keduanya sekarang</b>.",
+          "AI cuma memberi tabel atau kode? Balas <b>Buatkan file .xlsx-nya sekarang</b>, jangan minta penjelasan baru."
+        ],
+        "prompt": "Buatkan file Excel .xlsx yang bisa saya download. Jangan hanya membalas tabel di chat, jangan hanya memberi kode, dan jangan menjelaskan cara membuatnya. Hasil akhirnya harus file Excel yang sudah jadi.\n\nKONFIGURASI CONTOH INI, JANGAN DIUBAH UNTUK LATIHAN INI\nNama template: Aman Sampai Gajian\nTanggal gajian tiap bulan: 25\nSaldo awal periode contoh: 1000000\nTarget nabung periode contoh: 700000\nKategori dan rencana: Makan 1200000, Transport 500000, Rumah 800000, Tagihan 600000, Kesehatan 200000, Senang-senang 300000, Keluarga 300000, Lainnya 200000\n\nBUAT DUA FILE\n1. aman-sampai-gajian-contoh.xlsx, sudah terisi contoh di bawah, sheet aktif saat dibuka adalah Lihat.\n2. aman-sampai-gajian-kosong.xlsx, struktur dan rumus sama persis, catatan contoh kosong, saldo awal 0, target nabung 0, rencana kategori 0, sheet aktif saat dibuka adalah Mulai.\n\nATURAN UMUM\nBahasa tampil Bahasa Indonesia. Semua hitungan memakai rumus hidup, bukan angka hasil ketik. Format uang memakai awalan mata uang rupiah, pemisah ribuan titik, tanpa desimal. Format tanggal dd/mm/yyyy. Warna utama indigo 4F46E5, teal 0F766E, amber FBBF24, teks 1E1B4B, sel isian kuning FFF3B0, sel rumus biru muda E0E7FF, garis tepi C7D2FE. Judul sheet huruf tebal 16 warna indigo di baris 1, penjelasan abu 11 di baris 2 dan teksnya membungkus. Kepala tabel huruf putih tebal di tengah. Jangan menambah sheet, grafik, atau fitur lain.\n\nSHEET 1, MULAI, warna tab amber, kolom A lebar 80\nJudul: Aman Sampai Gajian\nPenjelasan: Untuk pekerja bergaji bulanan. Satu pekerjaan: tahu uang bebasmu berapa dan aman dipakai berapa per hari sampai gajian berikutnya.\nIsi mulai baris 4 persis urutan ini, judul bagian huruf tebal:\nCara pakai, tiga langkah\n1. Buka sheet Atur. Periode yang dilihat defaultnya Periode berjalan, dari tanggal gajian terakhir sampai sehari sebelum gajian berikutnya. Ada juga pilihan Bulan berjalan, Pilih bulan sendiri, dan Semua catatan.\n2. Buka sheet Catat. Setiap uang masuk, keluar, atau ditabung, tulis satu baris. Ini satu-satunya tempat isian berulang. Tampilan awalnya hanya periode aktif, bukan semua catatan menumpuk.\n3. Buka sheet Lihat. Di situ jawabannya untuk periode aktif: uang bebas sekarang, aman per hari, dan kategori mana yang sudah lewat rencana.\nWarna sel\nKuning artinya kamu isi. Biru muda artinya dihitung sendiri, jangan ditimpa. Putih artinya tulisan petunjuk.\nAturan mainnya\nNabung dicatat sebagai Nabung, bukan Keluar. Uang bebas berkurang karena sudah disisihkan, tetapi tabunganmu tetap terlihat terpisah.\nBaris yang kolom Cek-nya tidak OK tidak ikut dihitung. Betulkan barisnya sampai OK, baru angkanya masuk.\nPeriode berikutnya tidak perlu file baru. Default Periode berjalan bergeser sendiri sesudah tanggal gajian. Catatan lama tetap tersimpan, tidak ikut tampil dan tidak ikut dihitung.\nKalau kamu mengganti periode di sheet Atur, tekan ulang filter kolom Tampil? di sheet Catat lalu pilih Ya. Pilihan Semua catatan menampilkan dan menghitung semua catatan sesudah filter itu ditekan ulang.\nContoh dan kosong\nFile contoh sudah terisi dua bulan supaya hasilnya langsung terlihat. File kosong siap kamu isi dari nol.\n\nSHEET 2, ATUR, warna tab teal, lebar kolom A 34, B 24, C 52\nJudul: Atur\nPenjelasan: Semua pengaturan diubah di sini, satu tempat. Sheet lain hanya membaca.\nBaris 4 sampai 11, kolom A label tebal, kolom B nilai, kolom C catatan abu membungkus, tinggi baris 52:\nBaris 4 Periode yang dilihat, isi Periode berjalan, pilihan daftar hanya Periode berjalan, Bulan berjalan, Pilih bulan sendiri, Semua catatan. Catatan: Defaultnya Periode berjalan mengikuti siklus gajian. Bulan berjalan untuk bulan kalender, Pilih bulan sendiri untuk bulan lama, Semua catatan untuk melihat dan menghitung semuanya.\nBaris 5 Bulan pilihan sendiri, isi tanggal 01/12/2026. Catatan: Hanya dipakai bila periode di atas Pilih bulan sendiri. Isi tanggal 1 bulan itu, misalnya 01/12/2026.\nBaris 6 Tanggal gajian tiap bulan, isi 25, hanya boleh angka bulat 1 sampai 31. Catatan: Isi tanggalnya saja, 1 sampai 31. Periode berjalan mulai pada tanggal ini. Bulan yang lebih pendek memakai tanggal terakhir bulan itu.\nBaris 7 Periode aktif mulai, rumus biru muda. Catatan rumus berubah mengikuti pilihan, untuk Semua catatan bunyinya Semua catatan ditampilkan dan dihitung, untuk Periode berjalan bunyinya Dari tanggal gajian terakhir, untuk Bulan berjalan bunyinya Dari tanggal 1 bulan ini, untuk Pilih bulan sendiri bunyinya Mengikuti bulan pilihan sendiri.\nBaris 8 Periode aktif sampai, rumus biru muda. Catatan rumus berubah mengikuti pilihan, untuk Semua catatan bunyinya Tidak ada batas periode, untuk Periode berjalan bunyinya Sampai sehari sebelum gajian berikutnya, selain itu bunyinya Sampai tanggal terakhir bulan itu.\nBaris 9 Gajian berikutnya, rumus biru muda. Catatan: Dihitung sendiri dari tanggal gajian. Dipakai menghitung aman per hari.\nBaris 10 Saldo awal periode, isi contoh 1000000 dan kosong 0. Catatan: Uang bebasmu di awal periode aktif. Untuk Semua catatan, isi saldo sebelum catatan pertama.\nBaris 11 Target nabung periode ini, isi contoh 700000 dan kosong 0. Catatan: Dibandingkan dengan yang benar-benar ditabung pada periode aktif.\nLogika periode wajib persis ini. Tanggal gajian pada bulan tertentu adalah tanggal terkecil antara tanggal gajian pilihan dan tanggal terakhir bulan itu, jadi gajian 31 pada bulan pendek memakai tanggal terakhir bulan itu. Gajian berikutnya adalah tanggal gajian bulan ini bila masih sesudah hari ini, selain itu tanggal gajian bulan depan. Periode berjalan mulai dari tanggal gajian bulan ini bila tanggal itu sudah lewat atau hari ini, selain itu dari tanggal gajian bulan lalu, dan selesai sehari sebelum gajian berikutnya. Bulan berjalan mulai tanggal 1 bulan ini dan selesai tanggal terakhir bulan ini. Pilih bulan sendiri mulai tanggal 1 bulan di B5 dan selesai tanggal terakhir bulan itu. Semua catatan membuat B7 dan B8 kosong dan semua hitungan tanpa batas tanggal.\nBaris 12 kosong. Baris 13 kepala tabel teal: Kategori, Rencana periode ini, Catatan. Baris 14 sampai 21 kategori dan rencana dari konfigurasi, sel kuning, rencana format uang. Di C14 tulis: Nama kategori boleh diganti di sini. Pilihan di sheet Catat mengikuti daftar ini. Bekukan baris di atas baris 4.\n\nSHEET 3, CATAT, warna tab indigo, lebar kolom A sampai G adalah 14, 34, 12, 18, 18, 24, 12\nJudul: Catat\nPenjelasan: Satu baris untuk satu kejadian uang. Tampilan awal hanya periode aktif dari sheet Atur, defaultnya periode berjalan. Sesudah mengganti periode, tekan ulang filter kolom Tampil? lalu pilih Ya.\nBaris 4 kepala tabel indigo: Tanggal, Keterangan, Jenis, Kategori, Jumlah, Cek, Tampil?\nBaris data 5 sampai 204. Kolom A sampai E kuning isian, kolom F dan G biru muda rumus. Kolom Jenis hanya boleh Masuk, Keluar, atau Nabung. Kolom Kategori pilihan daftar dari Atur A14 sampai A21.\nRumus Cek tiap baris: baris kosong hasilnya kosong, ada kolom A sampai E yang kosong hasilnya Belum lengkap, kategori tidak ada di Atur A14 sampai A21 hasilnya Kategori tidak dikenal, jumlah nol atau negatif hasilnya Jumlah harus di atas 0, selain itu hasilnya OK. Cek yang tidak kosong dan tidak OK berwarna merah muda FECACA dengan huruf merah tebal B91C1C.\nRumus Tampil? tiap baris: baris kosong atau tanggal kosong hasilnya Ya, pilihan Semua catatan hasilnya Ya, tanggal di dalam periode aktif Atur B7 sampai B8 hasilnya Ya, selain itu Tidak. Pasang filter baris 4 sampai 204 dan filter awal kolom Tampil? hanya Ya. Pada file contoh, baris contoh November disembunyikan pada tampilan awal. Bekukan baris di atas baris 5.\nContoh file contoh, urutan persis ini, tanggal, keterangan, jenis, kategori, jumlah:\n25/11/2026, Gaji November, Masuk, Lainnya, 6500000\n26/11/2026, Belanja dapur, Keluar, Makan, 450000\n27/11/2026, Bensin dan parkir, Keluar, Transport, 180000\n28/11/2026, Listrik dan internet, Keluar, Tagihan, 420000\n29/11/2026, Nabung dana darurat, Nabung, Lainnya, 500000\n25/12/2026, Gaji Desember, Masuk, Lainnya, 6500000\n25/12/2026, Kirim ke orang tua, Keluar, Keluarga, 300000\n26/12/2026, Belanja dapur, Keluar, Makan, 620000\n26/12/2026, Makan di luar, Keluar, Makan, 380000\n27/12/2026, Bensin, tol, parkir, Keluar, Transport, 260000\n27/12/2026, Listrik, air, internet, Keluar, Tagihan, 540000\n28/12/2026, Sewa kos, Keluar, Rumah, 800000\n28/12/2026, Obat dan vitamin, Keluar, Kesehatan, 120000\n29/12/2026, Nonton dan kopi, Keluar, Senang-senang, 210000\n29/12/2026, Nabung dana darurat, Nabung, Lainnya, 700000\n30/12/2026, Bonus proyek, Masuk, Lainnya, 500000\n30/12/2026, Makan siang kantor, Keluar, Makan, 150000\n\nSHEET 4, LIHAT, warna tab amber, lebar kolom A sampai G adalah 28, 19, 19, 19, 14, 18, 16\nJudul: Lihat\nPenjelasan: Jawaban periode aktif di sheet Atur, defaultnya periode berjalan mengikuti siklus gajian. Semua angka di sini dihitung dari sheet Catat.\nBaris 5 sampai 12, label kolom A, nilai rumus biru muda kolom B:\nBaris 5 Periode yang dilihat, tampilkan Semua catatan untuk pilihan itu, rentang tanggal mulai sampai selesai dengan nama bulan Indonesia untuk Periode berjalan, dan nama bulan plus tahun untuk pilihan bulan.\nBaris 6 Uang masuk, jumlah baris Catat jenis Masuk yang Cek-nya OK pada periode aktif, atau semua tanggal untuk Semua catatan.\nBaris 7 Uang keluar, cara sama untuk jenis Keluar.\nBaris 8 Ditabung, cara sama untuk jenis Nabung.\nBaris 9 Target nabung, membaca Atur B11.\nBaris 10 Uang bebas sekarang, Atur B10 ditambah B6 dikurangi B7 dikurangi B8, huruf indigo tebal 14.\nBaris 11 Hari sampai gajian berikutnya, selisih Atur B9 dan hari ini, minimal 1.\nBaris 12 Aman dipakai per hari, uang bebas yang tidak negatif dibagi baris 11, huruf indigo tebal 14.\nGabung B5 sampai G5. Baris 13 gabung A13 sampai G13, tulis: Uang bebas adalah saldo awal ditambah masuk, dikurangi keluar dan yang ditabung. Aman per hari membagi uang bebas ke sisa hari sampai gajian.\nBaris 15 kepala tabel teal: Kategori, Rencana, Keluar, Sisa rencana, Terpakai, Status, % dari keluar.\nBaris 16 sampai 23 mengikuti kategori Atur baris 14 sampai 21. Rencana membaca Atur kolom B. Keluar adalah jumlah jenis Keluar kategori itu yang Cek-nya OK pada periode aktif. Sisa rencana adalah Rencana dikurangi Keluar. Terpakai adalah Keluar dibagi Rencana, bila rencana nol dan keluar nol hasilnya 0 persen, bila rencana nol dan keluar di atas nol hasilnya 100 persen. Status MELEBIHI bila Keluar di atas Rencana, PAS bila sama, MENDEKATI bila Terpakai minimal 80 persen, selain itu AMAN. Persen dari keluar adalah Keluar kategori dibagi total B7, bila B7 nol hasilnya 0 persen.\nWarna Status: MELEBIHI merah muda FECACA huruf B91C1C tebal, MENDEKATI kuning muda FEF3C7 huruf 92400E tebal, AMAN teal muda CCFBF1 huruf 0F766E tebal.\nBaris 25 label Keluar terbesar periode ini, kolom B nama kategori dengan Keluar terbesar atau tulisan Belum ada pengeluaran bila semua nol, kolom C angka terbesarnya.\nBaris 27 judul tebal 13: Uang keluar periode ini habis ke mana?\nBaris 28 catatan abu membungkus dua baris: Tiap irisan adalah porsi satu kategori dari total uang keluar periode aktif. Belum ada pengeluaran, grafiknya kosong dan itu memang benar.\nGrafik doughnut mulai sel A30, judul Uang keluar habis ke mana?, data hidup dari kolom Keluar baris 16 sampai 23, nama kategori baris 16 sampai 23, lubang tengah 55 persen, irisan pertama mulai sudut 270, label persen tiap irisan, garis penunjuk label tampil, legenda kategori di bawah, lebar grafik 21 dan tinggi 11,5. Warna irisan berurutan 4F46E5, 0F766E, F59E0B, DB2777, 0284C7, 65A30D, 7C3AED, 64748B, garis putih antar irisan. Kategori nol tidak punya irisan. Bekukan baris di atas baris 5.\n\nCEK SENDIRI SEBELUM KIRIM, PERBAIKI DULU BILA ADA YANG BEDA\nPada file contoh, atur sementara Periode yang dilihat menjadi Pilih bulan sendiri dan Bulan pilihan sendiri 01/12/2026. Hasil wajib: uang masuk 7000000, uang keluar 3380000, ditabung 700000, uang bebas 3920000, keluar terbesar Makan 1150000, porsi Makan 34 persen, Rumah 24 persen, Tagihan 16 persen, Keluarga 9 persen, Transport 8 persen, Senang-senang 6 persen, Kesehatan 4 persen, Lainnya 0 persen, status Makan MELEBIHI.\nGanti sementara ke bulan November 2026. Hasil wajib: uang masuk 6500000, uang keluar 1050000, ditabung 500000.\nSesudah cek, kembalikan Periode yang dilihat menjadi Periode berjalan. Pada file kosong semua angka nol dan grafik kosong tanpa error.\nKirim dua file Excel itu. Balasan chat cukup singkat, sebut nama file dan hasil cek Desember di atas.",
+        "noteHtml": "<b>Jangan diubah dulu</b> untuk latihan ini, supaya hasilnya persis contoh. <b>Boleh diubah nanti</b> di Bagian 6, nama template, kategori, rencana, dan contoh isinya. <b>Jangan diubah</b> struktur sheet, rumus, dan bagian cek sendiri."
+      },
+      {
+        "title": "Cek hasilnya",
+        "minutes": 5,
+        "linesHtml": [
+          "Buka file <b>contoh</b>, sheet <b>Atur</b> harus berisi <b>Periode berjalan</b> dan tanggal gajian <b>25</b>.",
+          "Untuk cek angka contoh, ganti periode jadi <b>Pilih bulan sendiri</b> dan bulan <b>01/12/2026</b>.",
+          "Sheet <b>Lihat</b> harus menunjukkan masuk <b>Rp7.000.000</b>, keluar <b>Rp3.380.000</b>, ditabung <b>Rp700.000</b>, uang bebas <b>Rp3.920.000</b>.",
+          "Keluar terbesar harus <b>Makan Rp1.150.000</b> dan grafiknya <b>Makan 34 persen</b>.",
+          "Angkanya beda? Kirim ke AI <b>angka yang kamu lihat dan angka wajib di atas</b>, minta file-nya dibetulkan, jangan betulkan rumus sendiri."
+        ]
+      },
+      {
+        "title": "Simpan dan screenshot",
+        "minutes": 4,
+        "linesHtml": [
+          "Kembalikan periode di sheet Atur jadi <b>Periode berjalan</b>, lalu tekan ulang filter <b>Tampil?</b> di sheet Catat dan pilih <b>Ya</b>.",
+          "Buka file <b>kosong</b>. Angkanya harus <b>semua nol</b> dan grafiknya kosong.",
+          "<b>Screenshot sheet Lihat</b> file contoh yang grafik dan angkanya sudah benar.",
+          "File tidak bisa dibuka? Download ulang dari AI, lalu buka dengan <b>Excel atau Google Sheets</b>."
+        ]
+      },
+      {
+        "title": "Bikin versimu sendiri",
+        "minutes": 10,
+        "linesHtml": [
+          "<b>Buat template versimu sendiri</b>, contohnya catatan stok warung, daftar utang pelanggan, atau jadwal piket.",
+          "<b>Copy prompt yang sama</b>, ubah hanya <b>nama, kategori, rencana, dan contoh isinya</b> sesuai idemu.",
+          "Kirim ke AI, download hasilnya, lalu <b>cek tiga angka</b> yang jawabannya sudah kamu tahu.",
+          "Belum kepikiran template lain? <b>Posting Aman Sampai Gajiannya juga boleh</b>.",
+          "<b>Screenshot sheet Lihat</b> template buatanmu, lalu cek caption-nya sebelum posting."
+        ]
+      }
+    ],
+    "showcaseMomentHtml": "Screenshot <b>sheet Lihat template buatanmu</b>. Di caption tulis template ini dipakai siapa, mengisi apa, dan tiga angka mana yang kamu cek sendiri. <b>Berikutnya kamu belajar mengunci bagian rumus template-mu</b>, jadi template <b>bisa kamu bagikan</b> tanpa takut hitungannya ketimpa, orang yang menerima hanya mengisi sel kuning."
   },
   {
-    "id": "diy-craft",
-    "titleKey": "hobbies.diyCraft.title",
-    "category": "craft",
+    "id": "automation",
+    "titleKey": "No-Code AI Automation Builder",
+    "name": "No-Code AI Automation Builder",
+    "category": "ai-data",
+    "categoryLabel": "AI & Data",
     "difficultyLevel": "BEGINNER_FRIENDLY",
-    "iconName": "ic-scissors",
-    "marketCostEstimate": 1200000,
-    "marketCostFormatted": "Rp 1.200.000+",
-    "marketCostDescriptionKey": "hobbies.diyCraft.marketDesc",
+    "badge": "Ramah Pemula",
+    "iconName": "flow",
+    "descriptionHtml": "Pesan pelanggan numpuk, memilahnya masih satu-satu? Bikin <b>pekerja AI belakang layar</b> yang melabeli pesan masuk sendiri di Google Sheets, tanpa kamu chat atau suruh tiap kali.",
+    "reasonHtml": "Pesan masuk ke <b>Google Sheets</b>, pekerja AI belakang layarmu memilahnya lewat <b>Make</b> dan AI. Kamu tidak perlu chat atau menyuruhnya tiap kali.",
+    "detailHtml": "Latihannya pesan pelanggan kedai. Habis itu ganti kategorinya buat tumpukan pesanmu sendiri.",
+    "firstWorkHtml": "<b>Pekerja AI belakang layar buatanmu</b>, tiga pesan tes sudah terpilah tanpa label ketikanmu. Belum ada tumpukan sendiri? Hasil latihan kedai posting saja.",
+    "needsHtml": [
+      "<b>HP</b>",
+      "<b>Aplikasi browser</b> (contoh: Chrome)",
+      "<b>Akun Make</b>, belum punya? <a href='https://www.make.com' target='_blank' rel='noopener'>daftar dulu</a>",
+      "<b>Akun Google</b> untuk Google Sheets"
+    ],
+    "marketCostEstimate": 0,
+    "marketCostFormatted": "Rp0",
+    "marketCostDescriptionKey": "Pesan pelanggan numpuk, memilahnya masih satu-satu? Bikin pekerja AI belakang layar yang melabeli pesan masuk sendiri di Google Sheets, tanpa kamu chat atau suruh tiap kali.",
     "zeroCostAlternative": {
-      "tools": ["Kardus Bekas", "Gunting Rumahan", "Lem Kertas"],
-      "guideSummaryKey": "hobbies.diyCraft.zeroSummary",
+      "tools": [
+        "HP",
+        "Aplikasi browser (contoh: Chrome)",
+        "Akun Make, belum punya? daftar dulu",
+        "Akun Google untuk Google Sheets"
+      ],
+      "guideSummaryKey": "Pesan masuk ke Google Sheets, pekerja AI belakang layarmu memilahnya lewat Make dan AI. Kamu tidak perlu chat atau menyuruhnya tiap kali.",
       "freeResources": [
-        { "name": "Inspirasi Kerajinan Daur Ulang", "url": "https://pinterest.com", "isCompletelyFree": true }
+        {
+          "name": "Make Help Center, Step 5 Set up the trigger (Inggris)",
+          "url": "https://help.make.com/step-5-set-up-the-trigger",
+          "isCompletelyFree": true
+        },
+        {
+          "name": "Make, Make AI Toolkit integration (Inggris)",
+          "url": "https://www.make.com/integrations/ai-tools",
+          "isCompletelyFree": true
+        }
       ]
     },
     "quickSteps": [
-      { "stepNumber": 1, "titleKey": "hobbies.diyCraft.step1Title", "estimatedMinutes": 10, "actionDescriptionKey": "hobbies.diyCraft.step1Desc" },
-      { "stepNumber": 2, "titleKey": "hobbies.diyCraft.step2Title", "estimatedMinutes": 10, "actionDescriptionKey": "hobbies.diyCraft.step2Desc" },
-      { "stepNumber": 3, "titleKey": "hobbies.diyCraft.step3Title", "estimatedMinutes": 10, "actionDescriptionKey": "hobbies.diyCraft.step3Desc" }
-    ]
+      {
+        "stepNumber": 1,
+        "titleKey": "Lihat contoh alurnya",
+        "estimatedMinutes": 3,
+        "actionDescriptionKey": "Sebuah pesan pelanggan masuk ke Google Sheets."
+      },
+      {
+        "stepNumber": 2,
+        "titleKey": "Buat sheet latihannya",
+        "estimatedMinutes": 4,
+        "actionDescriptionKey": "Buat spreadsheet baru di Google Sheets, beri nama Pesan Masuk Latihan."
+      },
+      {
+        "stepNumber": 3,
+        "titleKey": "Rangkai tiga modul di Make",
+        "estimatedMinutes": 8,
+        "actionDescriptionKey": "Buka Make, masuk, lalu tekan Create a new scenario."
+      },
+      {
+        "stepNumber": 4,
+        "titleKey": "Copy paste prompt AI-nya",
+        "estimatedMinutes": 5,
+        "actionDescriptionKey": "Buka modul Simple Text Prompt, lalu copy paste prompt di bawah ke kolom prompt-nya."
+      },
+      {
+        "stepNumber": 5,
+        "titleKey": "Tes tiga pesan ini",
+        "estimatedMinutes": 5,
+        "actionDescriptionKey": "Di sheet, tambah baris: kak pesan nasi ayam geprek 2 ya, pedas sedang, ambil jam 5. Di Make tekan Run once. Kategori harus Pesanan dan ringkasannya menyebut angka 2."
+      },
+      {
+        "stepNumber": 6,
+        "titleKey": "Ganti jadi alurmu sendiri",
+        "estimatedMinutes": 5,
+        "actionDescriptionKey": "Screenshot sheet yang kolom Hasil AI-nya sudah terisi tiga baris. Simpan buat posting."
+      }
+    ],
+    "guideSteps": [
+      {
+        "title": "Lihat contoh alurnya",
+        "minutes": 3,
+        "linesHtml": [
+          "Sebuah pesan pelanggan masuk ke <b>Google Sheets</b>.",
+          "<b>Make</b> menangkap baris barunya, AI membaca pesannya, lalu kolom <b>Hasil AI</b> terisi label dan ringkasan.",
+          "Labelnya bukan ketikanmu."
+        ]
+      },
+      {
+        "title": "Buat sheet latihannya",
+        "minutes": 4,
+        "linesHtml": [
+          "Buat spreadsheet baru di <a href='https://sheets.google.com' target='_blank' rel='noopener'><b>Google Sheets</b></a>, beri nama <b>Pesan Masuk Latihan</b>.",
+          "Baris pertama isi <b>Pesan Masuk</b> di kolom A dan <b>Hasil AI</b> di kolom B.",
+          "Kolom B biarkan kosong. Nanti AI yang mengisinya lewat Make."
+        ]
+      },
+      {
+        "title": "Rangkai tiga modul di Make",
+        "minutes": 8,
+        "linesHtml": [
+          "Buka <a href='https://www.make.com' target='_blank' rel='noopener'><b>Make</b></a>, masuk, lalu tekan <b>Create a new scenario</b>.",
+          "Tekan tanda tambah besar, cari <b>Google Sheets</b>, pilih <b>Watch New Rows</b>, lalu hubungkan akun Google-mu.",
+          "Pilih spreadsheet <b>Pesan Masuk Latihan</b>. <b>Table contains headers</b> isi <b>Yes</b>, lalu <b>Save</b>.",
+          "Tambah modul <b>Make AI Toolkit</b>, pilih <b>Simple Text Prompt</b>. Prompt-nya kamu isi di Bagian berikutnya.",
+          "Tambah modul <b>Google Sheets</b> lagi, pilih <b>Update a Row</b>, arahkan ke spreadsheet yang sama.",
+          "Di <b>Update a Row</b>, nomor barisnya ambil dari modul pertama, kolom <b>Pesan Masuk</b> ambil dari modul pertama juga, kolom <b>Hasil AI</b> ambil dari jawaban modul AI."
+        ],
+        "refs": [
+          {
+            "title": "Make Help Center, Step 5 Set up the trigger (Inggris)",
+            "url": "https://help.make.com/step-5-set-up-the-trigger",
+            "what": "baca bagian memilih spreadsheet, Table contains headers Yes, lalu Save"
+          }
+        ]
+      },
+      {
+        "title": "Copy paste prompt AI-nya",
+        "minutes": 5,
+        "linesHtml": [
+          "Buka modul <b>Simple Text Prompt</b>, lalu <b>copy paste</b> prompt di bawah ke kolom prompt-nya.",
+          "Di ujung prompt, sesudah tulisan <b>Pesan masuk:</b>, tekan kolomnya lalu masukkan field <b>Pesan Masuk</b> dari modul pertama.",
+          "Model AI biarkan pilihan bawaan Make yang paling kecil. Label pendek tidak butuh model besar.",
+          "<b>Save</b> modulnya, lalu <b>Save</b> scenario-nya."
+        ],
+        "prompt": "Kamu melabeli pesan masuk untuk pemilik kedai kecil di Indonesia. Baca pesan di baris terakhir, lalu jawab persis dua baris ini.\n\nKategori: pilih satu dari Pesanan, Tanya, Komplain, Lainnya\nRingkasan: satu kalimat pendek yang menyebut isi pesan apa adanya\n\nAturan:\nPesanan berarti orang memesan atau mengubah pesanan.\nTanya berarti orang bertanya harga, menu, jam buka, atau alamat.\nKomplain berarti orang mengeluh soal rasa, lama menunggu, atau salah kirim.\nLainnya untuk pesan yang tidak masuk tiga kategori di atas.\nPakai hanya isi pesan. Jangan menambah nama, angka, atau janji yang tidak tertulis.\nTanpa pembuka dan tanpa penutup.\n\nContoh:\nPesan masuk: kak pesan nasi ayam geprek 2 ya, pedas sedang, ambil jam 5\nJawaban:\nKategori: Pesanan\nRingkasan: Pesanan 2 nasi ayam geprek pedas sedang, diambil jam 5.\n\nPesan masuk:",
+        "noteHtml": "<b>Boleh diubah:</b> nama kategori dan contoh pesannya. <b>Jangan diubah:</b> format dua baris jawabannya dan aturan pakai hanya isi pesan.",
+        "refs": [
+          {
+            "title": "Make, Make AI Toolkit integration (Inggris)",
+            "url": "https://www.make.com/integrations/ai-tools",
+            "what": "lihat modul Simple Text Prompt di daftar Triggers and actions"
+          }
+        ]
+      },
+      {
+        "title": "Tes tiga pesan ini",
+        "minutes": 5,
+        "linesHtml": [
+          "Di sheet, tambah baris: <b>kak pesan nasi ayam geprek 2 ya, pedas sedang, ambil jam 5</b>. Di Make tekan <b>Run once</b>. Kategori harus <b>Pesanan</b> dan ringkasannya menyebut angka 2.",
+          "Tambah baris: <b>es tehnya berapa kak, buka sampai jam berapa</b>. Tekan <b>Run once</b> lagi. Kategori harus <b>Tanya</b>.",
+          "Tambah baris: <b>kemarin ayamnya masih mentah kak, kecewa banget</b>. Tekan <b>Run once</b>. Kategori harus <b>Komplain</b>.",
+          "Kategorinya meleset? Perjelas arti kategori itu di prompt, lalu masukkan pesan yang sama sebagai baris baru dan jalankan lagi.",
+          "Tiga-tiganya benar? Nyalakan <b>Scheduling</b> supaya alurnya jalan sendiri. Di akun gratis Make mengecek berkala, jadi hasil bisa muncul belasan menit sesudah pesan masuk."
+        ]
+      },
+      {
+        "title": "Ganti jadi alurmu sendiri",
+        "minutes": 5,
+        "linesHtml": [
+          "<b>Screenshot</b> sheet yang kolom Hasil AI-nya sudah terisi tiga baris. Simpan buat posting.",
+          "Sekarang pikirkan pesan atau catatan yang paling sering menumpuk di HP-mu, misalnya tanya harga di toko, catatan pengeluaran, atau daftar tugas.",
+          "Ubah nama kategori dan contoh di prompt jadi urusanmu itu. Format dua barisnya tetap.",
+          "Masukkan 2 baris aslimu, jalankan, dan cek labelnya masuk akal sebelum kamu posting."
+        ]
+      }
+    ],
+    "showcaseMomentHtml": "Screenshot <b>sheet dengan kolom Hasil AI yang terisi sendiri</b>. Caption-nya sebut pesan apa yang paling sering numpuk di HP-mu dan kategori apa yang kamu buat. Yang kelihatan bukan cuma tiga label, ada tumpukan pesan yang terpilah tanpa kamu buka satu-satu. <b>Berikutnya kamu belajar menyaring pesan yang harus diteruskan</b>, jadi komplain penting <b>langsung diteruskan</b> ke emailmu, pesanan biasa cukup berhenti di sheet."
+  },
+  {
+    "id": "rag",
+    "titleKey": "RAG & Personal Knowledge AI Builder",
+    "name": "RAG & Personal Knowledge AI Builder",
+    "category": "ai-data",
+    "categoryLabel": "AI & Data",
+    "difficultyLevel": "BEGINNER_FRIENDLY",
+    "badge": "Ramah Pemula",
+    "iconName": "book",
+    "descriptionHtml": "Daftar harga ada, tapi tetap bongkar catatan tiap ada yang tanya? Jadikan catatanmu <b>buku catatan AI</b> yang isinya tinggal dicari, jawabannya diambil dari catatan itu dan kutipan aslinya ditunjukkan.",
+    "reasonHtml": "<b>Catatanmu</b> yang jadi isi buku catatan AI. Jawabannya dicari dari situ, AI tidak menjawab dari ingatannya sendiri.",
+    "detailHtml": "Mulai dari <b>daftar harga Kedai Sari</b>, lalu ganti bahannya dengan catatan yang sering kamu bongkar.",
+    "firstWorkHtml": "<b>Buku catatan AI</b>, kutipannya sudah kamu klik dan satu pertanyaan kosong sudah kamu uji. Belum ada bahan sendiri? Kedai Sari posting saja.",
+    "needsHtml": [
+      "<b>HP</b>",
+      "<b>Aplikasi browser</b> (contoh: Chrome)",
+      "<b>Akun Google</b> untuk <a href='https://notebook.google.com' target='_blank' rel='noopener'><b>Gemini Notebook</b></a> gratis",
+      "<b>Catatanmu sendiri</b>, misalnya daftar harga, aturan toko, atau materi belajar (belum ada? pakai contoh Kedai Sari)"
+    ],
+    "marketCostEstimate": 0,
+    "marketCostFormatted": "Rp0",
+    "marketCostDescriptionKey": "Daftar harga ada, tapi tetap bongkar catatan tiap ada yang tanya? Jadikan catatanmu buku catatan AI yang isinya tinggal dicari, jawabannya diambil dari catatan itu dan kutipan aslinya ditunjukkan.",
+    "zeroCostAlternative": {
+      "tools": [
+        "HP",
+        "Aplikasi browser (contoh: Chrome)",
+        "Akun Google untuk Gemini Notebook gratis",
+        "Catatanmu sendiri, misalnya daftar harga, aturan toko, atau materi belajar (belum ada? pakai contoh Kedai Sari)"
+      ],
+      "guideSummaryKey": "Catatanmu yang jadi isi buku catatan AI. Jawabannya dicari dari situ, AI tidak menjawab dari ingatannya sendiri.",
+      "freeResources": [
+        {
+          "name": "Gemini Notebook Help, Add or discover new sources for your notebook (Inggris)",
+          "url": "https://support.google.com/gemininotebook/answer/16215270?co=GENIE.Platform%3DAndroid",
+          "isCompletelyFree": true
+        }
+      ]
+    },
+    "quickSteps": [
+      {
+        "stepNumber": 1,
+        "titleKey": "Kenali bahannya",
+        "estimatedMinutes": 3,
+        "actionDescriptionKey": "Bahan latihan kita daftar harga dan aturan Kedai Sari, sudah disiapkan di Bagian 3."
+      },
+      {
+        "stepNumber": 2,
+        "titleKey": "Buka Gemini Notebook",
+        "estimatedMinutes": 3,
+        "actionDescriptionKey": "Buka Gemini Notebook di browser HP, lalu masuk dengan akun Google-mu."
+      },
+      {
+        "stepNumber": 3,
+        "titleKey": "Masukkan bahan Kedai Sari",
+        "estimatedMinutes": 5,
+        "actionDescriptionKey": "Di notebook baru, pilih Add sources, lalu pilih Copied text."
+      },
+      {
+        "stepNumber": 4,
+        "titleKey": "Tanya, lalu cek kutipannya",
+        "estimatedMinutes": 6,
+        "actionDescriptionKey": "Tanya: Berapa harga kopi susu gula aren ukuran besar? Jawabannya harus Rp18.000."
+      },
+      {
+        "stepNumber": 5,
+        "titleKey": "Simpan bukti ujimu",
+        "estimatedMinutes": 3,
+        "actionDescriptionKey": "Screenshot jawaban harga kopi yang kutipannya lagi terbuka."
+      },
+      {
+        "stepNumber": 6,
+        "titleKey": "Ganti dengan catatanmu",
+        "estimatedMinutes": 10,
+        "actionDescriptionKey": "Pilih catatanmu sendiri, misalnya daftar harga jualanmu, aturan kos, atau materi belajar yang lagi kamu pelajari."
+      }
+    ],
+    "guideSteps": [
+      {
+        "title": "Kenali bahannya",
+        "minutes": 3,
+        "linesHtml": [
+          "Bahan latihan kita <b>daftar harga dan aturan Kedai Sari</b>, sudah disiapkan di Bagian 3.",
+          "Notebook-nya menjawab <b>hanya dari bahan itu</b>. Jawaban yang benar menunjukkan <b>kutipan sumbernya</b>.",
+          "Pertanyaan yang jawabannya tidak ada di bahan harus <b>diakui kosong</b>, bukan diisi karangan."
+        ]
+      },
+      {
+        "title": "Buka Gemini Notebook",
+        "minutes": 3,
+        "linesHtml": [
+          "Buka <a href='https://notebook.google.com' target='_blank' rel='noopener'><b>Gemini Notebook</b></a> di browser HP, lalu <b>masuk</b> dengan akun Google-mu.",
+          "Dulu namanya <b>NotebookLM</b>. Sekarang namanya Gemini Notebook, isinya tetap sama.",
+          "Buat <b>notebook baru</b> untuk latihan ini.",
+          "<b>Kalau macet:</b> halaman terasa sempit di HP, putar HP jadi <b>mendatar</b> atau perkecil tampilan browser."
+        ]
+      },
+      {
+        "title": "Masukkan bahan Kedai Sari",
+        "minutes": 5,
+        "linesHtml": [
+          "Di notebook baru, pilih <b>Add sources</b>, lalu pilih <b>Copied text</b>.",
+          "<b>Copy</b> bahan di bawah ini, <b>paste</b> sebagai sumbernya, lalu simpan.",
+          "Beri judul sumbernya <b>Kedai Sari</b> supaya gampang dikenali.",
+          "<b>Kalau macet:</b> pilihan Copied text tidak ketemu, buka Gemini Notebook lewat <b>browser</b>, bukan aplikasi lain."
+        ],
+        "prompt": "KEDAI SARI\nDaftar harga dan aturan pesanan\n\nDAFTAR HARGA\nKopi susu gula aren ukuran kecil Rp15.000\nKopi susu gula aren ukuran besar Rp18.000\nEs teh manis Rp8.000\nNasi ayam geprek Rp20.000\nRoti bakar coklat Rp12.000\nKerupuk Rp3.000\n\nATURAN PESANAN\nPesan lewat WhatsApp, sebut nama dan menu yang dipesan.\nAmbil sendiri di kedai, tidak ada antar ke rumah.\nPesanan di atas Rp50.000 dapat gratis es teh manis satu gelas.\nBayar tunai atau QRIS saat ambil pesanan.\n\nJAM BUKA\nSenin sampai Sabtu jam 09.00 sampai 21.00.\nMinggu tutup.",
+        "noteHtml": "<b>Boleh diubah:</b> nama kedai, menu, harga, dan aturannya. <b>Jangan diubah:</b> judul bagiannya, DAFTAR HARGA, ATURAN PESANAN, dan JAM BUKA. Judul bagian itu yang membuat kutipan jawaban gampang dilacak."
+      },
+      {
+        "title": "Tanya, lalu cek kutipannya",
+        "minutes": 6,
+        "linesHtml": [
+          "Tanya: <b>Berapa harga kopi susu gula aren ukuran besar?</b> Jawabannya harus <b>Rp18.000</b>.",
+          "Tanya: <b>Pesanan berapa yang dapat gratis es teh manis?</b> Jawabannya <b>di atas Rp50.000</b>.",
+          "Tanya: <b>Berapa harga croissant?</b> Croissant tidak ada di bahan, jadi notebook harus <b>mengaku tidak ada</b>.",
+          "<b>Klik kutipan</b> di tiap jawaban. Angka di kutipan harus sama persis dengan bahan Kedai Sari.",
+          "<b>Kalau macet:</b> harga croissant malah dijawab angka, tanya ulang dan tegaskan <b>jawab hanya dari sumber</b>. Jawaban karangan itu jangan dipakai."
+        ],
+        "refs": [
+          {
+            "title": "Gemini Notebook Help, Add or discover new sources for your notebook (Inggris)",
+            "url": "https://support.google.com/gemininotebook/answer/16215270?co=GENIE.Platform%3DAndroid",
+            "what": "baca bagian Add source dan Copied text, sumber teks hasil copy paste"
+          }
+        ]
+      },
+      {
+        "title": "Simpan bukti ujimu",
+        "minutes": 3,
+        "linesHtml": [
+          "<b>Screenshot</b> jawaban harga kopi yang kutipannya lagi terbuka.",
+          "Screenshot juga jawaban croissant yang mengaku kosong. Dua gambar itu menunjukkan jawaban yang ada sumbernya dan pertanyaan yang tidak dikarang.",
+          "Bahan aslinya tetap simpan di <b>catatan HP</b>. Notebook bisa dibuat ulang kapan pun dari bahan itu."
+        ]
+      },
+      {
+        "title": "Ganti dengan catatanmu",
+        "minutes": 10,
+        "linesHtml": [
+          "Pilih <b>catatanmu sendiri</b>, misalnya daftar harga jualanmu, aturan kos, atau materi belajar yang lagi kamu pelajari.",
+          "Buat notebook baru, masukkan catatan itu lewat <b>Add sources</b> lalu <b>Copied text</b>. Beri <b>judul bagian</b> yang jelas seperti contoh Kedai Sari.",
+          "Tulis <b>3 pertanyaan uji</b>. Dua yang jawabannya ada di catatanmu, satu yang jawabannya tidak ada.",
+          "<b>Klik kutipan</b> tiap jawaban dan cocokkan isinya. Pertanyaan kosong harus diakui kosong.",
+          "Belum kepikiran catatanmu? <b>Posting hasil latihan Kedai Sari juga boleh</b>."
+        ]
+      }
+    ],
+    "showcaseMomentHtml": "Ambil screenshot <b>jawaban dengan kutipan aslinya lagi terbuka</b>. Tulis di caption bahan apa yang kamu masukkan dan pertanyaan mana yang dijawab kosong. Angka di kutipan itu sudah kamu cocokkan sendiri, bukan kamu terima begitu saja. <b>Berikutnya kamu belajar menandai versi terbaru saat dua sumber isinya beda</b>, jadi harga lama dan harga baru <b>tidak tercampur</b> lagi."
+  },
+  {
+    "id": "uiux",
+    "titleKey": "UI/UX Product Designer",
+    "name": "UI/UX Product Designer",
+    "category": "visual-design",
+    "categoryLabel": "Visual Design",
+    "difficultyLevel": "BEGINNER_FRIENDLY",
+    "badge": "Ramah Pemula",
+    "iconName": "layout",
+    "descriptionHtml": "Ide aplikasi masih berhenti di kepala? Bikin <b>contoh tampilan aplikasinya</b> yang bisa ditekan seperti aplikasi beneran, lalu lihat orang paham cara pakainya atau bingung.",
+    "reasonHtml": "<b>Google Stitch</b> menggambar contoh tampilannya. Kamu menentukan orang harus menekan apa di tiap tampilan.",
+    "detailHtml": "Mulai dari <b>contoh tampilan pesan kopi</b>. Sesudah itu, ide aplikasimu yang dibuatkan contoh tampilannya.",
+    "firstWorkHtml": "<b>Contoh tampilan aplikasi buatanmu</b> yang bisa ditekan sampai ujung, sudah ditunjukkan ke satu orang. Belum ada ide? Pesan kopi posting saja.",
+    "needsHtml": [
+      "<b>HP</b> dan <b>aplikasi browser</b>, contohnya Chrome",
+      "<b>Akun Google</b> untuk masuk ke <a href='https://stitch.google.com' target='_blank' rel='noopener'><b>Google Stitch</b></a>, gratis",
+      "<b>Satu orang</b> di dekatmu untuk uji tebak di Bagian 5",
+      "<b>Ide alur aplikasimu</b>, belum ada juga tidak apa-apa, contoh pesan kopi siap dipakai"
+    ],
+    "marketCostEstimate": 0,
+    "marketCostFormatted": "Rp0",
+    "marketCostDescriptionKey": "Ide aplikasi masih berhenti di kepala? Bikin contoh tampilan aplikasinya yang bisa ditekan seperti aplikasi beneran, lalu lihat orang paham cara pakainya atau bingung.",
+    "zeroCostAlternative": {
+      "tools": [
+        "HP dan aplikasi browser, contohnya Chrome",
+        "Akun Google untuk masuk ke Google Stitch, gratis",
+        "Satu orang di dekatmu untuk uji tebak di Bagian 5",
+        "Ide alur aplikasimu, belum ada juga tidak apa-apa, contoh pesan kopi siap dipakai"
+      ],
+      "guideSummaryKey": "Google Stitch menggambar contoh tampilannya. Kamu menentukan orang harus menekan apa di tiap tampilan.",
+      "freeResources": []
+    },
+    "quickSteps": [
+      {
+        "stepNumber": 1,
+        "titleKey": "Kenali alur contohnya",
+        "estimatedMinutes": 3,
+        "actionDescriptionKey": "Contoh kita aplikasi pesan kopi tanpa antre, alurnya 3 layar saja."
+      },
+      {
+        "stepNumber": 2,
+        "titleKey": "Buka Google Stitch",
+        "estimatedMinutes": 3,
+        "actionDescriptionKey": "Buka Google Stitch di browser HP, masuk pakai akun Google. Tidak usah install apa-apa."
+      },
+      {
+        "stepNumber": 3,
+        "titleKey": "Kirim promptnya sekali",
+        "estimatedMinutes": 6,
+        "actionDescriptionKey": "Copy prompt di bawah, paste ke Google Stitch, kirim sekali saja. Prompt ini sudah menyebut isi tiap layar dan tombolnya harus membuka layar mana."
+      },
+      {
+        "stepNumber": 4,
+        "titleKey": "Klik alurnya sampai ujung",
+        "estimatedMinutes": 6,
+        "actionDescriptionKey": "Jalankan prototipenya lewat tombol Play, lalu klik sendiri dari awal. Pesan di Kopi Susu Gula Aren harus membuka layar atur pesanan."
+      },
+      {
+        "stepNumber": 5,
+        "titleKey": "Minta satu orang menebak",
+        "estimatedMinutes": 5,
+        "actionDescriptionKey": "Kasih HP-mu ke satu orang yang belum pernah melihat rancangan ini, buka layar daftar menu, lalu tanya: Kalau mau pesan kopi susu, kamu tekan apa?"
+      },
+      {
+        "stepNumber": 6,
+        "titleKey": "Rancang alur versimu",
+        "estimatedMinutes": 7,
+        "actionDescriptionKey": "Sekarang rancang alur aplikasi idemu. Contoh pemicunya: antre bengkel, booking lapangan futsal, pinjam buku perpustakaan, atau pesan laundry."
+      }
+    ],
+    "guideSteps": [
+      {
+        "title": "Kenali alur contohnya",
+        "minutes": 3,
+        "linesHtml": [
+          "Contoh kita <b>aplikasi pesan kopi tanpa antre</b>, alurnya <b>3 layar</b> saja.",
+          "<b>Layar 1</b> daftar menu. <b>Layar 2</b> atur ukuran dan gula. <b>Layar 3</b> pesanan diterima.",
+          "Tiap layar punya <b>satu tombol utama</b> yang paling menonjol. Itu yang mata orang cari duluan.",
+          "Kamu tidak menggambar layarnya satu per satu. <b>Prompt di Bagian 3</b> yang menyuruh AI menggambar, tugasmu menentukan alur dan mengecek hasilnya."
+        ]
+      },
+      {
+        "title": "Buka Google Stitch",
+        "minutes": 3,
+        "linesHtml": [
+          "Buka <a href='https://stitch.google.com' target='_blank' rel='noopener'><b>Google Stitch</b></a> di browser HP, masuk pakai <b>akun Google</b>. Tidak usah install apa-apa.",
+          "Pilih jenis <b>aplikasi HP</b> bila ditanya, supaya layarnya berbentuk layar HP, bukan layar laptop.",
+          "<b>Stitch tidak kebuka di HP?</b> Pakai <a href='https://www.figma.com' target='_blank' rel='noopener'><b>Figma Make</b></a> gratis, prompt Bagian 3 paste di sana."
+        ]
+      },
+      {
+        "title": "Kirim promptnya sekali",
+        "minutes": 6,
+        "linesHtml": [
+          "<b>Copy prompt di bawah, paste ke Google Stitch, kirim sekali saja.</b> Prompt ini sudah menyebut isi tiap layar dan tombolnya harus membuka layar mana.",
+          "Tunggu sampai <b>3 layar</b> muncul. Jangan kirim prompt kedua selagi layar pertama belum jadi, kredit gratisnya sayang.",
+          "<b>Kalau macet</b> dan hasilnya cuma 1 layar, kirim satu kalimat ini: <b>Buatkan 2 layar sisanya persis seperti prompt saya, lalu hubungkan tombolnya.</b>"
+        ],
+        "prompt": "Buatkan prototipe aplikasi HP untuk pesan kopi tanpa antre, tepat 3 layar yang terhubung dan bisa diklik berurutan. Semua teks di layar bahasa Indonesia.\n\nLAYAR 1, Daftar Menu. Judul: Kopi Pagi. Di bawah judul ada tulisan kecil: Pesan dulu, ambil tanpa antre. Isi daftar menu persis ini:\nKopi Susu Gula Aren, Rp18.000\nAmericano, Rp15.000\nMatcha Latte, Rp20.000\nRoti Bakar Cokelat, Rp12.000\nTiap menu ada tombol kecil bertuliskan Pesan. Di bagian bawah layar ada satu tombol utama besar bertuliskan Lihat Pesanan Saya. Menekan tombol Pesan di menu Kopi Susu Gula Aren membuka Layar 2. Menekan Lihat Pesanan Saya juga membuka Layar 2.\n\nLAYAR 2, Atur Pesanan. Judul: Kopi Susu Gula Aren. Harga tampil besar: Rp18.000. Ada pilihan ukuran: Reguler dan Besar. Ada pilihan gula: Normal, Sedikit, Tanpa Gula. Ada penghitung jumlah dengan tombol kurang dan tambah, angka awal 1. Ada tombol kembali bertuliskan Kembali ke Menu yang membuka Layar 1. Di bagian bawah ada satu tombol utama besar bertuliskan Konfirmasi Pesanan yang membuka Layar 3.\n\nLAYAR 3, Pesanan Diterima. Ada tanda centang besar. Judul: Pesananmu Diterima. Isi persis ini:\n1 Kopi Susu Gula Aren, Reguler, gula Normal\nTotal bayar di kasir: Rp18.000\nAmbil di meja kasir, sebut nama pesananmu.\nDi bagian bawah ada satu tombol utama besar bertuliskan Pesan Lagi yang membuka Layar 1.\n\nATURAN TAMPILAN. Layar aplikasi HP, satu kolom, tanpa geser menyamping. Tiap layar hanya punya satu tombol utama warna cokelat tua dengan teks putih, lebar penuh, tinggi minimal 52px. Tombol lain warna netral. Judul paling besar, huruf isi minimal 16px, kontras terbaca jelas. Warna latar krem muda.\n\nJANGAN BUAT. Tanpa layar tambahan selain 3 layar di atas. Tanpa login, tanpa pembayaran online, tanpa peta, tanpa tombol yang tidak membuka layar mana pun. Tanpa teks bahasa Inggris dan tanpa teks contoh asal-asalan.\n\nSELESAI BILA. Tiga layar terhubung dan bisa diklik dari Layar 1 sampai Layar 3 lalu kembali ke Layar 1. Label tombol dan isi menu persis seperti yang saya tulis.",
+        "noteHtml": "<b>Boleh kamu ubah</b> nanti di Bagian 6: nama kedai, daftar menu, harga, dan warna tombol utama. <b>Jangan diubah</b> jumlah 3 layar, urutan alurnya, satu tombol utama per layar, dan label tombol tujuannya. Mengganti aplikasinya berarti mengganti isi layar dan label tombolnya sekaligus, bukan cuma judulnya."
+      },
+      {
+        "title": "Klik alurnya sampai ujung",
+        "minutes": 6,
+        "linesHtml": [
+          "Jalankan prototipenya lewat tombol <b>Play</b>, lalu klik sendiri dari awal. <b>Pesan</b> di Kopi Susu Gula Aren harus membuka layar atur pesanan.",
+          "Di layar atur pesanan, tekan <b>Konfirmasi Pesanan</b>. Kamu harus sampai di layar <b>Pesananmu Diterima</b>.",
+          "Tekan <b>Pesan Lagi</b>. Sampai lagi di daftar menu? Berarti tombol pulangnya jalan.",
+          "Periksa tiga hal sambil mengklik: <b>tombol utama paling menonjol</b>, <b>teks menu dan harga terbaca</b> tanpa zoom, dan <b>tidak ada teks bahasa Inggris</b>.",
+          "<b>Kalau macet</b> dan ada tombol yang tidak membuka layar mana pun, kirim satu perbaikan saja: sebut tombolnya dan layar yang harus dibuka. Contohnya <b>Tombol Konfirmasi Pesanan harus membuka layar Pesanan Diterima.</b>"
+        ]
+      },
+      {
+        "title": "Minta satu orang menebak",
+        "minutes": 5,
+        "linesHtml": [
+          "Kasih HP-mu ke <b>satu orang</b> yang belum pernah melihat rancangan ini, buka layar daftar menu, lalu tanya: <b>Kalau mau pesan kopi susu, kamu tekan apa?</b>",
+          "<b>Diam saja</b> selagi dia menjawab dan mengklik. Begitu kamu ikut menjelaskan, uji tebaknya tidak berlaku lagi.",
+          "Dia langsung menekan tombol yang benar? Alurmu lolos. Dia ragu atau salah tekan? Catat <b>di layar mana</b> dia ragu.",
+          "<b>Kalau macet</b> di satu layar, perbaiki <b>label tombol utama layar itu saja</b> lewat satu prompt perbaikan, lalu tanyakan lagi ke orang yang sama. Jangan rombak semua layar."
+        ]
+      },
+      {
+        "title": "Rancang alur versimu",
+        "minutes": 7,
+        "linesHtml": [
+          "Sekarang rancang <b>alur aplikasi idemu</b>. Contoh pemicunya: antre bengkel, booking lapangan futsal, pinjam buku perpustakaan, atau pesan laundry.",
+          "<b>Copy prompt yang sama</b>, lalu ubah nama aplikasinya, isi tiap layar, dan label tombolnya mengikuti idemu. Jumlah layar tetap <b>3</b> dan urutan alurnya tetap sama.",
+          "Kirim ke Google Stitch, klik hasilnya sampai ujung, lalu <b>uji tebak ke satu orang</b> seperti Bagian 5.",
+          "Belum kepikiran ide? <b>Posting hasil latihan pesan kopi juga boleh.</b>",
+          "<b>Screenshot 3 layarmu berurutan</b>, dari layar pertama sampai layar terakhir, supaya alurnya kelihatan."
+        ]
+      }
+    ],
+    "showcaseMomentHtml": "Screenshot <b>3 layarmu berurutan</b>. Caption-nya ceritakan aplikasinya buat siapa dan orang yang kamu tunjukkan sempat ragu di layar mana. Kalau label tombolnya kamu ubah sesudah itu, tulis juga bunyi barunya. <b>Berikutnya kamu belajar merancang layar saat menu habis atau jadwal penuh</b>, jadi orang <b>tidak mentok</b> dan tahu harus apa."
+  },
+  {
+    "id": "learning",
+    "titleKey": "Interactive Microlearning Designer",
+    "name": "Interactive Microlearning Designer",
+    "category": "education-language",
+    "categoryLabel": "Education & Language",
+    "difficultyLevel": "BEGINNER_FRIENDLY",
+    "badge": "Ramah Pemula",
+    "iconName": "play",
+    "descriptionHtml": "Pernah merasa paham, lalu blank saat ditanya? Bikin <b>video belajar interaktif</b> yang penontonnya ikut menebak dan dites, bukan cuma menonton penjelasan.",
+    "reasonHtml": "Hasilnya <b>video belajar interaktif</b>. Penonton tidak berhenti di merasa paham, dia ikut menebak, mengerjakan <b>tes pengungkap</b> di dalam videonya, dan melihat skornya sendiri.",
+    "detailHtml": "Contohnya kenapa <b>lirik dan rima familiar hafal bertahun-tahun</b>, sedangkan materi semalam cepat lupa. Penonton menebak skornya, menghafal 8 kata acak, mengisi kata yang hilang dari rima, lalu mengulang tesnya dengan bahan mirip cara baru.",
+    "firstWorkHtml": "<b>Video belajar interaktif buatanmu</b>, penontonnya sudah ikut menebak dan dites, skor sebelum dan sesudahnya tercatat. Belum kepikiran topik lain? Video lirik dan rimanya posting saja.",
+    "needsHtml": [
+      "<b>HP</b> saja, wajahmu tidak wajib tampil di video",
+      "<a href='https://gemini.google.com' target='_blank' rel='noopener'><b>Gemini</b></a> gratis sebagai AI default buat naskah dan set kata tesnya, cadangannya <a href='https://chatgpt.com' target='_blank' rel='noopener'><b>ChatGPT</b></a> atau <a href='https://claude.ai' target='_blank' rel='noopener'><b>Claude</b></a> gratis",
+      "<a href='https://www.tiktok.com' target='_blank' rel='noopener'><b>TikTok</b></a> gratis buat merekam, mengedit, dan posting videonya",
+      "<b>Satu orang</b> buat menonton dan mengerjakan tes pertamamu, teman atau keluarga juga boleh",
+      "<b>Pertanyaan pengetahuan yang sering datang ke kamu</b> (belum kepikiran? pakai kenapa lirik hafal bertahun-tahun, materi semalam cepat lupa)"
+    ],
+    "marketCostEstimate": 0,
+    "marketCostFormatted": "Rp0",
+    "marketCostDescriptionKey": "Pernah merasa paham, lalu blank saat ditanya? Bikin video belajar interaktif yang penontonnya ikut menebak dan dites, bukan cuma menonton penjelasan.",
+    "zeroCostAlternative": {
+      "tools": [
+        "HP saja, wajahmu tidak wajib tampil di video",
+        "Gemini gratis sebagai AI default buat naskah dan set kata tesnya, cadangannya ChatGPT atau Claude gratis",
+        "TikTok gratis buat merekam, mengedit, dan posting videonya",
+        "Satu orang buat menonton dan mengerjakan tes pertamamu, teman atau keluarga juga boleh",
+        "Pertanyaan pengetahuan yang sering datang ke kamu (belum kepikiran? pakai kenapa lirik hafal bertahun-tahun, materi semalam cepat lupa)"
+      ],
+      "guideSummaryKey": "Hasilnya video belajar interaktif. Penonton tidak berhenti di merasa paham, dia ikut menebak, mengerjakan tes pengungkap di dalam videonya, dan melihat skornya sendiri.",
+      "freeResources": []
+    },
+    "quickSteps": [
+      {
+        "stepNumber": 1,
+        "titleKey": "Kenali contohnya",
+        "estimatedMinutes": 3,
+        "actionDescriptionKey": "Hasil peran ini video belajar interaktif, penontonnya ikut menebak dan mengerjakan tes pengungkap di dalamnya, bukan cuma menonton penjelasan."
+      },
+      {
+        "stepNumber": 2,
+        "titleKey": "Buka Gemini dan TikTok",
+        "estimatedMinutes": 2,
+        "actionDescriptionKey": "Buka Gemini gratis di HP, masuk dengan akunmu. Ini AI default buat naskah dan set kata tesnya."
+      },
+      {
+        "stepNumber": 3,
+        "titleKey": "Copy paste prompt ini ke Gemini",
+        "estimatedMinutes": 5,
+        "actionDescriptionKey": "Copy prompt di bawah, paste ke Gemini, kirim sekali. Naskah dan dua set kata tesnya keluar dalam satu jawaban."
+      },
+      {
+        "stepNumber": 4,
+        "titleKey": "Rekam videonya",
+        "estimatedMinutes": 7,
+        "actionDescriptionKey": "Rekam di TikTok per potongan naskah, suaramu membaca naskahnya dan teks di layar hanya pertanyaan, perintah tes, dan kata kuncinya besar-besar. Wajahmu tidak wajib tampil."
+      },
+      {
+        "stepNumber": 5,
+        "titleKey": "Uji ke satu penonton",
+        "estimatedMinutes": 4,
+        "actionDescriptionKey": "Kirim videonya ke satu orang. Minta dia menonton sekali jalan sambil menulis jawabannya di kertas atau notes HP, kamu diam saja."
+      },
+      {
+        "stepNumber": 6,
+        "titleKey": "Buat topikmu sendiri",
+        "estimatedMinutes": 9,
+        "actionDescriptionKey": "Ganti pertanyaan di prompt jadi pertanyaan pengetahuan yang sering datang ke kamu, misalnya kenapa wajah orang terasa familiar tapi namanya susah diingat, atau kenapa membaca ulang terasa paham tapi blank saat tes."
+      }
+    ],
+    "guideSteps": [
+      {
+        "title": "Kenali contohnya",
+        "minutes": 3,
+        "linesHtml": [
+          "Hasil peran ini <b>video belajar interaktif</b>, penontonnya ikut menebak dan mengerjakan <b>tes pengungkap</b> di dalamnya, bukan cuma menonton penjelasan.",
+          "Contohnya pertanyaan <b>kenapa lirik dan rima familiar hafal bertahun-tahun, sedangkan materi semalam cepat lupa</b>.",
+          "Penonton <b>menebak skornya</b> dulu, lalu menghafal <b>8 kata acak</b> yang tampil <b>5 detik</b>, menulisnya dari ingatan, dan mengisi <b>kata yang hilang</b> dari rima familiar.",
+          "Sesudah mekanismenya diungkap, penonton mengerjakan <b>tes ulang bahan mirip cara baru</b> dan membandingkan <b>skor sebelum dan sesudah</b> dengan tebakannya.",
+          "Skor yang tercatat itu buktinya penonton benar-benar mengingat, bukan sekadar merasa paham."
+        ]
+      },
+      {
+        "title": "Buka Gemini dan TikTok",
+        "minutes": 2,
+        "linesHtml": [
+          "Buka <a href='https://gemini.google.com' target='_blank' rel='noopener'><b>Gemini</b></a> gratis di HP, masuk dengan akunmu. Ini AI default buat naskah dan set kata tesnya.",
+          "Gemini macet atau batas gratisnya habis? Cadangannya <a href='https://chatgpt.com' target='_blank' rel='noopener'><b>ChatGPT</b></a> atau <a href='https://claude.ai' target='_blank' rel='noopener'><b>Claude</b></a> gratis, prompt-nya sama persis.",
+          "Buka <a href='https://www.tiktok.com' target='_blank' rel='noopener'><b>TikTok</b></a> di HP yang sama. Rekam, edit, dan posting videonya dari situ, wajahmu tidak wajib tampil."
+        ]
+      },
+      {
+        "title": "Copy paste prompt ini ke Gemini",
+        "minutes": 5,
+        "linesHtml": [
+          "<b>Copy</b> prompt di bawah, <b>paste</b> ke Gemini, kirim sekali. Naskah dan dua set kata tesnya keluar dalam satu jawaban.",
+          "Baca hasilnya dan cek urutannya, tebak skor, 8 kata acak 5 detik, kata yang hilang dari rima, mekanisme, tiga langkah, tes ulang, lalu skor sebelum dan sesudah.",
+          "Cek klaimnya satu-satu, tidak ada janji hafal permanen, tidak ada statistik karangan, dan rimanya rima tradisional atau buatan sendiri, bukan lirik berhak cipta.",
+          "Ada klaim berlebihan atau lirik lagu yang ikut masuk? Balas <b>ganti bagian itu, jangan janjikan hafal permanen dan jangan pakai lirik berhak cipta</b>.",
+          "Simpan naskah dan dua set katanya. Jangan tutup chat-nya, naskahnya kamu baca saat merekam."
+        ],
+        "prompt": "Buatkan naskah video singkat pengetahuan dalam bahasa Indonesia sederhana. Pertanyaannya, kenapa lirik dan rima familiar hafal bertahun-tahun, sedangkan materi yang dibaca semalam cepat lupa. Video ini video belajar interaktif dengan tes pengungkap di dalamnya, bukan ceramah. Target durasinya sekitar 90 detik dibaca keras.\n\nTulis naskahnya per potongan dengan tiga kolom, detiknya, kalimat yang diucapkan, dan teks yang tampil di layar. Urutannya wajib seperti ini.\n\nPertama, tiga detik pertama langsung pertanyaannya. Minta penonton menebak skornya dari 9 dan menulis tebakannya, jangan dibuka jawabannya dulu.\n\nKedua, tes sebelum. Tampilkan 8 kata acak yang tidak berhubungan satu sama lain selama 5 detik, lalu layar kosong dengan perintah tulis kata yang masih diingat dan hitungan mundur 10 detik. Sesudah itu tampilkan 8 katanya lagi supaya penonton menghitung sendiri berapa yang benar. Lanjut rima familiar dua baris dengan satu kata yang hilang, beri jeda menulis 5 detik, baru tampilkan kata yang hilang itu. Skor sebelum adalah jumlah kata acak yang benar ditambah 1 kalau kata rimanya benar, totalnya dari 9. Rima yang dipakai rima tradisional atau rima buatanmu sendiri. Dilarang memakai lirik lagu atau puisi berhak cipta.\n\nKetiga, ungkap mekanismenya dengan bahasa awam. Lirik dan rima sering diulang di waktu yang berjarak, melodi, rima, dan emosi membantu otak mengaitkan kata berikutnya, dan otak terus menebak kata yang akan datang sehingga kata yang hilang terasa mengganggu. Mengingat kembali dari ingatan sendiri, namanya retrieval, menguatkan ingatan lebih dari sekadar melihat materinya lagi. Membaca ulang memberi rasa kenal, dan rasa kenal itu bukan bukti sudah ingat.\n\nKeempat, beri tiga langkah yang bisa langsung dipakai penonton. Tutup materinya. Tulis yang masih diingat tanpa melihat. Cek bagian yang bolong, lalu tes lagi besok dan 3 hari lagi. Sebut jadwal itu contoh pengulangan berjarak, bukan resep yang hasilnya sama buat semua orang.\n\nKelima, tes sesudah dengan bahan mirip cara baru. Tampilkan 8 kata acak baru yang sejenis dengan set pertama selama 5 detik, layar kosong 10 detik buat menulis, lalu jawabannya. Lanjut rima lain dengan satu kata yang hilang dan jeda menulis 5 detik. Skor sesudah dihitung dengan cara yang sama, dari 9. Minta penonton menulis skor sebelum dan skor sesudah berdampingan dan membandingkannya dengan tebakannya di awal. Tutup dengan ajakan mengulang tes yang sama besok dan 3 hari lagi dengan kata baru.\n\nAturan klaim yang tidak boleh dilanggar. Jangan menjanjikan hafal permanen atau ingatan tidak akan lupa lagi. Jangan mengarang statistik, persentase, atau hasil penelitian. Jangan menyebut nama penelitian atau universitas. Skor sesudah boleh naik, tetap, atau turun, jangan ditulis pasti naik. Kalimat yang diucapkan pendek dan wajar diucapkan manusia. Teks di layar hanya pertanyaan, perintah tes, kata tes, dan kata kuncinya, bukan kalimat penuh.\n\nDi akhir jawaban, tulis daftar cek fakta buatku. Sebut klaim mana yang perlu aku periksa lagi sebelum posting dan bagian mana yang batas klaimnya paling rawan dilebihkan penonton.",
+        "noteHtml": "<b>Boleh diubah:</b> pertanyaan pengetahuannya, penontonnya, dan set katanya. <b>Jangan diubah:</b> penonton menebak skor dulu, 8 kata acak tampil 5 detik lalu ditutup, kata yang hilang dari rima, tes ulang bahan mirip cara baru, skor sebelum dan sesudah, dan larangan janji hafal permanen."
+      },
+      {
+        "title": "Rekam videonya",
+        "minutes": 7,
+        "linesHtml": [
+          "Rekam di TikTok per potongan naskah, suaramu membaca naskahnya dan teks di layar hanya pertanyaan, perintah tes, dan kata kuncinya besar-besar. Wajahmu tidak wajib tampil.",
+          "Potongan 8 kata acak tampil <b>tepat 5 detik</b>, lalu ganti layar kosong berisi perintah <b>tulis kata yang masih kamu ingat</b> dan hitungan mundur 10 detik.",
+          "Kata yang hilang dari rima tampil kosong dulu. Jawabannya baru muncul sesudah jeda menulisnya selesai.",
+          "Tes sesudah memakai <b>set kata kedua</b> yang sejenis, jangan memakai set pertama lagi.",
+          "Tonton sekali <b>tanpa suara</b>. Perintah tesnya, 8 katanya, kata yang hilang, dan tempat menulis skor sebelum dan sesudah kebaca dari teksnya saja atau tidak.",
+          "Tonton sekali lagi <b>dengan suara</b>. Jawaban tesnya tidak bocor sebelum jeda menulis selesai, dan kalau bocor, potong potongan itu dan rekam ulang bagian itu saja."
+        ]
+      },
+      {
+        "title": "Uji ke satu penonton",
+        "minutes": 4,
+        "linesHtml": [
+          "Kirim videonya ke <b>satu orang</b>. Minta dia menonton sekali jalan sambil menulis jawabannya di kertas atau notes HP, kamu diam saja.",
+          "Catat <b>skor sebelum dan sesudah</b> dari 9 apa adanya, naik, tetap, atau turun, lalu bandingkan dengan tebakan awalnya.",
+          "Dia bingung di satu perintah? Perbaiki <b>satu teks di layar</b> yang bikin bingung itu. Jangan rombak semuanya.",
+          "Skor sesudahnya tidak naik? Cek apakah dia benar-benar menutup layar dan menulis dari ingatan, bukan membaca ulang katanya. Itu beda rasa kenal dan bukti ingat yang videomu ajarkan."
+        ]
+      },
+      {
+        "title": "Buat topikmu sendiri",
+        "minutes": 9,
+        "linesHtml": [
+          "Ganti pertanyaan di prompt jadi <b>pertanyaan pengetahuan yang sering datang ke kamu</b>, misalnya kenapa wajah orang terasa familiar tapi namanya susah diingat, atau kenapa membaca ulang terasa paham tapi blank saat tes.",
+          "Minta AI menyusun tes pengungkapnya dengan pola yang sama, penonton menebak skor, mengerjakan tes sebelum, lalu tes ulang bahan mirip cara baru.",
+          "Rekam videonya dengan cara yang sama, lalu <b>cek fakta dan batas klaimnya</b> sebelum posting. Tidak ada janji hasil yang sama buat semua penonton.",
+          "Kirim ke <b>satu penonton</b>, catat skor sebelum dan sesudahnya, dan perbaiki satu perintah yang bikin dia bingung.",
+          "Belum kepikiran topikmu? <b>Posting video lirik dan rima yang sudah diuji tadi.</b>"
+        ]
+      }
+    ],
+    "showcaseMomentHtml": "Screenshot <b>skor sebelum dan sesudah penonton pertamamu</b> berdampingan, nama penontonnya jangan ikut tampil. Caption-nya sebut tebakan skornya, skor sebelum dan sesudahnya, dan satu teks layar yang kamu perbaiki sesudah dia menonton. <b>Berikutnya penontonmu dibuat yakin ingat kata yang tidak pernah tampil</b>, jadi penonton <b>kaget sama ingatannya</b> sendiri dan mau membuktikan lagi."
+  },
+  {
+    "id": "infographic",
+    "titleKey": "Business Breakdown Storyteller",
+    "name": "Business Breakdown Storyteller",
+    "category": "business-product",
+    "categoryLabel": "Business & Product",
+    "difficultyLevel": "BEGINNER_FRIENDLY",
+    "badge": "Ramah Pemula",
+    "iconName": "chart",
+    "descriptionHtml": "Bakso Rp10.000, untungnya dari mana? Bedah usaha yang kamu kenal jadi <b>video singkat bedah usaha</b>, modal sampai bersihnya dibuka satu-satu.",
+    "reasonHtml": "Hasilnya <b>video singkat bedah usaha</b> ditutup <b>satu gambar ringkasan angka</b>. Penonton penasaran dulu, bersihnya baru dibuka di akhir.",
+    "detailHtml": "Contohnya <b>warung bakso Rp10.000</b>. Omzet simulasinya Rp39.000.000 sebulan, tetapi bersihnya Rp6.000.000 sesudah bahan, karyawan, sewa, dan operasional dibayar.",
+    "firstWorkHtml": "<b>Video singkat bedah usaha dan gambar ringkasannya</b>, angka simulasinya dilabeli simulasi dan hitungannya sudah kamu cek. Belum kepikiran usaha lain? Video baksonya posting saja.",
+    "needsHtml": [
+      "<b>HP</b>",
+      "<a href='https://gemini.google.com' target='_blank' rel='noopener'><b>Gemini</b></a> gratis untuk naskah dan hitungan simulasinya",
+      "<a href='https://www.tiktok.com' target='_blank' rel='noopener'><b>TikTok</b></a> gratis untuk merekam, mengedit, dan posting videonya",
+      "<a href='https://www.canva.com' target='_blank' rel='noopener'><b>Canva</b></a> gratis untuk gambar ringkasan di akhir, belum punya akun? daftar dulu pakai akun Google",
+      "<b>Satu usaha familiar</b> yang harganya kamu tahu (belum kepikiran? pakai warung bakso Rp10.000)"
+    ],
+    "marketCostEstimate": 0,
+    "marketCostFormatted": "Rp0",
+    "marketCostDescriptionKey": "Bakso Rp10.000, untungnya dari mana? Bedah usaha yang kamu kenal jadi video singkat bedah usaha, modal sampai bersihnya dibuka satu-satu.",
+    "zeroCostAlternative": {
+      "tools": [
+        "HP",
+        "Gemini gratis untuk naskah dan hitungan simulasinya",
+        "TikTok gratis untuk merekam, mengedit, dan posting videonya",
+        "Canva gratis untuk gambar ringkasan di akhir, belum punya akun? daftar dulu pakai akun Google",
+        "Satu usaha familiar yang harganya kamu tahu (belum kepikiran? pakai warung bakso Rp10.000)"
+      ],
+      "guideSummaryKey": "Hasilnya video singkat bedah usaha ditutup satu gambar ringkasan angka. Penonton penasaran dulu, bersihnya baru dibuka di akhir.",
+      "freeResources": []
+    },
+    "quickSteps": [
+      {
+        "stepNumber": 1,
+        "titleKey": "Kenali contohnya",
+        "estimatedMinutes": 3,
+        "actionDescriptionKey": "Hasil peran ini video bedah bisnis 45 sampai 60 detik ditutup satu gambar ringkasan angka."
+      },
+      {
+        "stepNumber": 2,
+        "titleKey": "Buka Gemini, TikTok, dan Canva",
+        "estimatedMinutes": 3,
+        "actionDescriptionKey": "Buka Gemini gratis di browser HP, masuk pakai akun Google kamu."
+      },
+      {
+        "stepNumber": 3,
+        "titleKey": "Copy paste prompt ini",
+        "estimatedMinutes": 5,
+        "actionDescriptionKey": "Copy paste prompt di bawah ke Gemini, lalu kirim sekali saja."
+      },
+      {
+        "stepNumber": 4,
+        "titleKey": "Rekam videonya",
+        "estimatedMinutes": 6,
+        "actionDescriptionKey": "Rekam monologmu atau buat slide teks di TikTok. Tiga detik pertama langsung pertanyaannya, bakso Rp10.000, omzet Rp39.000.000, bersihnya berapa."
+      },
+      {
+        "stepNumber": 5,
+        "titleKey": "Buat gambar ringkasan dan cek angkanya",
+        "estimatedMinutes": 4,
+        "actionDescriptionKey": "Di Canva buat desain 1080 x 1920 px. Isi modal Rp35.000.000, omzet Rp39.000.000, total biaya Rp33.000.000, bersih Rp6.000.000, dan kalau sepi bersih Rp150.000."
+      },
+      {
+        "stepNumber": 6,
+        "titleKey": "Bedah usaha pilihanmu",
+        "estimatedMinutes": 9,
+        "actionDescriptionKey": "Pilih usaha familiar yang harganya kamu tahu, misalnya es teh, laundry kiloan, atau potong rambut. Ubah usaha, harga, jumlah terjual, dan asumsi di prompt, kirim lagi ke Gemini."
+      }
+    ],
+    "guideSteps": [
+      {
+        "title": "Kenali contohnya",
+        "minutes": 3,
+        "linesHtml": [
+          "Hasil peran ini <b>video bedah bisnis 45 sampai 60 detik</b> ditutup <b>satu gambar ringkasan angka</b>.",
+          "Contohnya <b>warung bakso Rp10.000</b> yang terjual 150 mangkok per hari. Omzet simulasinya <b>Rp39.000.000</b> sebulan, bersihnya baru dibuka di akhir video.",
+          "Angkanya <b>simulasi dengan asumsi tertulis</b>, bukan pembukuan warung nyata. Itu wajib kamu sebut di video dan gambarnya."
+        ]
+      },
+      {
+        "title": "Buka Gemini, TikTok, dan Canva",
+        "minutes": 3,
+        "linesHtml": [
+          "Buka <a href='https://gemini.google.com' target='_blank' rel='noopener'><b>Gemini</b></a> gratis di browser HP, masuk pakai <b>akun Google</b> kamu.",
+          "Buka <a href='https://www.tiktok.com' target='_blank' rel='noopener'><b>TikTok</b></a> untuk merekam dan mengedit videonya. Wajahmu tidak wajib tampil.",
+          "Buka <a href='https://www.canva.com' target='_blank' rel='noopener'><b>Canva</b></a> gratis untuk gambar ringkasan di akhir. Belum punya akun? Daftar dulu pakai akun Google."
+        ]
+      },
+      {
+        "title": "Copy paste prompt ini",
+        "minutes": 5,
+        "linesHtml": [
+          "<b>Copy paste</b> prompt di bawah ke Gemini, lalu kirim <b>sekali saja</b>.",
+          "Hasilnya naskah video per potongan waktu dan isi gambar ringkasannya. Angka ceknya omzet <b>Rp39.000.000</b>, total biaya <b>Rp33.000.000</b>, bersih <b>Rp6.000.000</b>.",
+          "Bersihnya dibuka di awal atau kata simulasi hilang? Balas <b>tahan bersihnya sampai akhir dan tulis simulasi di naskah serta gambarnya</b>."
+        ],
+        "prompt": "Buatkan bahan video bedah bisnis dalam bahasa Indonesia sederhana tentang warung bakso Rp10.000. Ini simulasi, bukan pembukuan warung nyata, dan kata simulasi wajib tampil di naskah dan gambar ringkasannya.\n\nPakai asumsi ini persis. Modal awal Rp35.000.000. Harga Rp10.000 per mangkok. Terjual 150 mangkok per hari. Buka 26 hari sebulan. Biaya bahan 55 persen dari omzet. Karyawan Rp6.000.000 sebulan. Sewa Rp2.000.000 sebulan. Gas, listrik, air, dan operasional lain Rp3.550.000 sebulan.\n\nHitung dan tunjukkan rumusnya. Omzet Rp39.000.000. Biaya bahan Rp21.450.000. Total biaya Rp33.000.000. Bersih Rp6.000.000. Sesudah itu hitung keadaan sepi 100 mangkok per hari dengan biaya bahan tetap 55 persen dan biaya lain tetap sama. Omzetnya Rp26.000.000 dan bersihnya Rp150.000.\n\nHasil pertama, naskah video 45 sampai 60 detik per potongan waktu. Tiga detik pertama pertanyaannya, bakso Rp10.000, 150 mangkok sehari, omzet Rp39.000.000, bersihnya berapa. Jangan buka bersihnya sebelum bagian akhir. Urutannya modal, omzet, biaya bahan, karyawan dan sewa dan operasional, bersih, keadaan sepi, lalu pelajaran omzet bukan bersih. Kalimatnya pendek dan wajar diucapkan manusia. Teks di layar hanya angka dan kata kuncinya.\n\nHasil kedua, isi satu gambar ringkasan tegak. Judulnya Bedah Simulasi Warung Bakso Rp10.000. Isinya modal Rp35.000.000, omzet Rp39.000.000, total biaya Rp33.000.000, bersih Rp6.000.000, dan kalau sepi bersih Rp150.000. Di bawahnya tulis simulasi dengan asumsi 150 mangkok per hari dan buka 26 hari.\n\nAturan yang tidak boleh dilanggar. Jangan menyebut ini keuntungan warung nyata. Jangan menjanjikan balik modal atau keuntungan. Jangan mengarang harga bahan, gaji, atau sewa di luar asumsi. Jangan menyebut nama usaha nyata.\n\nSebelum mengirim, cek sendiri empat hal ini dan tulis hasilnya. Omzet Rp39.000.000, total biaya Rp33.000.000, bersih Rp6.000.000, dan bersih keadaan sepi Rp150.000.",
+        "noteHtml": "<b>Boleh diubah:</b> usaha, harga jual, jumlah terjual, dan asumsinya. <b>Jangan diubah:</b> label simulasi, urutan modal omzet biaya bersih, bersih ditahan sampai akhir, dan larangan menjanjikan keuntungan."
+      },
+      {
+        "title": "Rekam videonya",
+        "minutes": 6,
+        "linesHtml": [
+          "Rekam monologmu atau buat slide teks di TikTok. Tiga detik pertama langsung pertanyaannya, <b>bakso Rp10.000, omzet Rp39.000.000, bersihnya berapa</b>.",
+          "Tambah <b>voiceover</b> membaca naskah dan <b>teks di layar</b> untuk tiap angka. Modal, omzet, biaya, lalu bersihnya di akhir.",
+          "Tonton sekali <b>tanpa suara</b>. Urutan angkanya tetap kebaca dari teksnya saja atau tidak.",
+          "Tonton sekali lagi <b>dengan suara</b>. Angka yang kamu ucapkan sama dengan teks di layar dan kata simulasi terdengar jelas. Jangan tekan <b>Post</b> dulu."
+        ]
+      },
+      {
+        "title": "Buat gambar ringkasan dan cek angkanya",
+        "minutes": 4,
+        "linesHtml": [
+          "Di Canva buat desain <b>1080 x 1920 px</b>. Isi modal <b>Rp35.000.000</b>, omzet <b>Rp39.000.000</b>, total biaya <b>Rp33.000.000</b>, bersih <b>Rp6.000.000</b>, dan kalau sepi bersih <b>Rp150.000</b>.",
+          "Tulis <b>simulasi</b> dan asumsinya di gambar, 150 mangkok per hari dan buka 26 hari. Elemen bertanda mahkota jangan dipakai, itu berbayar.",
+          "Jumlahkan sendiri biayanya pakai kalkulator. <b>Rp21.450.000 + Rp6.000.000 + Rp2.000.000 + Rp3.550.000</b> harus sama dengan Rp33.000.000.",
+          "Tunjukkan video dan gambarnya ke <b>satu orang</b>. Dia bisa menjelaskan kenapa omzet Rp39.000.000 bukan bersihnya atau tidak."
+        ]
+      },
+      {
+        "title": "Bedah usaha pilihanmu",
+        "minutes": 9,
+        "linesHtml": [
+          "Pilih <b>usaha familiar</b> yang harganya kamu tahu, misalnya es teh, laundry kiloan, atau potong rambut. Ubah usaha, harga, jumlah terjual, dan asumsi di prompt, kirim lagi ke Gemini.",
+          "Rekam videonya dengan urutan yang sama dan buat gambar ringkasannya. <b>Cek total biaya dan bersihnya</b> pakai kalkulator sebelum posting.",
+          "Tulis <b>simulasi</b> bila angkanya bukan pembukuan nyata. Jangan menyebut nama usaha nyata seolah-olah kamu tahu keuntungannya.",
+          "Belum kepikiran usaha lain? <b>Posting video bakso yang sudah dicek tadi.</b>"
+        ]
+      }
+    ],
+    "showcaseMomentHtml": "Screenshot <b>frame pertama videomu dan gambar ringkasan angkanya</b>. Caption-nya sebut paradoks usahanya, asumsi yang paling menentukan bersihnya, dan apa yang terjadi kalau penjualannya sepi. <b>Berikutnya kamu belajar menghitung titik impas usahamu</b>, jadi kamu tahu berapa paling sedikit harus terjual supaya usaha <b>tidak rugi</b>."
   }
 ]
