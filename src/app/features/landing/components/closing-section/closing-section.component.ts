@@ -8,11 +8,11 @@ import { scrollToInterestList } from '../hero-section/hero-section.component';
   standalone: true,
   imports: [TranslatePipe, SectionRevealDirective],
   template: `
-    <section class="px-4 py-24 min-[641px]:px-[clamp(20px,4vw,56px)] text-center flex flex-col items-center">
-      <h2 appSectionReveal class="text-[22px] min-[641px]:text-[clamp(26px,2.6vw,34px)] font-extrabold tracking-[-0.01em] text-slate-900 leading-[1.18] mb-2.5">
+    <section class="px-0 py-24 min-[641px]:px-[clamp(20px,4vw,56px)] text-center flex flex-col items-center">
+      <h2 appSectionReveal class="w-full whitespace-nowrap text-[min(22px,5.87vw)] min-[641px]:text-[clamp(26px,2.6vw,34px)] font-extrabold tracking-[-0.01em] text-slate-900 leading-[1.18] mb-2.5">
         {{ 'LandingClosingTitleHeader' | translate }}
       </h2>
-      <p appSectionReveal [revealDelay]="80" class="text-base text-slate-600 leading-[1.55] mb-7">
+      <p appSectionReveal [revealDelay]="80" class="px-4 text-base text-slate-600 leading-[1.55] mb-7">
         {{ 'LandingClosingSubtitleDescription' | translate }}
       </p>
       <button
@@ -23,7 +23,7 @@ import { scrollToInterestList } from '../hero-section/hero-section.component';
         {{ 'LandingHeroStartButtonLabel' | translate }}
       </button>
       <p appSectionReveal [revealDelay]="240" class="mt-3 text-[15px] text-slate-600">
-        {{ 'LandingClosingNotePrefixLabel' | translate }} <b class="text-slate-900">{{ 'LandingClosingNoteBoldLabel' | translate }}</b>
+        {{ 'LandingClosingNotePrefixLabel' | translate }} <b>{{ 'LandingClosingNoteBoldLabel' | translate }}</b>
       </p>
     </section>
   `,

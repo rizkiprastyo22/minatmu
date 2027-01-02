@@ -31,4 +31,11 @@ describe('ClosingSectionComponent', () => {
     expect(button.className).toContain('rounded-[10px]');
     expect(element.querySelector('section')?.className).toContain('py-24');
   });
+
+  it('should keep closing title one line edge to edge on mobile like prototype, gratis bold slate', () => {
+    const element = fixture.nativeElement as HTMLElement;
+    expect(element.querySelector('section')?.className).toContain('px-0');
+    expect(element.querySelector('h2')?.className).toContain('whitespace-nowrap');
+    expect(element.querySelector('b')?.className).not.toContain('text-slate-900');
+  });
 });

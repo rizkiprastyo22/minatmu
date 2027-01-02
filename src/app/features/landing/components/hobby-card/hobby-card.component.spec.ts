@@ -76,6 +76,16 @@ describe('HobbyCardComponent', () => {
     }
   });
 
+  it('should match prototype card title: 17px weight 700 line-height 1.2 black', () => {
+    const title = [...(fixture.nativeElement as HTMLElement).querySelectorAll('span')].find(
+      (el) => el.textContent === 'Micro-SaaS Developer' && el.className.includes('text-[17px]')
+    ) as HTMLElement;
+    expect(title.className).toContain('font-bold');
+    expect(title.className).not.toContain('font-extrabold');
+    expect(title.className).toContain('leading-[1.2]');
+    expect(title.className).toContain('text-black');
+  });
+
   it('should emit openGuide when the whole card is clicked', () => {
     let emittedHobby: HobbyTrack | undefined;
     component.openGuide.subscribe((hobby) => {

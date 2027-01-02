@@ -32,7 +32,7 @@ export const LANDING_HEADER_HEIGHT_PX = 65;
         </div>
 
         <p appSectionReveal [revealDelay]="240" class="mt-3 text-[15px] text-slate-600">
-          {{ 'LandingHeroTaglinePrefixLabel' | translate }} <b class="text-slate-900">{{ 'LandingHeroTaglineBoldLabel' | translate }}</b>
+          {{ 'LandingHeroTaglinePrefixLabel' | translate }} <b>{{ 'LandingHeroTaglineBoldLabel' | translate }}</b>
         </p>
       </section>
   `,

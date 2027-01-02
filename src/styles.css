@@ -71,6 +71,12 @@
   border-radius: 999px;
 }
 
+/* Bold teks kaya di dalam modal panduan hitam seperti prototipe,
+   termasuk Boleh diubah/Jangan diubah dan momen pamer. */
+.modal-scroll .rich-text b {
+  color: #0f172a;
+}
+
 /* Teks kaya dari data panduan (innerHTML): tautan layanan tetap terlihat. */
 .rich-text a {
   color: #4f46e5;

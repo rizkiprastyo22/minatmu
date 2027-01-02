@@ -33,7 +33,7 @@ const INTEREST_ICONS: Readonly<Record<string, string>> = {
           class="shrink-0 w-10 h-10 rounded-xl bg-indigo-50 text-indigo-600 flex items-center justify-center [&>svg]:w-[22px] [&>svg]:h-[22px]"
           [innerHTML]="iconSvg()"
         ></span>
-        <span class="text-[17px] font-extrabold text-slate-900">{{ displayName() }}</span>
+        <span class="text-[17px] font-bold leading-[1.2] text-black">{{ displayName() }}</span>
       </span>
       @if (hobby().descriptionHtml; as descriptionHtml) {
         <span class="rich-text block text-sm leading-[1.5] text-slate-600 mt-2.5" [innerHTML]="descriptionHtml"></span>

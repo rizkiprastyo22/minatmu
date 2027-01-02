@@ -281,6 +281,20 @@ describe('HobbyGuideModalComponent', () => {
     expect(closed).toBe(true);
   });
 
+  it('should match prototype parity fixes: inset dividers, pale track, full-width copy, momen space, next step slate-500', () => {
+    openGuide();
+    const element = fixture.nativeElement as HTMLElement;
+    const html = element.innerHTML;
+    expect(html).toContain('border-b border-slate-200 pb-3 mb-3 shrink-0 mr-5');
+    expect(html).toContain('bg-slate-100');
+    expect(html).not.toContain('rounded-full bg-slate-200');
+    expect(html).not.toContain('text-slate-400');
+    const copy = buttonByText('HobbyGuideModalCopyPromptButtonLabel');
+    expect(copy.className).toContain('w-full');
+    expect(copy.className).not.toContain('self-start');
+    expect(element.textContent).toContain('HobbyGuideModalShowcaseMomentLabel ');
+  });
+
   it('should NOT close when clicking inside the dialog panel', () => {
     let closed = false;
     component.closeModal.subscribe(() => {

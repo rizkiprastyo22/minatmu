@@ -35,7 +35,7 @@ import { HOBBY_DIFFICULTY_LABEL_KEY_MAP } from '@core/constant/hobby-catalog.con
         (click)="$event.stopPropagation()"
         class="flex max-h-[min(calc(100svh-32px),760px)] w-full max-w-[620px] flex-col rounded-[20px] bg-white py-5 pl-5 sm:py-6 sm:pl-6 shadow-xl modal-content-animate"
       >
-        <div class="flex items-start justify-between gap-4 border-b border-slate-200 pb-3 mb-3 shrink-0 pr-5 sm:pr-6">
+        <div class="flex items-start justify-between gap-4 border-b border-slate-200 pb-3 mb-3 shrink-0 mr-5 sm:mr-6">
           <div class="min-w-0 flex-1">
             <h2 id="hobby-guide-modal-title" class="text-[clamp(19px,2.2vw,24px)] font-bold leading-[1.25] text-slate-900">
               {{ displayName() }}
@@ -60,7 +60,7 @@ import { HOBBY_DIFFICULTY_LABEL_KEY_MAP } from '@core/constant/hobby-catalog.con
             type="button"
             [attr.aria-label]="'HobbyGuideModalCloseButtonAriaLabel' | translate"
             (click)="onCloseRequested()"
-            class="shrink-0 flex items-center justify-center w-11 h-11 rounded-xl border border-slate-200 text-lg text-slate-700 transition-colors duration-200 ease-out hover:bg-slate-100 focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-indigo-500 cursor-pointer"
+            class="shrink-0 flex items-center justify-center w-11 h-11 rounded-xl border border-slate-200 text-lg text-black transition-colors duration-200 ease-out hover:bg-slate-100 focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-indigo-500 cursor-pointer"
           >
             ✕
           </button>
@@ -73,10 +73,10 @@ import { HOBBY_DIFFICULTY_LABEL_KEY_MAP } from '@core/constant/hobby-catalog.con
                 <b class="text-slate-900">
                   {{ 'HobbyGuideModalProgressLabel' | translate: { done: doneCount(), total: steps().length } }}
                 </b>
-                <span class="text-slate-600">±30 {{ 'HobbyCardStepMinutesSuffixLabel' | translate }}</span>
+                <span class="text-slate-900">±30 {{ 'HobbyCardStepMinutesSuffixLabel' | translate }}</span>
               </div>
               <div
-                class="mt-2 h-[9px] overflow-hidden rounded-full bg-slate-200"
+                class="mt-2 h-[9px] overflow-hidden rounded-full bg-slate-100"
                 role="progressbar"
                 aria-valuemin="0"
                 [attr.aria-valuemax]="steps().length"
@@ -169,14 +169,14 @@ import { HOBBY_DIFFICULTY_LABEL_KEY_MAP } from '@core/constant/hobby-catalog.con
                         [class.border-slate-200]="i >= doneCount()"
                         [class.bg-slate-100]="i >= doneCount()"
                         [class.text-slate-500]="i >= doneCount() && reading() === i"
-                        [class.text-slate-400]="i >= doneCount() && reading() !== i"
+                        [class.text-slate-500]="i >= doneCount() && reading() !== i"
                       >
                         <svg viewBox="0 0 24 24" width="13" height="13" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="9"/><path d="M12 7v5l3 2"/></svg>
                         ±{{ step.minutes }} mnt
                       </span>
                     <span class="flex flex-col gap-[3px]">
                       @for (line of step.linesHtml; track $index) {
-                        <span class="rich-text text-[15px] leading-[1.55]" [class.text-slate-400]="i >= doneCount() && reading() !== i" [class.text-slate-600]="i < doneCount() || reading() === i">• <span [innerHTML]="line"></span></span>
+                        <span class="rich-text text-[15px] leading-[1.55]" [class.text-slate-500]="i >= doneCount() && reading() !== i" [class.text-slate-600]="i < doneCount() || reading() === i">• <span [innerHTML]="line"></span></span>
                       }
                     </span>
                     @if (step.prompt; as prompt) {
@@ -184,7 +184,7 @@ import { HOBBY_DIFFICULTY_LABEL_KEY_MAP } from '@core/constant/hobby-catalog.con
                       <button
                         type="button"
                         (click)="copyPrompt(i, prompt); $event.stopPropagation()"
-                        class="mt-2 inline-flex min-h-[44px] items-center justify-center self-start rounded-[9px] bg-white text-slate-900 border border-slate-200 px-[14px] py-[9px] text-[13.5px] font-bold cursor-pointer transition-[transform,box-shadow,background-color,border-color] duration-150 ease-out hover:-translate-y-px hover:shadow-[0_6px_16px_-8px_rgba(15,23,42,0.35)] active:scale-[0.98] motion-reduce:transition-none motion-reduce:transform-none focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-indigo-500"
+                        class="mt-2 inline-flex w-full min-h-[44px] items-center justify-center rounded-[9px] bg-white text-slate-900 border border-slate-200 px-[14px] py-[9px] text-[13.5px] font-bold cursor-pointer transition-[transform,box-shadow,background-color,border-color] duration-150 ease-out hover:-translate-y-px hover:shadow-[0_6px_16px_-8px_rgba(15,23,42,0.35)] active:scale-[0.98] motion-reduce:transition-none motion-reduce:transform-none focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-indigo-500"
                       >
                         {{ (copiedStep() === i ? 'HobbyGuideModalPromptCopiedButtonLabel' : 'HobbyGuideModalCopyPromptButtonLabel') | translate }}
                       </button>
@@ -242,8 +242,7 @@ import { HOBBY_DIFFICULTY_LABEL_KEY_MAP } from '@core/constant/hobby-catalog.con
               @if (hobby().showcaseMomentHtml; as showcaseMomentHtml) {
                 <div class="mt-3 border border-slate-200 rounded-[10px] px-3 py-2.5 bg-white">
                   <p class="text-[13.5px] text-slate-600 leading-[1.45]">
-                    <b>{{ 'HobbyGuideModalShowcaseMomentLabel' | translate }}</b>
-                    <span class="rich-text" [innerHTML]="showcaseMomentHtml"></span>
+                    <b class="text-slate-900">{{ 'HobbyGuideModalShowcaseMomentLabel' | translate }}</b>{{ ' ' }}<span class="rich-text" [innerHTML]="showcaseMomentHtml"></span>
                   </p>
                 </div>
               }
@@ -252,7 +251,7 @@ import { HOBBY_DIFFICULTY_LABEL_KEY_MAP } from '@core/constant/hobby-catalog.con
         </div>
 
         @if (!guideOpen()) {
-          <div class="mt-2.5 shrink-0 border-t border-slate-200 pt-3 pr-5 sm:pr-6">
+          <div class="mt-2.5 shrink-0 border-t border-slate-200 pt-3 mr-5 sm:mr-6">
             <button
               type="button"
               (click)="openGuide()"
