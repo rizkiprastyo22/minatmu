@@ -22,7 +22,7 @@ import { HOBBY_DIFFICULTY_LABEL_KEY_MAP } from '@core/constant/hobby-catalog.con
   },
   template: `
     <div
-      class="fixed inset-0 z-[60] flex items-center justify-center bg-slate-950/55 px-3 pt-[89px] pb-[18px] modal-backdrop-animate"
+      class="fixed inset-0 z-[60] flex items-center justify-center bg-slate-950/55 px-3 py-4 modal-backdrop-animate"
       (click)="onCloseRequested()"
     >
       <div
@@ -30,9 +30,9 @@ import { HOBBY_DIFFICULTY_LABEL_KEY_MAP } from '@core/constant/hobby-catalog.con
         aria-modal="true"
         aria-labelledby="hobby-guide-modal-title"
         (click)="$event.stopPropagation()"
-        class="flex max-h-[min(calc(100svh-113px),760px)] w-full max-w-[620px] flex-col rounded-[20px] bg-white p-5 sm:p-6 shadow-xl modal-content-animate"
+        class="flex max-h-[min(calc(100svh-32px),760px)] w-full max-w-[620px] flex-col rounded-[20px] bg-white py-5 pl-5 sm:py-6 sm:pl-6 shadow-xl modal-content-animate"
       >
-        <div class="flex items-start justify-between gap-4 border-b border-slate-200 pb-3 mb-3 shrink-0">
+        <div class="flex items-start justify-between gap-4 border-b border-slate-200 pb-3 mb-3 shrink-0 pr-5 sm:pr-6">
           <div class="min-w-0 flex-1">
             <h2 id="hobby-guide-modal-title" class="text-[clamp(19px,2.2vw,24px)] font-bold leading-[1.25] text-slate-900">
               {{ displayName() }}
@@ -51,7 +51,7 @@ import { HOBBY_DIFFICULTY_LABEL_KEY_MAP } from '@core/constant/hobby-catalog.con
           </button>
         </div>
 
-        <div class="min-h-0 flex-1 overflow-y-auto overscroll-contain pb-1">
+        <div class="modal-scroll min-h-0 flex-1 overflow-y-auto overscroll-contain pb-1 pr-5 sm:pr-6">
           @if (guideOpen()) {
             <div class="border border-slate-200 rounded-[14px] px-3.5 py-3 bg-slate-100 mb-3" aria-live="polite">
               <div class="flex items-center justify-between gap-3">
@@ -188,7 +188,7 @@ import { HOBBY_DIFFICULTY_LABEL_KEY_MAP } from '@core/constant/hobby-catalog.con
         </div>
 
         @if (!guideOpen()) {
-          <div class="mt-5 shrink-0">
+          <div class="mt-5 shrink-0 pr-5 sm:pr-6">
             <button
               type="button"
               (click)="guideOpen.set(true)"

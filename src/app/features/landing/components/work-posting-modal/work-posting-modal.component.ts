@@ -24,7 +24,7 @@ type PostingModalStep = 'form' | 'payment' | 'success';
         aria-modal="true"
         [attr.aria-labelledby]="'work-posting-modal-title'"
         (click)="$event.stopPropagation()"
-        class="flex max-h-[90vh] w-full max-w-lg flex-col gap-5 overflow-y-auto rounded-2xl bg-white p-6 shadow-xl modal-content-animate"
+        class="flex max-h-[calc(100svh-32px)] w-full max-w-lg modal-scroll flex-col gap-5 overflow-y-auto rounded-2xl bg-white p-6 shadow-xl modal-content-animate"
       >
         <div class="flex items-start justify-between gap-4">
           <div class="flex flex-col gap-1">

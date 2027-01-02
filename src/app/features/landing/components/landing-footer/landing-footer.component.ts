@@ -59,17 +59,17 @@ const LEGAL_DOCUMENTS: Readonly<Record<LegalDocumentKey, LegalDocument>> = {
 
     @if (legalDocument(); as doc) {
       <div
-        class="fixed inset-0 z-[60] flex items-center justify-center bg-slate-950/55 px-3 pt-[89px] pb-[18px] modal-backdrop-animate"
+        class="fixed inset-0 z-[60] flex items-center justify-center bg-slate-950/55 px-3 py-4 modal-backdrop-animate"
         role="dialog"
         aria-modal="true"
         [attr.aria-label]="doc.titleKey | translate"
         (click)="closeLegal()"
       >
         <div
-          class="flex max-h-[min(calc(100svh-113px),760px)] w-full max-w-[560px] flex-col rounded-[20px] bg-white p-5 sm:p-6 shadow-xl modal-content-animate"
+          class="flex max-h-[min(calc(100svh-32px),760px)] w-full max-w-[560px] flex-col rounded-[20px] bg-white py-5 pl-5 sm:py-6 sm:pl-6 shadow-xl modal-content-animate"
           (click)="$event.stopPropagation()"
         >
-          <div class="flex items-center justify-between gap-4 border-b border-slate-200 pb-3 mb-3 shrink-0">
+          <div class="flex items-center justify-between gap-4 border-b border-slate-200 pb-3 mb-3 shrink-0 pr-5 sm:pr-6">
             <h2 class="text-[clamp(19px,2.2vw,24px)] font-bold leading-[1.25] text-slate-900">
               {{ doc.titleKey | translate }}
             </h2>
@@ -82,7 +82,7 @@ const LEGAL_DOCUMENTS: Readonly<Record<LegalDocumentKey, LegalDocument>> = {
               ✕
             </button>
           </div>
-          <ul class="list-disc pl-5 overflow-y-auto overscroll-contain">
+          <ul class="modal-scroll list-disc pl-5 pr-5 sm:pr-6 overflow-y-auto overscroll-contain">
             @for (itemKey of doc.itemKeys; track itemKey) {
               <li class="mb-2.5 text-slate-600 leading-relaxed">{{ itemKey | translate }}</li>
             }
