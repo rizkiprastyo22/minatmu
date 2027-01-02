@@ -51,8 +51,8 @@ import { HOBBY_DIFFICULTY_LABEL_KEY_MAP } from '@core/constant/hobby-catalog.con
           </button>
         </div>
 
-        <div class="modal-scroll min-h-0 flex-1 overflow-y-auto overscroll-contain pb-1 pr-5 sm:pr-6">
-          @if (guideOpen()) {
+        @if (guideOpen()) {
+          <div class="shrink-0 pr-5 sm:pr-6">
             <div class="border border-slate-200 rounded-[14px] px-3.5 py-3 bg-slate-100 mb-3" aria-live="polite">
               <div class="flex items-center justify-between gap-3">
                 <b class="text-slate-900">
@@ -60,9 +60,21 @@ import { HOBBY_DIFFICULTY_LABEL_KEY_MAP } from '@core/constant/hobby-catalog.con
                 </b>
                 <span class="text-slate-600">±30 {{ 'HobbyCardStepMinutesSuffixLabel' | translate }}</span>
               </div>
+              <div
+                class="mt-2 h-[9px] overflow-hidden rounded-full bg-slate-200"
+                role="progressbar"
+                aria-valuemin="0"
+                [attr.aria-valuemax]="steps().length"
+                [attr.aria-valuenow]="doneCount()"
+              >
+                <div class="h-full rounded-full bg-indigo-600 transition-[width] duration-300 ease-out" [style.width.%]="progressPercent()"></div>
+              </div>
               <p class="mt-1.5 text-sm text-slate-500">{{ 'HobbyGuideModalProgressSavedLabel' | translate }}</p>
             </div>
-          }
+          </div>
+        }
+
+        <div class="modal-scroll min-h-0 flex-1 overflow-y-auto overscroll-contain pb-1 pr-5 sm:pr-6">
 
           @if (hobby().reasonHtml; as reasonHtml) {
             <p class="rich-text text-[15px] text-slate-600 leading-relaxed" [innerHTML]="reasonHtml"></p>
@@ -224,6 +236,10 @@ export class HobbyGuideModalComponent implements OnInit, OnDestroy {
       linesHtml: [step.actionDescriptionKey]
     }));
   });
+
+  protected readonly progressPercent = computed(() =>
+    this.steps().length ? Math.round((this.doneCount() / this.steps().length) * 100) : 0
+  );
 
   protected readonly needsHtml = computed<readonly string[]>(() => {
     const hobby = this.hobby();

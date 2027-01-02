@@ -115,6 +115,17 @@ describe('HobbyGuideModalComponent', () => {
     expect(pamerBox?.querySelectorAll('b').length).toBeGreaterThanOrEqual(3);
   });
 
+  it('should keep the progress box outside the scroll area with a progress bar, like the prototype', () => {
+    openGuide();
+    const element = fixture.nativeElement as HTMLElement;
+    const scrollArea = element.querySelector('.modal-scroll');
+    const progressBar = element.querySelector('[role="progressbar"]');
+    expect(progressBar).toBeTruthy();
+    expect(scrollArea?.contains(progressBar)).toBe(false);
+    expect(progressBar?.getAttribute('aria-valuemax')).toBe('6');
+    expect(progressBar?.getAttribute('aria-valuenow')).toBe('0');
+  });
+
   it('should NOT render a posting button or phrase pointing to it', () => {
     openGuide();
     const element = fixture.nativeElement as HTMLElement;
