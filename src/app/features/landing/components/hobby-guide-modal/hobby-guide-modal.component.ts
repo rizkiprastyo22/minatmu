@@ -51,7 +51,7 @@ import { HOBBY_DIFFICULTY_LABEL_KEY_MAP } from '@core/constant/hobby-catalog.con
           </button>
         </div>
 
-        <div class="overflow-y-auto overscroll-contain">
+        <div class="min-h-0 flex-1 overflow-y-auto overscroll-contain pb-1">
           @if (guideOpen()) {
             <div class="border border-slate-200 rounded-[14px] px-3.5 py-3 bg-slate-100 mb-3" aria-live="polite">
               <div class="flex items-center justify-between gap-3">

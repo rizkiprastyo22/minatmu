@@ -52,10 +52,14 @@ import { HobbyCatalogFacade } from './hobby-catalog.facade';
         </button>
       </div>
 
-      @if (facade.selectedGuideHobby(); as activeHobby) {
-        <app-hobby-guide-modal [hobby]="activeHobby" (closeModal)="facade.closeGuideModal()" />
-      }
     </section>
+
+    <!-- Modal wajib di luar section: section memakai transform reveal,
+         ancestor ber-transform menjadi containing block bagi elemen fixed
+         sehingga modal terkurung di section, bukan di viewport. -->
+    @if (facade.selectedGuideHobby(); as activeHobby) {
+      <app-hobby-guide-modal [hobby]="activeHobby" (closeModal)="facade.closeGuideModal()" />
+    }
   `,
   changeDetection: ChangeDetectionStrategy.OnPush
 })

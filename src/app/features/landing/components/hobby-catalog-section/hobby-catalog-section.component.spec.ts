@@ -94,7 +94,11 @@ describe('HobbyCatalogSectionComponent', () => {
     firstCardButton.click();
     fixture.detectChanges();
 
-    expect(fixture.nativeElement.querySelector('app-hobby-guide-modal')).toBeTruthy();
+    const modal = fixture.nativeElement.querySelector('app-hobby-guide-modal') as HTMLElement;
+    expect(modal).toBeTruthy();
+    // Modal fixed tidak boleh di dalam section ber-transform reveal,
+    // kalau tidak ia terkurung di section dan terpotong di layar HP.
+    expect(modal.closest('#daftar-minat')).toBeNull();
 
     component['facade'].closeGuideModal();
     fixture.detectChanges();

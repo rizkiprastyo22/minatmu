@@ -61,7 +61,8 @@ export class SectionRevealDirective implements OnInit, OnDestroy {
     if (typeof IntersectionObserver === 'undefined') {
       const el = this.elementRef.nativeElement;
       el.style.opacity = '1';
-      el.style.transform = 'translate3d(0, 0, 0)';
+      el.style.transform = 'none';
+      el.style.transition = '';
       el.style.willChange = 'auto';
       return;
     }
@@ -81,6 +82,11 @@ export class SectionRevealDirective implements OnInit, OnDestroy {
             el.style.transform = 'translate3d(0, 0, 0)';
 
             this.transitionEndListener = (): void => {
+              // Transform sisa menjadikan elemen containing block bagi
+              // keturunan fixed (modal), jadi wajib dibersihkan total.
+              el.style.transform = 'none';
+              el.style.transition = '';
+              el.style.transitionDelay = '';
               el.style.willChange = 'auto';
               if (this.transitionEndListener) {
                 el.removeEventListener('transitionend', this.transitionEndListener);

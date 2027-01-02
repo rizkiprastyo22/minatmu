@@ -76,6 +76,23 @@ describe('SectionRevealDirective', () => {
     expect(unobserveSpy).toHaveBeenCalledWith(element);
   });
 
+  it('should clear transform after the reveal transition so fixed descendants stay in the viewport', () => {
+    observerCallback(
+      [
+        {
+          isIntersecting: true,
+          target: element
+        } as unknown as IntersectionObserverEntry
+      ],
+      {} as IntersectionObserver
+    );
+    element.dispatchEvent(new Event('transitionend'));
+
+    expect(element.style.opacity).toBe('1');
+    expect(element.style.transform).toBe('none');
+    expect(element.style.willChange).toBe('auto');
+  });
+
   it('should clean up observer on destroy', () => {
     fixture.destroy();
     expect(disconnectSpy).toHaveBeenCalled();
