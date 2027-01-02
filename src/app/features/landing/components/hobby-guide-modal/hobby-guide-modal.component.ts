@@ -133,9 +133,10 @@ import { HOBBY_DIFFICULTY_LABEL_KEY_MAP } from '@core/constant/hobby-catalog.con
                         <span class="absolute bottom-[-12px] top-0 w-0.5 bg-slate-200" aria-hidden="true"></span>
                       }
                       <span
-                        class="z-[1] flex h-11 w-11 shrink-0 items-center justify-center rounded-full border-2 bg-white text-sm font-extrabold"
+                        class="z-[1] flex h-11 w-11 shrink-0 items-center justify-center rounded-full border-2 text-sm font-extrabold"
                         [class.border-indigo-600]="i < doneCount() || reading() === i"
                         [class.bg-indigo-600]="i < doneCount()"
+                        [class.bg-white]="i >= doneCount()"
                         [class.text-white]="i < doneCount()"
                         [class.text-indigo-800]="i >= doneCount() && reading() === i"
                         [class.border-slate-400]="i >= doneCount() && reading() !== i"

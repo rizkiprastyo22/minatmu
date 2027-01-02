@@ -143,6 +143,22 @@ describe('HobbyGuideModalComponent', () => {
     expect(foot).toBeTruthy();
   });
 
+  it('should fill the done step circle indigo with a visible check, never white on white', () => {
+    openGuide();
+    const markButtons = Array.from(
+      (fixture.nativeElement as HTMLElement).querySelectorAll<HTMLButtonElement>('button')
+    ).filter((button) => button.textContent?.includes('HobbyGuideModalStepMarkDoneButtonLabel'));
+    markButtons[0].click();
+    fixture.detectChanges();
+    const circle = (fixture.nativeElement as HTMLElement).querySelector('ol > li .h-11.w-11') as HTMLElement;
+    expect(circle.textContent?.trim()).toBe('✓');
+    // bg-white dasar + bg-indigo-600 kondisional: bg-white menang di urutan
+    // CSS Tailwind, centang putih jadi tak terlihat. Keduanya tak boleh bareng.
+    expect(circle.className).toContain('bg-indigo-600');
+    expect(circle.className).not.toContain('bg-white');
+    expect(circle.className).toContain('text-white');
+  });
+
   it('should NOT render a posting button or phrase pointing to it', () => {
     openGuide();
     const element = fixture.nativeElement as HTMLElement;
