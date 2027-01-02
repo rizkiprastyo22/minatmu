@@ -126,6 +126,23 @@ describe('HobbyGuideModalComponent', () => {
     expect(progressBar?.getAttribute('aria-valuenow')).toBe('0');
   });
 
+  it('should match the prototype step card: badge icon, section icons, 44px rail number, duration chip, Sedang dibaca, right-aligned foot', () => {
+    openGuide();
+    const element = fixture.nativeElement as HTMLElement;
+    // badge berikon + 3 judul section berikon
+    expect(element.querySelectorAll('h3 svg').length).toBe(3);
+    expect(element.textContent).toContain('Sedang dibaca');
+    expect(element.textContent).toContain('±3 mnt');
+    expect(element.textContent).toContain('Butuh contoh?');
+    const firstStep = element.querySelector('ol > li') as HTMLElement;
+    expect(firstStep.className).toContain('border-2');
+    expect(firstStep.querySelector('.h-11.w-11')).toBeTruthy();
+    const foot = Array.from(firstStep.querySelectorAll('span')).find((span) =>
+      span.className.includes('justify-end')
+    );
+    expect(foot).toBeTruthy();
+  });
+
   it('should NOT render a posting button or phrase pointing to it', () => {
     openGuide();
     const element = fixture.nativeElement as HTMLElement;
@@ -145,7 +162,7 @@ describe('HobbyGuideModalComponent', () => {
     fixture.detectChanges();
     expect(localStorage.getItem('minatmu-progress-micro_saas')).toBe('3');
     let doneLabels = Array.from((fixture.nativeElement as HTMLElement).querySelectorAll<HTMLSpanElement>('span')).filter((span) =>
-      span.textContent?.includes('HobbyGuideModalStepDoneLabel')
+      span.textContent?.trim() === '✓ HobbyGuideModalStepDoneLabel'
     );
     expect(doneLabels.length).toBe(3);
 
@@ -156,7 +173,7 @@ describe('HobbyGuideModalComponent', () => {
     fixture.detectChanges();
     expect(localStorage.getItem('minatmu-progress-micro_saas')).toBe('1');
     doneLabels = Array.from((fixture.nativeElement as HTMLElement).querySelectorAll<HTMLSpanElement>('span')).filter((span) =>
-      span.textContent?.includes('HobbyGuideModalStepDoneLabel')
+      span.textContent?.trim() === '✓ HobbyGuideModalStepDoneLabel'
     );
     expect(doneLabels.length).toBe(1);
   });
