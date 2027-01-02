@@ -10,7 +10,7 @@ import { TranslatePipe } from '@ngx-translate/core';
   },
   template: `
     <header class="w-full bg-white border-b border-slate-200">
-      <div class="w-full px-5 sm:px-10 lg:px-14 h-[65px] flex items-center">
+      <div class="w-full px-4 min-[641px]:px-[clamp(20px,4vw,56px)] h-[65px] flex items-center">
         <button
           type="button"
           (click)="scrollTop()"
@@ -27,7 +27,7 @@ import { TranslatePipe } from '@ngx-translate/core';
             <path d="M 293 151 A 105 105 0 0 1 151 293" fill="none" stroke="#0F766E" stroke-width="50" stroke-linecap="round" />
             <circle cx="274" cy="126" r="27" fill="#FBBF24" />
           </svg>
-          <span class="text-lg font-extrabold tracking-tight">
+          <span class="text-lg font-extrabold tracking-[-0.01em]">
             <span class="text-indigo-600">{{ 'LandingBrandPrefix' | translate }}</span><span class="text-teal-700">{{ 'LandingBrandSuffix' | translate }}</span>
           </span>
         </button>

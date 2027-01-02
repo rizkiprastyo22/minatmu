@@ -8,21 +8,21 @@ import { scrollToInterestList } from '../hero-section/hero-section.component';
   standalone: true,
   imports: [TranslatePipe, SectionRevealDirective],
   template: `
-    <section appSectionReveal [sectionMode]="'showcase'" class="px-4 sm:px-10 lg:px-14 py-24 sm:py-[120px] text-center">
-      <h2 class="text-[22px] sm:text-[clamp(26px,2.6vw,34px)] font-extrabold tracking-tight text-slate-900 leading-[1.18]">
+    <section class="px-4 py-24 min-[641px]:px-[clamp(20px,4vw,56px)] text-center flex flex-col items-center">
+      <h2 appSectionReveal class="text-[22px] min-[641px]:text-[clamp(26px,2.6vw,34px)] font-extrabold tracking-[-0.01em] text-slate-900 leading-[1.18] mb-2.5">
         {{ 'LandingClosingTitleHeader' | translate }}
       </h2>
-      <p class="text-sm sm:text-base text-slate-600 leading-relaxed max-w-[720px] mx-auto mt-2.5 mb-7">
+      <p appSectionReveal [revealDelay]="80" class="text-base text-slate-600 leading-[1.55] mb-7">
         {{ 'LandingClosingSubtitleDescription' | translate }}
       </p>
       <button
         type="button"
         (click)="onCtaClick()"
-        class="inline-flex w-full sm:w-auto items-center justify-center rounded-[14px] bg-indigo-600 px-7 min-h-[52px] text-base font-bold text-white transition-colors duration-200 ease-out hover:bg-indigo-700 active:scale-[0.98] motion-reduce:transition-none motion-reduce:transform-none focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-indigo-500 focus-visible:ring-offset-2 cursor-pointer"
+        appSectionReveal [revealDelay]="160" class="inline-flex items-center justify-center rounded-[10px] bg-indigo-600 px-7 py-3.5 min-h-[52px] text-base font-bold text-white transition-[transform,box-shadow,background-color] duration-150 ease-out hover:bg-indigo-700 hover:-translate-y-px hover:shadow-[0_6px_16px_-8px_rgba(15,23,42,0.35)] active:scale-[0.98] motion-reduce:transition-none motion-reduce:transform-none focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-indigo-500 focus-visible:ring-offset-2 cursor-pointer"
       >
         {{ 'LandingHeroStartButtonLabel' | translate }}
       </button>
-      <p class="mt-3 text-[15px] text-slate-600">
+      <p appSectionReveal [revealDelay]="240" class="mt-3 text-[15px] text-slate-600">
         {{ 'LandingClosingNotePrefixLabel' | translate }} <b class="text-slate-900">{{ 'LandingClosingNoteBoldLabel' | translate }}</b>
       </p>
     </section>

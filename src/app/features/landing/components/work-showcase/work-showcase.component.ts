@@ -11,17 +11,17 @@ import { WorkShowcaseFacade } from './work-showcase.facade';
   imports: [TranslatePipe, SectionRevealDirective],
   providers: [WorkShowcaseFacade],
   template: `
-    <section id="etalase-karya" appSectionReveal [sectionMode]="'showcase'" class="px-4 sm:px-10 lg:px-14 pt-[124px] pb-11 sm:pb-16 w-full">
-      <h2 class="text-center text-[22px] sm:text-[clamp(26px,2.6vw,34px)] font-extrabold tracking-tight text-slate-900 leading-[1.18]">
+    <section id="etalase-karya" class="px-4 pt-[124px] pb-11 min-[641px]:px-[clamp(20px,4vw,56px)] min-[641px]:py-16 w-full min-h-[calc(100svh-65px)] flex flex-col justify-center">
+      <h2 appSectionReveal class="text-center text-[22px] min-[641px]:text-[clamp(26px,2.6vw,34px)] font-extrabold tracking-[-0.01em] text-slate-900 leading-[1.18] mb-2.5 min-[641px]:mb-1.5">
         {{ 'WorkShowcaseSectionTitleHeader' | translate }}
       </h2>
-      <p class="text-center text-sm sm:text-base text-slate-600 leading-relaxed max-w-[720px] mx-auto mt-2.5 mb-8">
+      <p appSectionReveal [revealDelay]="80" class="text-center text-base text-slate-600 leading-[1.55] mb-8 min-[641px]:mb-4">
         {{ 'WorkShowcaseSectionSubtitleDescription' | translate }}
       </p>
 
-      <div class="grid grid-cols-1 lg:grid-cols-3 gap-4 max-w-[1080px] mx-auto">
-        @for (work of facade.allWorks(); track work.id) {
-          <article class="bg-white border border-slate-200 rounded-2xl shadow-[0_1px_2px_rgba(15,23,42,0.06)] overflow-hidden flex flex-col">
+      <div class="grid grid-cols-1 min-[641px]:grid-cols-2 min-[1025px]:grid-cols-3 gap-4">
+        @for (work of facade.allWorks(); track work.id; let i = $index) {
+          <article appSectionReveal [revealDelay]="160 + i * 80" class="bg-white border border-slate-200 rounded-[14px] shadow-[0_1px_2px_rgba(15,23,42,0.05),0_8px_24px_-12px_rgba(15,23,42,0.12)] overflow-hidden flex flex-col">
             @if (work.thumbnailSvg; as thumbnailSvg) {
               <div
                 class="[&>svg]:w-full [&>svg]:h-auto [&>svg]:block"
@@ -38,17 +38,17 @@ import { WorkShowcaseFacade } from './work-showcase.facade';
               />
             }
             <div class="p-4 flex flex-col gap-2.5">
-              <span class="text-xs font-extrabold uppercase tracking-[0.04em] text-slate-500">
+              <span class="text-[12.5px] font-extrabold uppercase tracking-[0.02em] text-slate-500">
                 {{ work.roleLabel ?? (work.hobbyTitleKey | translate) }}
               </span>
-              <h3 class="text-lg font-bold text-slate-900">
+              <h3 class="text-[17px] font-bold text-slate-900">
                 @if (work.title; as title) {
                   {{ title }}
                 } @else {
                   {{ 'WorkShowcaseAuthorPrefixLabel' | translate }} {{ work.authorName }}
                 }
               </h3>
-              <p class="text-sm text-slate-600 leading-relaxed">
+              <p class="text-[13.5px] text-slate-600">
                 {{ work.description ?? (work.storyProcessKey | translate) }}
               </p>
               @if (work.founderValidationCommentKey) {

@@ -23,7 +23,7 @@ import { WorkShowcaseComponent } from './components/work-showcase/work-showcase.
     LandingFooterComponent
   ],
   template: `
-    <div class="min-h-[100dvh] flex flex-col bg-slate-50 text-slate-800 selection:bg-indigo-500 selection:text-white">
+    <div class="min-h-[100dvh] flex flex-col bg-slate-50 text-slate-900 leading-[1.55]">
       <app-header />
       <main class="flex-1">
         <app-hero-section />

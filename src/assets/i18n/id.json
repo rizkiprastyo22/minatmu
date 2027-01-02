@@ -182,5 +182,9 @@
       "story": "Baru pertama kali buka Blender dan bingung banget di awal. Setelah ikuti langkah dasar, berhasil bikin objek mug 3D sederhana. Bangga banget bisa menyelesaikannya sendiri.",
       "founderComment": "Proporsi mug 3D buatanmu sudah sangat nyaman dilihat, Raka! Detail pegangannya rapi. Coba tambahkan tekstur sederhana di render berikutnya untuk kesan yang lebih hidup."
     }
-  }
+  },
+  "LandingHeroSubtitleLine1Description": "Pilih satu minat, ikuti panduan langkah demi langkah,",
+  "LandingHeroSubtitleLine2Description": "dan lihat karya pertamamu jadi hari ini juga.",
+  "HobbyGuideModalContinueButtonLabel": "Lanjutkan Mengulik ({{done}}/{{total}} selesai)",
+  "HobbyGuideModalViewGuideButtonLabel": "Lihat Panduan ({{done}}/{{total}} selesai)"
 }

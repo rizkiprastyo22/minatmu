@@ -17,8 +17,8 @@ export class SectionRevealDirective implements OnInit, OnDestroy {
   private readonly ngZone = inject(NgZone);
 
   public readonly revealDelay = input<number>(0);
-  public readonly revealThreshold = input<number>(0.1);
-  public readonly revealDistance = input<string>('24px');
+  public readonly revealThreshold = input<number>(0.15);
+  public readonly revealDistance = input<string>('16px');
   public readonly sectionMode = input<'hero' | 'interest' | 'showcase' | string>('hero');
 
   private observer: IntersectionObserver | null = null;
@@ -43,7 +43,7 @@ export class SectionRevealDirective implements OnInit, OnDestroy {
 
     el.style.opacity = '0';
     el.style.transform = `translate3d(0, ${this.revealDistance()}, 0)`;
-    el.style.transition = 'opacity 600ms cubic-bezier(0.16, 1, 0.3, 1), transform 600ms cubic-bezier(0.16, 1, 0.3, 1)';
+    el.style.transition = 'opacity 500ms ease-out, transform 500ms ease-out';
     el.style.willChange = 'opacity, transform';
 
     if (this.revealDelay() > 0) {
@@ -71,7 +71,7 @@ export class SectionRevealDirective implements OnInit, OnDestroy {
       const el = this.elementRef.nativeElement;
       const options: IntersectionObserverInit = {
         root: null,
-        rootMargin: '0px 0px -5% 0px',
+        rootMargin: '0px',
         threshold: this.revealThreshold()
       };
 

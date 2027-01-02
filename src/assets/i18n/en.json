@@ -182,5 +182,9 @@
       "story": "It was my first time opening Blender and I was really confused at the start. After following the basic steps, I managed to make a simple 3D mug object. I'm really proud I finished it on my own.",
       "founderComment": "The proportions of your 3D mug are already very pleasant to look at, Raka! The handle detail is neat. Try adding a simple texture in your next render for a more lifelike feel."
     }
-  }
+  },
+  "LandingHeroSubtitleLine1Description": "Pick one interest, follow the step-by-step guide,",
+  "LandingHeroSubtitleLine2Description": "and see your first work done today.",
+  "HobbyGuideModalContinueButtonLabel": "Continue Exploring ({{done}}/{{total}} done)",
+  "HobbyGuideModalViewGuideButtonLabel": "View Guide ({{done}}/{{total}} done)"
 }

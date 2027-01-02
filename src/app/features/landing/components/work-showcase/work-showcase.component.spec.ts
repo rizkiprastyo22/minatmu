@@ -78,6 +78,14 @@ describe('WorkShowcaseComponent', () => {
     expect(element.querySelector('[role="dialog"]')).toBeNull();
   });
 
+  it('should match prototype grid: 2 columns tablet, 3 columns desktop, radius 14 cards', () => {
+    const element = fixture.nativeElement as HTMLElement;
+    const grid = element.querySelector('article')?.parentElement as HTMLElement;
+    expect(grid.className).toContain('min-[641px]:grid-cols-2');
+    expect(grid.className).toContain('min-[1025px]:grid-cols-3');
+    expect(element.querySelector('article')?.className).toContain('rounded-[14px]');
+  });
+
   it('should NOT render a posting button or public comment input in Release 1.1', () => {
     const element = fixture.nativeElement as HTMLElement;
     expect(element.querySelector('button')).toBeNull();

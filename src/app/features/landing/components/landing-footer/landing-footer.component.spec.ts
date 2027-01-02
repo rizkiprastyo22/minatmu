@@ -32,6 +32,16 @@ describe('LandingFooterComponent', () => {
     expect(element.textContent).toContain('LandingFooterCopyrightLabel');
   });
 
+  it('should match prototype footer: one row on desktop, legal links light on mobile', () => {
+    const element = fixture.nativeElement as HTMLElement;
+    const main = element.querySelector('footer > div') as HTMLElement;
+    expect(main.className).toContain('min-[641px]:flex-row');
+    expect(main.className).toContain('min-[641px]:justify-between');
+    const link = buttonByText('LandingFooterTermsLinkLabel');
+    expect(link.className).toContain('text-[13.5px]');
+    expect(link.className).not.toContain('font-semibold');
+  });
+
   it('should open and close the terms legal modal', () => {
     buttonByText('LandingFooterTermsLinkLabel').click();
     fixture.detectChanges();

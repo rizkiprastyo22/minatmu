@@ -31,9 +31,19 @@ describe('HeroSectionComponent', () => {
     const el = fixture.nativeElement as HTMLElement;
     expect(el.querySelector('h1')?.textContent).toContain('LandingHeroTitleLine1Header');
     expect(el.querySelector('h1')?.textContent).toContain('LandingHeroTitleLine2Header');
-    expect(el.textContent).toContain('LandingHeroSubtitleDescription');
+    expect(el.textContent).toContain('LandingHeroSubtitleLine1Description');
+    expect(el.textContent).toContain('LandingHeroSubtitleLine2Description');
     expect(el.textContent).toContain('LandingHeroStartButtonLabel');
     expect(el.textContent).toContain('LandingHeroTaglineBoldLabel');
+  });
+
+  it('should match prototype geometry: 4.2vw title, radius 10 CTA, per-element reveal', () => {
+    const el = fixture.nativeElement as HTMLElement;
+    expect(el.querySelector('h1')?.className).toContain('4.2vw');
+    const button = el.querySelector('button') as HTMLButtonElement;
+    expect(button.className).toContain('rounded-[10px]');
+    expect(button.className).not.toContain('w-full');
+    expect(el.querySelectorAll('[appsectionreveal]').length).toBeGreaterThanOrEqual(4);
   });
 
   it('should emit ctaClick output when start button is clicked', () => {
@@ -60,7 +70,7 @@ describe('HeroSectionComponent', () => {
     (fixture.nativeElement.querySelector('button') as HTMLButtonElement).click();
 
     expect(scrollToSpy).toHaveBeenCalledWith(
-      expect.objectContaining({ top: 500 - 65 - 24 })
+      expect.objectContaining({ top: 500 - 65 - 22 })
     );
   });
 });

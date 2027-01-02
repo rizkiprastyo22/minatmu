@@ -1,12 +1,15 @@
 import {
   ChangeDetectionStrategy,
   Component,
+  ElementRef,
   OnDestroy,
   OnInit,
   computed,
+  inject,
   input,
   output,
-  signal
+  signal,
+  viewChild
 } from '@angular/core';
 import { TranslatePipe } from '@ngx-translate/core';
 import { GuideStep, HobbyTrack } from '@core/models/hobby-track.model';
@@ -53,6 +56,7 @@ import { HOBBY_DIFFICULTY_LABEL_KEY_MAP } from '@core/constant/hobby-catalog.con
             </span>
           </div>
           <button
+            #closeButton
             type="button"
             [attr.aria-label]="'HobbyGuideModalCloseButtonAriaLabel' | translate"
             (click)="onCloseRequested()"
@@ -64,7 +68,7 @@ import { HOBBY_DIFFICULTY_LABEL_KEY_MAP } from '@core/constant/hobby-catalog.con
 
         @if (guideOpen()) {
           <div class="shrink-0 pr-5 sm:pr-6">
-            <div class="border border-slate-200 rounded-[14px] px-3.5 py-3 bg-slate-100 mb-3" aria-live="polite">
+            <div class="border border-slate-200 rounded-[14px] px-[14px] py-3 bg-slate-100 mb-3" aria-live="polite">
               <div class="flex items-center justify-between gap-2.5 text-[14.5px]">
                 <b class="text-slate-900">
                   {{ 'HobbyGuideModalProgressLabel' | translate: { done: doneCount(), total: steps().length } }}
@@ -72,7 +76,7 @@ import { HOBBY_DIFFICULTY_LABEL_KEY_MAP } from '@core/constant/hobby-catalog.con
                 <span class="text-slate-600">±30 {{ 'HobbyCardStepMinutesSuffixLabel' | translate }}</span>
               </div>
               <div
-                class="mt-2 h-[9px] overflow-hidden rounded-full bg-slate-100"
+                class="mt-2 h-[9px] overflow-hidden rounded-full bg-slate-200"
                 role="progressbar"
                 aria-valuemin="0"
                 [attr.aria-valuemax]="steps().length"
@@ -85,42 +89,48 @@ import { HOBBY_DIFFICULTY_LABEL_KEY_MAP } from '@core/constant/hobby-catalog.con
           </div>
         }
 
-        <div class="modal-scroll min-h-0 flex-1 overflow-y-auto overscroll-contain pb-1 pr-5 sm:pr-6">
+        <div #scrollBody class="modal-scroll min-h-0 flex-1 overflow-y-auto overscroll-contain pb-3 pr-5 sm:pr-6">
 
           @if (hobby().reasonHtml; as reasonHtml) {
-            <p class="rich-text text-[15px] text-slate-600 leading-relaxed" [innerHTML]="reasonHtml"></p>
+            <p class="rich-text mb-3 text-[15px] text-slate-600 leading-[1.55]" [innerHTML]="reasonHtml"></p>
           } @else {
-            <p class="text-[15px] text-slate-600 leading-relaxed">
+            <p class="mb-3 text-[15px] text-slate-600 leading-[1.55]">
               {{ hobby().zeroCostAlternative.guideSummaryKey | translate }}
             </p>
           }
           @if (hobby().detailHtml; as detailHtml) {
-            <p class="rich-text mt-2.5 text-[15px] text-slate-600 leading-relaxed" [innerHTML]="detailHtml"></p>
+            <p class="rich-text mt-2.5 text-[15px] text-slate-600 leading-[1.55]" [innerHTML]="detailHtml"></p>
           }
 
           @if (hobby().firstWorkHtml; as firstWorkHtml) {
             <div class="mt-[18px]">
               <h3 class="flex items-center gap-2 text-[16.5px] font-bold text-slate-900 mb-2"><span class="inline-flex h-7 w-7 shrink-0 items-center justify-center rounded-[9px] bg-indigo-50 text-indigo-600"><svg viewBox="0 0 24 24" width="17" height="17" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="3" y="3" width="18" height="18" rx="2"/><circle cx="9" cy="9" r="2"/><path d="M21 15l-5-5L5 21"/></svg></span>{{ 'HobbyGuideModalFirstWorkHeader' | translate }}</h3>
-              <p class="rich-text text-[15px] text-slate-600 leading-relaxed" [innerHTML]="firstWorkHtml"></p>
+              <p class="rich-text text-[15px] text-slate-600 leading-[1.55]" [innerHTML]="firstWorkHtml"></p>
             </div>
           }
 
           <div class="mt-[18px]">
             <h3 class="flex items-center gap-2 text-[16.5px] font-bold text-slate-900 mb-2"><span class="inline-flex h-7 w-7 shrink-0 items-center justify-center rounded-[9px] bg-indigo-50 text-indigo-600"><svg viewBox="0 0 24 24" width="17" height="17" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 7h16v13H4z"/><path d="M9 7V5a2 2 0 0 1 2-2h2a2 2 0 0 1 2 2v2"/><path d="M4 12h16"/></svg></span>{{ 'HobbyGuideModalNeedsHeader' | translate }}</h3>
-            <ul class="list-disc pl-5 flex flex-col gap-1">
+            <ul class="list-disc pl-5">
               @for (need of needsHtml(); track $index) {
-                <li class="rich-text text-[15px] text-slate-600 leading-relaxed" [innerHTML]="need"></li>
+                <li class="rich-text text-[15px] text-slate-600 leading-[1.55]" [innerHTML]="need"></li>
               }
             </ul>
           </div>
 
           @if (guideOpen()) {
-            <div class="mt-[18px]">
+            <div class="guide-expand mt-[18px]">
               <h3 class="flex items-center gap-2 text-[16.5px] font-bold text-slate-900 mb-2"><span class="inline-flex h-7 w-7 shrink-0 items-center justify-center rounded-[9px] bg-indigo-50 text-indigo-600"><svg viewBox="0 0 24 24" width="17" height="17" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="13" r="8"/><path d="M12 9v4l2.5 2.5"/><path d="M9 2h6"/></svg></span>{{ 'HobbyCardQuickStepsLabel' | translate }}</h3>
               <ol class="flex flex-col gap-2.5">
                 @for (step of steps(); track $index; let i = $index) {
                   <li
-                    class="relative flex cursor-pointer gap-3 rounded-xl border-2 p-3"
+                    [attr.data-step-index]="i"
+                    tabindex="0"
+                    role="button"
+                    [attr.aria-label]="'Baca langkah ' + (i + 1) + ': ' + step.title"
+                    [attr.aria-current]="reading() === i ? 'step' : null"
+                    (keydown)="onStepKeydown($event, i)"
+                    class="relative flex cursor-pointer gap-3 rounded-xl border-2 p-3 focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-indigo-500"
                     [class.border-indigo-600]="i < doneCount() || reading() === i"
                     [class.bg-indigo-50]="i < doneCount()"
                     [class.bg-slate-50]="i >= doneCount() && reading() !== i"
@@ -152,7 +162,7 @@ import { HOBBY_DIFFICULTY_LABEL_KEY_MAP } from '@core/constant/hobby-catalog.con
                         }
                       </span>
                       <span
-                        class="inline-flex items-center gap-1 self-start whitespace-nowrap rounded-full border px-2 py-[3px] text-[12.5px] font-extrabold"
+                        class="inline-flex items-center gap-1 self-start whitespace-nowrap rounded-full border px-[9px] py-[3px] text-[12.5px] font-extrabold"
                         [class.border-indigo-600]="i < doneCount()"
                         [class.bg-indigo-50]="i < doneCount()"
                         [class.text-indigo-800]="i < doneCount()"
@@ -166,25 +176,25 @@ import { HOBBY_DIFFICULTY_LABEL_KEY_MAP } from '@core/constant/hobby-catalog.con
                       </span>
                     <span class="flex flex-col gap-[3px]">
                       @for (line of step.linesHtml; track $index) {
-                        <span class="rich-text text-[15px] leading-normal" [class.text-slate-400]="i >= doneCount() && reading() !== i" [class.text-slate-600]="i < doneCount() || reading() === i">• <span [innerHTML]="line"></span></span>
+                        <span class="rich-text text-[15px] leading-[1.55]" [class.text-slate-400]="i >= doneCount() && reading() !== i" [class.text-slate-600]="i < doneCount() || reading() === i">• <span [innerHTML]="line"></span></span>
                       }
                     </span>
                     @if (step.prompt; as prompt) {
-                      <pre class="mt-2.5 bg-indigo-950 text-indigo-50 rounded-xl p-3.5 whitespace-pre-wrap break-words text-[13px] leading-relaxed max-h-80 overflow-auto">{{ prompt }}</pre>
+                      <pre class="mt-2.5 bg-indigo-950 text-indigo-50 rounded-xl p-[14px] whitespace-pre-wrap break-words text-[13px] leading-[1.55] max-h-80 overflow-auto">{{ prompt }}</pre>
                       <button
                         type="button"
                         (click)="copyPrompt(i, prompt); $event.stopPropagation()"
-                        class="mt-2 inline-flex min-h-[44px] items-center justify-center self-start rounded-[14px] bg-white text-indigo-800 border border-slate-200 px-4 min-h-[44px] text-sm font-bold cursor-pointer transition-colors duration-200 ease-out hover:border-indigo-300 focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-indigo-500"
+                        class="mt-2 inline-flex min-h-[44px] items-center justify-center self-start rounded-[9px] bg-white text-slate-900 border border-slate-200 px-[14px] py-[9px] text-[13.5px] font-bold cursor-pointer transition-[transform,box-shadow,background-color,border-color] duration-150 ease-out hover:-translate-y-px hover:shadow-[0_6px_16px_-8px_rgba(15,23,42,0.35)] active:scale-[0.98] motion-reduce:transition-none motion-reduce:transform-none focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-indigo-500"
                       >
                         {{ (copiedStep() === i ? 'HobbyGuideModalPromptCopiedButtonLabel' : 'HobbyGuideModalCopyPromptButtonLabel') | translate }}
                       </button>
                       @if (step.noteHtml; as noteHtml) {
-                        <p class="rich-text mt-2 text-[15px] text-slate-600 leading-relaxed" [innerHTML]="noteHtml"></p>
+                        <p class="rich-text mt-2 text-[15px] text-slate-600 leading-[1.55]" [innerHTML]="noteHtml"></p>
                       }
                     }
                     @for (ref of step.refs ?? []; track ref.url) {
-                      <p class="mt-0.5 block text-sm text-slate-600 leading-relaxed">Butuh contoh? 
-                        <a [href]="ref.url" target="_blank" rel="noopener noreferrer" class="text-indigo-800 font-bold underline decoration-indigo-200 underline-offset-4 focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-indigo-500 rounded">{{ ref.title }} →</a> <span class="text-slate-500">({{ ref.what }})</span>
+                      <p class="mt-0.5 block text-sm text-slate-600 leading-[1.55]">Butuh contoh? 
+                        <a [href]="ref.url" target="_blank" rel="noopener noreferrer" class="text-indigo-800 font-bold underline decoration-indigo-200 underline-offset-4 focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-indigo-500 rounded">{{ ref.title }} →</a> <span class="text-slate-600">({{ ref.what }})</span>
                       </p>
                     }
                     <span class="mt-1 flex items-center justify-end gap-3">
@@ -192,14 +202,16 @@ import { HOBBY_DIFFICULTY_LABEL_KEY_MAP } from '@core/constant/hobby-catalog.con
                         <span class="text-sm text-indigo-800 font-extrabold">✓ {{ 'HobbyGuideModalStepDoneLabel' | translate }}</span>
                         <button
                           type="button"
+                          [attr.data-unmark]="i"
                           (click)="unmark(i); $event.stopPropagation()"
-                          class="text-slate-500 text-sm font-bold underline cursor-pointer px-1 py-1.5 min-h-[44px] focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-indigo-500 rounded"
+                          class="text-slate-600 text-sm font-bold underline cursor-pointer px-1 py-1.5 min-h-[44px] focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-indigo-500 rounded"
                         >
                           {{ 'HobbyGuideModalStepUndoButtonLabel' | translate }}
                         </button>
                       } @else {
                         <button
                           type="button"
+                          [attr.data-mark-done]="i"
                           (click)="markDone(i); $event.stopPropagation()"
                           class="text-indigo-800 text-[14.5px] font-extrabold cursor-pointer px-1 py-1.5 min-h-[44px] hover:underline focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-indigo-500 rounded"
                         >
@@ -240,13 +252,13 @@ import { HOBBY_DIFFICULTY_LABEL_KEY_MAP } from '@core/constant/hobby-catalog.con
         </div>
 
         @if (!guideOpen()) {
-          <div class="mt-5 shrink-0 pr-5 sm:pr-6">
+          <div class="mt-2.5 shrink-0 border-t border-slate-200 pt-3 pr-5 sm:pr-6">
             <button
               type="button"
-              (click)="guideOpen.set(true)"
-              class="inline-flex w-full items-center justify-center rounded-[14px] bg-indigo-600 px-7 min-h-[52px] text-base font-bold text-white transition-colors duration-200 ease-out hover:bg-indigo-700 focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-indigo-500 focus-visible:ring-offset-2 cursor-pointer"
+              (click)="openGuide()"
+              class="inline-flex w-full items-center justify-center rounded-[10px] bg-indigo-600 px-[18px] py-2.5 min-h-[44px] text-[15px] font-bold text-white transition-[transform,box-shadow,background-color] duration-150 ease-out hover:bg-indigo-700 hover:-translate-y-px hover:shadow-[0_6px_16px_-8px_rgba(15,23,42,0.35)] active:scale-[0.98] motion-reduce:transition-none motion-reduce:transform-none focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-indigo-500 focus-visible:ring-offset-2 cursor-pointer"
             >
-              {{ 'HobbyGuideModalStartButtonLabel' | translate }}
+              {{ startButtonLabelKey() | translate: { done: doneCount(), total: steps().length } }}
             </button>
           </div>
         }
@@ -256,6 +268,7 @@ import { HOBBY_DIFFICULTY_LABEL_KEY_MAP } from '@core/constant/hobby-catalog.con
   changeDetection: ChangeDetectionStrategy.OnPush
 })
 export class HobbyGuideModalComponent implements OnInit, OnDestroy {
+  private readonly hostRef = inject(ElementRef);
   readonly hobby = input.required<HobbyTrack>();
   readonly closeModal = output<void>();
 
@@ -263,6 +276,8 @@ export class HobbyGuideModalComponent implements OnInit, OnDestroy {
   protected readonly reading = signal(0);
   protected readonly doneCount = signal(0);
   protected readonly copiedStep = signal(-1);
+  private readonly closeButton = viewChild<ElementRef<HTMLButtonElement>>('closeButton');
+  private readonly scrollBody = viewChild<ElementRef<HTMLElement>>('scrollBody');
 
   protected readonly steps = computed<readonly GuideStep[]>(() => {
     const hobby = this.hobby();
@@ -291,7 +306,15 @@ export class HobbyGuideModalComponent implements OnInit, OnDestroy {
     this.doneCount.set(
       Number.isFinite(saved) ? Math.min(Math.max(saved, 0), this.steps().length) : 0
     );
+    // Posisi baca awal prototipe: langkah pertama yang belum selesai,
+    // atau langkah terakhir bila semuanya sudah selesai.
+    this.reading.set(
+      this.doneCount() >= this.steps().length
+        ? Math.max(0, this.steps().length - 1)
+        : this.doneCount()
+    );
     document.body.style.overflow = 'hidden';
+    setTimeout(() => this.closeButton()?.nativeElement.focus({ preventScroll: true }));
   }
 
   ngOnDestroy(): void {
@@ -306,6 +329,48 @@ export class HobbyGuideModalComponent implements OnInit, OnDestroy {
     return this.hobby().badge ?? HOBBY_DIFFICULTY_LABEL_KEY_MAP[this.hobby().difficultyLevel];
   }
 
+  protected startButtonLabelKey(): string {
+    if (this.doneCount() <= 0) {
+      return 'HobbyGuideModalStartButtonLabel';
+    }
+    return this.doneCount() >= this.steps().length
+      ? 'HobbyGuideModalViewGuideButtonLabel'
+      : 'HobbyGuideModalContinueButtonLabel';
+  }
+
+  protected openGuide(): void {
+    this.guideOpen.set(true);
+    const reduced =
+      typeof window.matchMedia === 'function' &&
+      window.matchMedia('(prefers-reduced-motion: reduce)').matches;
+    setTimeout(
+      () => {
+        const body = this.scrollBody()?.nativeElement;
+        const step = (this.hostRef.nativeElement as HTMLElement).querySelector<HTMLElement>(
+          `[data-step-index="${this.reading()}"]`
+        );
+        if (body && step && typeof body.scrollTo === 'function') {
+          const top =
+            body.scrollTop +
+            (step.getBoundingClientRect().top - body.getBoundingClientRect().top) -
+            12;
+          body.scrollTo({ top: Math.max(0, top), behavior: reduced ? 'auto' : 'smooth' });
+        }
+      },
+      reduced ? 0 : 280
+    );
+  }
+
+  protected onStepKeydown(event: KeyboardEvent, index: number): void {
+    if (event.target !== event.currentTarget) {
+      return;
+    }
+    if (event.key === 'Enter' || event.key === ' ') {
+      event.preventDefault();
+      this.reading.set(index);
+    }
+  }
+
   onCloseRequested(): void {
     this.closeModal.emit();
   }
@@ -314,10 +379,20 @@ export class HobbyGuideModalComponent implements OnInit, OnDestroy {
   // menyelesaikan 1 sampai n, membatalkan n mengembalikan n dan sesudahnya.
   protected markDone(index: number): void {
     this.saveDoneCount(index + 1);
+    this.refocusStepAction(index);
   }
 
   protected unmark(index: number): void {
     this.saveDoneCount(index);
+    this.refocusStepAction(index);
+  }
+
+  private refocusStepAction(index: number): void {
+    setTimeout(() => {
+      (this.hostRef.nativeElement as HTMLElement)
+        .querySelector<HTMLElement>(`[data-mark-done="${index}"], [data-unmark="${index}"]`)
+        ?.focus({ preventScroll: true });
+    });
   }
 
   protected async copyPrompt(index: number, prompt: string): Promise<void> {

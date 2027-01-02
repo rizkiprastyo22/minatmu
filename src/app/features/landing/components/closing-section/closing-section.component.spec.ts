@@ -23,4 +23,12 @@ describe('ClosingSectionComponent', () => {
     expect(element.querySelector('button')?.textContent).toContain('LandingHeroStartButtonLabel');
     expect(element.textContent).toContain('LandingClosingNoteBoldLabel');
   });
+
+  it('should match prototype: CTA content-width centered, radius 10, section padding 96px', () => {
+    const element = fixture.nativeElement as HTMLElement;
+    const button = element.querySelector('button') as HTMLButtonElement;
+    expect(button.className).not.toContain('w-full');
+    expect(button.className).toContain('rounded-[10px]');
+    expect(element.querySelector('section')?.className).toContain('py-24');
+  });
 });

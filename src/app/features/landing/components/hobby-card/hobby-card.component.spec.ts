@@ -57,6 +57,25 @@ describe('HobbyCardComponent', () => {
     expect(element.textContent).not.toContain('Ringkasan panduan');
   });
 
+  it('should render the exact prototype icon per interest, book for microlearning not play', () => {
+    const cases: ReadonlyArray<readonly [string, string]> = [
+      ['window', 'M6.5 6.5h.01'],
+      ['chat', 'M8.5 11h.01'],
+      ['store', 'M3 9l1.5-4h15L21 9'],
+      ['download', 'M12 3v12'],
+      ['sliders', 'M4 6h10'],
+      ['network', 'M8.5 7.5 15.5 11'],
+      ['monitor', 'M7 21h10'],
+      ['book', 'M4 19.5A2.5'],
+      ['chart', 'M16 20v-7']
+    ];
+    for (const [iconName, path] of cases) {
+      fixture.componentRef.setInput('hobby', { ...mockHobby, iconName });
+      fixture.detectChanges();
+      expect((fixture.nativeElement as HTMLElement).innerHTML).toContain(path);
+    }
+  });
+
   it('should emit openGuide when the whole card is clicked', () => {
     let emittedHobby: HobbyTrack | undefined;
     component.openGuide.subscribe((hobby) => {

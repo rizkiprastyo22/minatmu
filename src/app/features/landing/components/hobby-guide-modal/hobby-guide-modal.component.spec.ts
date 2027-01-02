@@ -101,6 +101,29 @@ describe('HobbyGuideModalComponent', () => {
     expect(element.querySelectorAll('ol li').length).toBe(0);
   });
 
+  it('should match prototype state: reading starts at first unfinished step, continue label, keyboard step', () => {
+    localStorage.setItem('minatmu-progress-micro_saas', '2');
+    const fixture2 = TestBed.createComponent(HobbyGuideModalComponent);
+    fixture2.componentRef.setInput('hobby', mockHobby);
+    fixture2.detectChanges();
+    const el2 = fixture2.nativeElement as HTMLElement;
+    expect(el2.textContent).toContain('HobbyGuideModalContinueButtonLabel');
+    const start = Array.from(el2.querySelectorAll('button')).find((b) =>
+      b.textContent?.includes('HobbyGuideModalContinueButtonLabel')
+    ) as HTMLButtonElement;
+    start.click();
+    fixture2.detectChanges();
+    const steps = el2.querySelectorAll('ol > li');
+    expect(steps[2].getAttribute('aria-current')).toBe('step');
+    expect(steps[2].textContent).toContain('Sedang dibaca');
+    expect(steps[0].getAttribute('tabindex')).toBe('0');
+    expect(steps[0].getAttribute('role')).toBe('button');
+    steps[4].dispatchEvent(new KeyboardEvent('keydown', { key: 'Enter', bubbles: true }));
+    fixture2.detectChanges();
+    expect(el2.querySelectorAll('ol > li')[4].getAttribute('aria-current')).toBe('step');
+    fixture2.destroy();
+  });
+
   it('should show 6 steps totalling 30 minutes and the showcase moment after starting', () => {
     openGuide();
     const element = fixture.nativeElement as HTMLElement;
